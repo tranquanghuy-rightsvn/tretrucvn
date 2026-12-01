@@ -32,6 +32,7 @@ import html as htmllib
 import json
 import re
 import shutil
+import subprocess
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -1172,6 +1173,30 @@ def offers_jsonld(url, price):
             '"availability":"https://schema.org/InStock","itemCondition":"https://schema.org/NewCondition"}' % (url, int(price)))
 
 
+SERVICE_CATEGORY = "thi-cong-tre-truc"
+SERVICE_AREAS = ["Thành phố Hồ Chí Minh", "Lâm Đồng", "Đồng Nai", "Khánh Hòa"]
+
+
+def product_jsonld(prod, category, url, price, title_json, desc_json, cover_url, sku):
+    """JSON-LD của trang sản phẩm (01/12/2026, báo cáo SEO 12/2026 mục 8.2):
+    - Có giá: Product + Offer (giữ nguyên như trước).
+    - Chưa có giá ("Giá bán: Liên hệ") + danh mục thi công: Service — Product không có
+      offers/review/aggregateRating bị Search Console báo lỗi (Chòi Tre, Nhà Bungalow Tre).
+    - Chưa có giá + vật liệu: không khai báo Product (không đủ điều kiện, chỉ sinh lỗi)."""
+    if price:
+        return ('  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"%s",'
+                '"image":["%s"],"description":"%s","sku":"%s","brand":{"@type":"Brand","name":"Tre Việt Building"}%s}</script>\n'
+                % (title_json, cover_url, desc_json, sku, offers_jsonld(url, price)))
+    if category == SERVICE_CATEGORY:
+        return ('  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"%s",'
+                '"serviceType":"%s","image":["%s"],"description":"%s","url":"%s",'
+                '"provider":{"@type":["Organization","HomeAndConstructionBusiness"],"@id":"%s/#org","name":"Tre Việt Building","url":"%s/"},'
+                '"areaServed":[%s]}</script>\n'
+                % (title_json, title_json, cover_url, desc_json, url, SITE, SITE,
+                   ",".join('{"@type":"AdministrativeArea","name":"%s"}' % a for a in SERVICE_AREAS)))
+    return ""
+
+
 def build_product_detail(prod, all_products):
     slug = prod["slug"]
     category = prod.get("category") or CATEGORY_SLUGS[0]
@@ -1205,6 +1230,9 @@ def build_product_detail(prod, all_products):
         # 1 ảnh: không có dải thumbnail (giống trang sản phẩm cũ)
         tpl = tpl.replace('\n          <div class="product-detail-gallery-thumbs">\n{{GALLERY_THUMBS}}\n          </div>', "")
     desc = seo_description_of(prod)
+    tpl = tpl.replace("{{PRODUCT_JSONLD}}", product_jsonld(
+        prod, category, url, price, esc_json(prod["title"]),
+        esc_json(schema_description(prod, desc)), cover_url, esc(str(prod.get("sku") or slug))))
     page = (
         tpl.replace("{{PAGE_TITLE}}", esc(seo_title_of(prod)))
         .replace("{{TITLE}}", esc(prod["title"]))
@@ -1226,7 +1254,6 @@ def build_product_detail(prod, all_products):
         .replace("{{GALLERY_MAIN_SRC}}", cover_src)
         .replace("{{GALLERY_THUMBS}}", thumbs)
         .replace("{{PRICE_DISPLAY}}", price_detail_html(prod))
-        .replace("{{OFFERS_JSONLD}}", offers_jsonld(url, price))
         .replace("{{CONTENT}}", fill_missing_alts(content, prod["title"]))
         .replace("{{RELATED_PRODUCTS}}", prod.get("legacy_related_html") or related_html)
     )
@@ -1341,6 +1368,59 @@ def patch_home_news(posts_latest):
 
 # ---------- sitemap ----------
 
+# lastmod theo lần cuối NỘI DUNG trang đổi (01/12/2026, báo cáo SEO 12/2026 mục 8.2): trước đây
+# bài lấy updated_at trong data (sửa bằng script không cập nhật trường này) và trang tĩnh giữ
+# ngày viết tay 2026-09-06, nên Google không biết trang đã sửa. Nay lấy ngày commit git cuối
+# cùng của FILE NGUỒN (data/<mục>/<slug>/detail.json, content/<mục>/<slug>.html, hoặc
+# html/<trang>/index.html với trang tĩnh); file đang có thay đổi chưa commit = hôm nay.
+# CI checkout với fetch-depth: 0 nên có đủ lịch sử. Không có git: giữ cách cũ.
+LASTMOD_IGNORE_COMMITS = {
+    "5b2eb18a2694e42a92a4fb148d179fc59bf07922",  # 30/09: chuyển 120 trang cũ vào data/, nội dung trang không đổi
+}
+_GIT_DATE_CACHE = {}
+
+
+def _today_vn():
+    from datetime import timedelta
+    return (datetime.now(timezone.utc) + timedelta(hours=7)).strftime("%Y-%m-%d")
+
+
+def git_lastmod(path):
+    """Ngày (YYYY-MM-DD) nội dung file đổi lần cuối theo git, None nếu không xác định được."""
+    path = Path(path)
+    if path in _GIT_DATE_CACHE:
+        return _GIT_DATE_CACHE[path]
+    val = None
+    if path.exists():
+        try:
+            rel_path = str(path.relative_to(ROOT))
+            st = subprocess.run(["git", "status", "--porcelain", "--", rel_path], cwd=ROOT,
+                                capture_output=True, text=True, timeout=30)
+            if st.returncode == 0:
+                if st.stdout.strip():
+                    val = _today_vn()
+                else:
+                    lg = subprocess.run(["git", "log", "-n", "20", "--format=%H %cs", "--", rel_path], cwd=ROOT,
+                                        capture_output=True, text=True, timeout=30)
+                    for line in lg.stdout.splitlines():
+                        h, d = line.split()
+                        if h not in LASTMOD_IGNORE_COMMITS:
+                            val = d
+                            break
+        except (OSError, ValueError, subprocess.SubprocessError):
+            val = None
+    _GIT_DATE_CACHE[path] = val
+    return val
+
+
+def item_lastmod(section, p):
+    base = parse_iso(p.get("updated_at")).strftime("%Y-%m-%d")
+    src = (ROOT / "content" / section / ("%s.html" % p["slug"])) if p.get("smart") \
+        else (ROOT / "data" / section / p["slug"] / "detail.json")
+    g = git_lastmod(src)
+    return max(base, g) if g else base
+
+
 def build_sitemap(posts, projects, products):
     path = HTML / "sitemap.xml"
     if not path.exists():
@@ -1353,16 +1433,24 @@ def build_sitemap(posts, projects, products):
         if not re.search(r"<loc>%s/(tin-tuc|du-an|san-pham)/[^<]+/</loc>" % re.escape(SITE), b)
     ]
 
+    def refresh_static(b):
+        m = re.search(r"<loc>%s/([^<]*)</loc>" % re.escape(SITE), b)
+        if not m:
+            return b
+        g = git_lastmod(HTML / m.group(1) / "index.html")
+        return re.sub(r"<lastmod>[^<]*</lastmod>", "<lastmod>%s</lastmod>" % g, b) if g else b
+    kept = [refresh_static(b) for b in kept]
+
     def url_block(loc, lastmod):
         return "    <url>\n        <loc>%s</loc>\n        <lastmod>%s</lastmod>\n        <priority>0.6</priority>\n    </url>\n" % (loc, lastmod)
 
     new_blocks = []
     for p in posts:
-        new_blocks.append(url_block("%s/tin-tuc/%s/" % (SITE, p["slug"]), parse_iso(p.get("updated_at")).strftime("%Y-%m-%d")))
+        new_blocks.append(url_block("%s/tin-tuc/%s/" % (SITE, p["slug"]), item_lastmod("tin-tuc", p)))
     for p in projects:
-        new_blocks.append(url_block("%s/du-an/%s/" % (SITE, p["slug"]), parse_iso(p.get("updated_at")).strftime("%Y-%m-%d")))
+        new_blocks.append(url_block("%s/du-an/%s/" % (SITE, p["slug"]), item_lastmod("du-an", p)))
     for p in products:
-        new_blocks.append(url_block("%s/san-pham/%s/" % (SITE, p["slug"]), parse_iso(p.get("updated_at")).strftime("%Y-%m-%d")))
+        new_blocks.append(url_block("%s/san-pham/%s/" % (SITE, p["slug"]), item_lastmod("san-pham", p)))
 
     out = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     out += "".join(kept) + "".join(new_blocks) + "</urlset>\n"

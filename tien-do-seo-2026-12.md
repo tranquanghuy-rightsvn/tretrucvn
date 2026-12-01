@@ -13,7 +13,7 @@ Tuần 1–2:
   - [ ] "Cách xử lý chống mối mọt cho tre từ A đến Z" → /tin-tuc/xu-ly-tre-chong-moi-mot/
   - [ ] "Tre Việt Building đơn vị thi công nhà tre trúc… 2026" + "Nhà tre là gì? Đơn vị thi công nhà tre…" → 1 trang dịch vụ nhà tre
 - [ ] Khôi phục trang cây tre luồng (/san-pham/cay-tre-luong-xu-ly-chat-luong-so-1/)
-- [ ] 4 chuyển hướng 301 cho URL cũ đang 404, sitemap ghi đúng ngày sửa, sửa 2 sản phẩm lỗi dữ liệu cấu trúc
+- [x] 4 chuyển hướng 301 cho URL cũ đang 404, sitemap ghi đúng ngày sửa, sửa 2 sản phẩm lỗi dữ liệu cấu trúc (Ngày 1)
 
 Tuần 2–6:
 - [ ] Gom cụm khoảng 20 bài mành tre, rèm trúc
@@ -35,3 +35,8 @@ Tháng 2–3:
    - Đã thử bằng `wrangler dev` và trên site thật: 301 đúng, trang đích 200. Đại ca đã purge cache Cloudflare cho URL cũ + sitemap
    - Đã yêu cầu lập chỉ mục bài đích trong Search Console (01/12/2026)
    - Theo dõi: sau 2 tuần (15/12/2026) so sánh lượt hiển thị, vị trí của bài đích cho "thi công nhà tre", "chòi tre", "nhà tre"
+   - Sửa kỹ thuật (báo cáo mục 7.2, 8.2), không đổi chữ hiển thị trên trang nào:
+     - `_redirects`: 301 cho 4 URL cũ Search Console báo 404 (mỗi URL 2 dạng có/không "/"): `/du-an/op-tre-truc-trang-tri-nha-hang-heo-met-tan-binh/` → `/du-an/op-tre-truc-nha-hang-heo-met-tan-binh/`, `/san-pham/cay-luong` → `/san-pham/cay-tre-luong-xu-ly-chat-luong-so-1/`, `/tin-tuc/manh-tre-truc` → `/san-pham/manh-tre-truc-trang-tri/`, `/tu-khoa/tre-tam-vong/` → `/san-pham/cay-tre-tam-vong-da-qua-xu-ly-so-1/`
+     - Dữ liệu cấu trúc sản phẩm chưa có giá ("Giá bán: Liên hệ"): Chòi Tre, Nhà Bungalow Tre (danh mục thi công) đổi `Product` → `Service` (Search Console báo lỗi thiếu "offers"); Cây tre luồng (/san-pham/cay-tre-luong/), Mái lá guộc bỏ khối `Product` (không đủ điều kiện khi thiếu giá). 7 sản phẩm có giá giữ nguyên từng byte
+     - Sitemap `lastmod` lấy ngày commit git cuối cùng của file nguồn (data/…/detail.json, content/…html, html/<trang tĩnh>/index.html), bỏ qua commit chuyển trang cũ 30/09. Trước đây trang chủ và danh mục kẹt 06/09, bài sửa bằng script (19/10, 25/10) không đổi ngày. 128/157 URL đổi ngày, không URL nào lùi ngày
+     - Đã thử bằng `wrangler dev`: 4 URL cũ trả 301 đúng đích
