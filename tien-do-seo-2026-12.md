@@ -73,6 +73,12 @@ Tháng 2–3:
    - Sửa 42 link đi qua chuyển hướng: 40 khung "Bài viết mới" cố định trong bài cũ trỏ tới bài mái lá guột đã gộp ở nhóm A + 2 link nội dung → trỏ thẳng trang đích (chỉ đổi đường link)
    - Kiểm tra: 0 link hỏng, 0 link qua chuyển hướng (audit_links), `_redirects` 142 rule không đích hỏng/chuỗi; `wrangler dev`: 82/82 URL 301 đúng đích
 
+4. **Ngày 1, đợt 4 (01/12/2026): Đồng bộ giá mành tre về 210.000–230.000 đ/m²** (Đại ca xác nhận giá đúng; bên Đại ca KHÔNG kinh doanh bán lẻ, chỉ thi công nhà tre, chòi tre, giỏ hàng là tính năng có sẵn nên để nguyên)
+   - Sản phẩm "Mành Tre Trúc Trang Trí": giá 170.000 → 210.000 ₫ (`data/san-pham*.json`) → trang sản phẩm, /cua-hang/, danh mục, tìm kiếm, giỏ hàng, schema Offer (`"price":"210000"`) tự cập nhật khi build
+   - Thẻ sản phẩm viết cố định ghi 170.000 ₫ → 210.000 ₫: 66 khung sidebar trong bài cũ (`legacy_sidebar_html`), khối sản phẩm nổi bật trang chủ (`html/index.html`), "sản phẩm liên quan" của /san-pham/thi-cong-lop-mai-la-lop-guoc/ và /san-pham/thi-cong-op-tre-truc-trang-tri/ (`legacy_related_html`)
+   - Bảng giá màn sáo (trụ T5): dòng "Mành tre cao cấp" 175.000–190.000 → 210.000–230.000/m². Giữ nguyên: mành tăm tre 170–180k, mành sáo trúc 100–120k, mành sáo nứa 170–190k (sản phẩm khác); "170.000 VNĐ/m²" ở /san-pham/nha-tre/ là giá ốp tre theo đường kính, không liên quan
+   - Trang chủ chỉ đổi đúng 1 dòng giá
+
 ## Sổ theo dõi Ngày 1 (đọc mục này khi Đại ca bảo "check tiến độ")
 
 ### Vì sao làm
@@ -203,7 +209,7 @@ Xem bảng ánh xạ nhóm B ở trên (68 ngày 23/09–29/11: nhấp / hiển 
 ### Kỳ vọng và rủi ro
 - Kỳ vọng (ước tính): sau 4–8 tuần, 6 trụ được lập chỉ mục hết; cụm mành/rèm từ ~2.300 lên ≥ 3.000 hiển thị/68 ngày và có ≥ 20 nhấp; "rèm tre" giữ ≤ 7, "mành tre" lên < 20. Tỷ lệ lập chỉ mục sitemap tăng mạnh (bớt khoảng 25 URL "Discovered – not indexed")
 - Rủi ro: 1–3 tuần đầu hiển thị cụm có thể giảm khi Google xử lý 82 chuyển hướng; 4 trụ đổi tiêu đề có thể dao động truy vấn cũ; trang danh sách tin tức còn 7 trang (trang chủ vẫn hiện 12 tin mới nhất)
-- Lưu ý chưa xử lý: (1) giá mành tre 2 phiên bản: bảng hiện dùng 210.000–230.000 đ/m² (trang sản phẩm + T6), 2 bài đã gộp ghi 230.000–250.000 đ/m² cho "nan nhỏ 2 mặt cạo vỏ", em KHÔNG chép giá này, chờ Đại ca xác nhận giá đúng; (2) một số ảnh có tên file cho thấy lấy từ website khác (vd `page20not20found20_20hunter20douglas.webp`, `bambutae28099s20mak…`) nên thay bằng ảnh công trình thật
+- Lưu ý chưa xử lý: (1) giá mành tre: Đại ca xác nhận 210.000–230.000 đ/m², đã đồng bộ toàn site (đợt 4); (2) một số ảnh có tên file cho thấy lấy từ website khác (vd `page20not20found20_20hunter20douglas.webp`, `bambutae28099s20mak…`) nên thay bằng ảnh công trình thật
 - Hoàn tác: `git revert` commit nhóm B (khôi phục 41 bài + bỏ 82 rule + trả nội dung trụ) rồi build + push
 
 ### Kiểm tra theo mốc (chung lịch với Ngày 1)
