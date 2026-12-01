@@ -1,0 +1,37 @@
+# Tiến độ SEO theo báo cáo 12/2026
+
+Báo cáo: `/Users/nals_macbook_116/Desktop/smart_report/bao-cao-seo-tretruc-2026-12/` (khám ngày 01/12/2026, số liệu Search Console 23/09–29/11/2026).
+Vấn đề chính của báo cáo: lượt nhấp từ Google giảm 33% (323 → 216), 84% phần giảm từ 4 trang, nguyên nhân khả năng cao là nhiều bài cùng chủ đề tranh nhau.
+Tiến độ đợt trước (theo báo cáo 23/09/2026): `tien-do-seo.md`.
+
+## Lộ trình (mục 9 báo cáo)
+
+Tuần 1–2:
+- [ ] Tạm dừng đăng bài mới trùng chủ đề với bài đang top
+- [ ] Gộp các bài tranh nhau (301), duyệt từng cặp
+  - [x] "Thi công nhà chòi tre trọn gói, giá rẻ" → bài Smart content "Thi công nhà tre, chòi tre trọn gói" (Ngày 1)
+  - [ ] "Cách xử lý chống mối mọt cho tre từ A đến Z" → /tin-tuc/xu-ly-tre-chong-moi-mot/
+  - [ ] "Tre Việt Building đơn vị thi công nhà tre trúc… 2026" + "Nhà tre là gì? Đơn vị thi công nhà tre…" → 1 trang dịch vụ nhà tre
+- [ ] Khôi phục trang cây tre luồng (/san-pham/cay-tre-luong-xu-ly-chat-luong-so-1/)
+- [ ] 4 chuyển hướng 301 cho URL cũ đang 404, sitemap ghi đúng ngày sửa, sửa 2 sản phẩm lỗi dữ liệu cấu trúc
+
+Tuần 2–6:
+- [ ] Gom cụm khoảng 20 bài mành tre, rèm trúc
+- [ ] Liên kết nội bộ về trang dịch vụ (15 trang chủ lực đang 0 link trong nội dung, /du-an/thi-cong-tre-truc/)
+- [ ] Viết lại tiêu đề, mô tả 6 trang CTR thấp (mục 5.3), từng trang khi Đại ca duyệt
+
+Tháng 2–3:
+- [ ] Google Business Profile
+- [ ] Video
+- [ ] Liên kết từ website khác
+
+## Nhật ký
+
+1. **Ngày 1 (01/12/2026)**: Gộp bài trùng chủ đề "nhà chòi tre" (báo cáo mục 6.1, 9.1). Đại ca chốt lấy bài Smart content làm đích
+   - Bài `/tin-tuc/thi-cong-nha-choi-tre-tron-goi-gia-re-tai-tre-viet-building/` (đăng qua CMS 24/10, 4 lượt nhấp từ Google) tranh từ khoá "thi công nhà tre", "chòi tre" với bài Smart content `/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/` (19 lượt nhấp, vị trí 5,9 cho "thi công nhà tre")
+   - Chép 2 phần riêng của bài cũ vào khối Câu hỏi thường gặp của bài Smart content: "Nhà chòi tre là gì?" (câu 1) và "Thi công nhà chòi tre giá bao nhiêu?" (câu 5), các câu còn lại đánh số lại 1–8. Không đổi title, description, H1, URL của bài Smart content
+   - Xoá bài cũ khỏi `data/` (build tự dọn trang), 301 cả 2 dạng URL (có/không "/") về bài Smart content. Ảnh bài cũ vẫn giữ trong `html/images/tin-tuc/<slug>/`
+   - Danh sách tin tức bớt 1 bài nên còn 11 trang: 301 `/tin-tuc/page/12/` → `/tin-tuc/page/11/`. 24 trang bài khác chỉ đổi 1 dòng trong sidebar "bài mới"
+   - Đã thử bằng `wrangler dev` và trên site thật: 301 đúng, trang đích 200. Đại ca đã purge cache Cloudflare cho URL cũ + sitemap
+   - Đã yêu cầu lập chỉ mục bài đích trong Search Console (01/12/2026)
+   - Theo dõi: sau 2 tuần (15/12/2026) so sánh lượt hiển thị, vị trí của bài đích cho "thi công nhà tre", "chòi tre", "nhà tre"

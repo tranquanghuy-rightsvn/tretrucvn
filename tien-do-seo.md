@@ -76,9 +76,3 @@
    - Số điện thoại cũ còn sót (lần ngày 7 chỉ tìm 093.123.5757): thay 9 chỗ `0909.86.72.89`, `0909.69.72.89`, `087.992.7333` → `087.6915.999` ở 8 trang (tầm vông, chòi tre, nhà tre, bungalow tre, mành tre trúc, cây trúc trang trí, kỹ thuật trồng tầm vông, tre mạnh tông). Đã quét lại mọi kiểu ghi số: toàn site chỉ còn 087.6915.999
    - Build lại: 12 trang khác bản trước, 0 link hỏng
    - Đại ca chưa cần gắn event đo lead (hoãn)
-10. **Ngày 10 (01/12/2026)**: Gộp bài trùng chủ đề theo báo cáo SEO 12/2026 (`smart_report/bao-cao-seo-tretruc-2026-12`). Đại ca chốt lấy bài Smart content làm đích
-   - Bài `/tin-tuc/thi-cong-nha-choi-tre-tron-goi-gia-re-tai-tre-viet-building/` (đăng qua CMS 24/10, 4 lượt nhấp từ Google) tranh từ khoá "thi công nhà tre", "chòi tre" với bài Smart content `/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/` (19 lượt nhấp, vị trí 5,9 cho "thi công nhà tre")
-   - Chép 2 phần riêng của bài cũ vào khối Câu hỏi thường gặp của bài Smart content: "Nhà chòi tre là gì?" (câu 1) và "Thi công nhà chòi tre giá bao nhiêu?" (câu 5), các câu còn lại đánh số lại 1–8. Không đổi title, description, H1, URL của bài Smart content
-   - Xoá bài cũ khỏi `data/` (build tự dọn trang), 301 cả 2 dạng URL (có/không "/") về bài Smart content. Ảnh bài cũ vẫn giữ trong `html/images/tin-tuc/<slug>/`
-   - Danh sách tin tức bớt 1 bài nên còn 11 trang: 301 `/tin-tuc/page/12/` → `/tin-tuc/page/11/`. 24 trang bài khác chỉ đổi 1 dòng trong sidebar "bài mới"
-   - Đã thử bằng `wrangler dev`: 301 đúng, trang đích 200
