@@ -258,7 +258,16 @@ Xem bảng ánh xạ nhóm B ở trên (68 ngày 23/09–29/11: nhấp / hiển 
 - Rủi ro: đổi tiêu đề có thể làm vị trí dao động vài ngày; nếu sau 4 tuần CTR không tăng hoặc vị trí giảm > 2 bậc thì thử tiêu đề khác hoặc trả về cũ (xoá `seo_title`/`seo_description` trong data/tin-tuc/cay-nua/detail.json)
 - Hoàn tác: `git revert` commit Ngày 2
 
+### Kết quả ngay sau khi lên site (02/12/2026, PageSpeed trên site thật)
+| Trang | Trước (01/12) | Sau (02/12) |
+|---|---|---|
+| Trang chủ, di động | NO_LCP, không chấm điểm | 99 điểm, FCP 1,1 s, LCP 1,1 s, TBT 70 ms, CLS 0,001 |
+| Trang chủ, máy tính | NO_LCP | 99 điểm, LCP 0,8 s, CLS 0,002 |
+| /tin-tuc/xu-ly-tre-chong-moi-mot/, di động | 81 điểm, LCP 4,5 s, CLS 0,017 | 90 điểm, FCP 0,9 s, LCP 3,6 s, CLS 0,017 |
+Còn gợi ý ở bài viết: "Improve image delivery" ~225 KiB (ảnh trong bài lớn hơn khung hiển thị trên di động), render-blocking ~420 ms. Tiêu đề cây nứa mới đã lên site thật.
+
 ### Kiểm tra theo mốc
-- [ ] +1 ngày (03/12): site thật: <title> cây nứa mới; CSS `?v=20261202a`; xem vài trang không ảnh méo; PageSpeed trang chủ hết NO_LCP (mobile + desktop), bài chống mối mọt mobile: ghi LCP, CLS
+- [x] +0 (02/12): <title> cây nứa mới, CSS `?v=20261202a` trên site thật, PageSpeed như bảng trên
+- [ ] +1 ngày (03/12): mở vài trang trên điện thoại xem không ảnh méo
 - [ ] +1 tuần (09/12): GSC trang cây nứa 7 ngày so 7 ngày trước: CTR, vị trí, truy vấn
 - [ ] +1 tháng (02/01/2027): CTR cây nứa 4 tuần; quyết định giữ / thử tiêu đề khác; PageSpeed lại 3 mẫu trang
