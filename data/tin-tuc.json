@@ -264,39 +264,6 @@
     "updated_at": "2026-03-14T02:01:26+00:00"
   },
   {
-    "id": "legacy-ung-dung-manh-tre-truc-trong-cuoc-song",
-    "slug": "ung-dung-manh-tre-truc-trong-cuoc-song",
-    "title": "Ứng dụng mành tre trúc trong cuộc sống",
-    "description": "Mành tre trúc là giải pháp tuyệt vời cho những không gian sinh hoạt ngoài trời của gia đình bạn. Với tính linh hoạt và độ bền cao của tre trúc, mành tre trúc",
-    "author": "",
-    "cover": "images/tin-tuc/ung-dung-manh-tre-truc-trong-cuoc-song/6.webp",
-    "order": 31,
-    "created_at": "2025-07-31T07:57:21+00:00",
-    "updated_at": "2025-08-20T07:22:34+00:00"
-  },
-  {
-    "id": "legacy-ung-dung-cua-manh-truc-trong-khu-nghi-duong",
-    "slug": "ung-dung-cua-manh-truc-trong-khu-nghi-duong",
-    "title": "ỨNG DỤNG CỦA MÀNH TRÚC TRONG KHU NGHỈ DƯỠNG",
-    "description": "Mành trúc có đặc tính nhẹ, linh hoạt và bền giúp nó trở thành vật liệu lý tưởng cho việc xây dựng nhà cửa và nhiều không gian khác. Ngoài ra còn có khả năng",
-    "author": "",
-    "cover": "images/tin-tuc/ung-dung-cua-manh-truc-trong-khu-nghi-duong/123.webp",
-    "order": 32,
-    "created_at": "2025-07-31T07:56:21+00:00",
-    "updated_at": "2026-03-14T02:08:05+00:00"
-  },
-  {
-    "id": "legacy-tua-nang-che-mua-da-co-manh-tre-ngoai-troi",
-    "slug": "tua-nang-che-mua-da-co-manh-tre-ngoai-troi",
-    "title": "TỰA NẮNG, CHE MƯA ĐÃ CÓ MÀNH TRE NGOÀI TRỜI",
-    "description": "Mành tre ngoài trời cũng là một phần của trang trí ngoại thất đẹp mắt, với sự kết hợp thông minh của ánh sáng mặt trời và bóng mát. Mành tre tạo ra các mảng",
-    "author": "",
-    "cover": "images/tin-tuc/tua-nang-che-mua-da-co-manh-tre-ngoai-troi/bambutae28099s20maken20je20veranda20sfeervolf09f929c.webp",
-    "order": 33,
-    "created_at": "2025-07-31T07:53:54+00:00",
-    "updated_at": "2026-03-14T02:18:39+00:00"
-  },
-  {
     "id": "legacy-tre-viet-building-don-vi-thi-cong-op-truc-uy-tin-chat-luong-tai-viet-nam",
     "slug": "tre-viet-building-don-vi-thi-cong-op-truc-uy-tin-chat-luong-tai-viet-nam",
     "title": "Tre Việt Building – Đơn vị thi công ốp trúc uy tín, chất lượng tại Việt\n      Nam",
@@ -341,17 +308,6 @@
     "updated_at": "2026-03-14T01:58:22+00:00"
   },
   {
-    "id": "legacy-trang-tri-manh-tre-cho-khong-gian",
-    "slug": "trang-tri-manh-tre-cho-khong-gian",
-    "title": "TRANG TRÍ MÀNH TRE CHO KHÔNG GIAN THÊM ẤM CÚNG",
-    "description": "Mành tre được làm từ cây tre - một loại cây phổ biến tại Việt Nam. Khi trang trí mành tre trong nhà, bạn có thể đổi mới cho không gian sống, làm việc, học",
-    "author": "",
-    "cover": "images/tin-tuc/trang-tri-manh-tre-cho-khong-gian/download201.webp",
-    "order": 38,
-    "created_at": "2025-07-31T07:54:43+00:00",
-    "updated_at": "2026-03-14T02:15:27+00:00"
-  },
-  {
     "id": "legacy-tran-tre-truc-giai-phap-mat-lanh-ben-dep-cho-moi-khong-gian-song",
     "slug": "tran-tre-truc-giai-phap-mat-lanh-ben-dep-cho-moi-khong-gian-song",
     "title": "Trần tre trúc – Giải pháp mát lành, bền đẹp cho mọi không gian sống! - Tre\n      Việt Building",
@@ -361,17 +317,6 @@
     "order": 39,
     "created_at": "2025-07-31T07:52:49+00:00",
     "updated_at": "2026-03-14T02:23:48+00:00"
-  },
-  {
-    "id": "legacy-top-nhung-mau-rem-truc-doc-dao",
-    "slug": "top-nhung-mau-rem-truc-doc-dao",
-    "title": "TOP NHỮNG MẪU RÈM TRÚC ĐỘC ĐÁO",
-    "description": "Trong quá trình sản xuất, rèm trúc được làm thủ công từ các sợi trúc tự nhiên. Chúng có nhiều kiểu dáng và màu sắc khác nhau, giúp bạn tạo ra phong cách trang",
-    "author": "",
-    "cover": "images/tin-tuc/top-nhung-mau-rem-truc-doc-dao/191.webp",
-    "order": 40,
-    "created_at": "2025-07-31T07:53:22+00:00",
-    "updated_at": "2026-03-14T02:22:07+00:00"
   },
   {
     "id": "legacy-top-5-xu-huong-trang-tri-op-tuong-tre-truc-dep-gia-re-2025",
@@ -394,28 +339,6 @@
     "order": 42,
     "created_at": "2025-07-31T07:53:08+00:00",
     "updated_at": "2026-03-14T02:22:57+00:00"
-  },
-  {
-    "id": "legacy-ton-vinh-ve-dep-thuan-viet-voi-rem-truc-trang-tri",
-    "slug": "ton-vinh-ve-dep-thuan-viet-voi-rem-truc-trang-tri",
-    "title": "TÔN VINH VẺ ĐẸP THUẦN VIỆT VỚI RÈM TRÚC TRANG TRÍ",
-    "description": "Rèm trúc không chỉ là một phong cách trang trí đơn thuần, nó còn mang trong mình dáng hình của đất nước Việt Nam qua những năm tháng chống giặc ngoại xâm oanh",
-    "author": "",
-    "cover": "images/tin-tuc/ton-vinh-ve-dep-thuan-viet-voi-rem-truc-trang-tri/25-1.webp",
-    "order": 43,
-    "created_at": "2025-07-31T07:56:36+00:00",
-    "updated_at": "2026-03-14T02:07:37+00:00"
-  },
-  {
-    "id": "legacy-to-diem-khong-gian-cung-manh-truc-trang-tri",
-    "slug": "to-diem-khong-gian-cung-manh-truc-trang-tri",
-    "title": "TÔ ĐIỂM KHÔNG GIAN CÙNG MÀNH TRÚC TRANG TRÍ",
-    "description": "Với sự đơn giản, tự nhiên và gần gũi, mành trúc trang trí đã trở thành một xu hướng trang trí phổ biến trong nhiều ngôi nhà và không gian ngoài trời. Trong",
-    "author": "",
-    "cover": "images/tin-tuc/to-diem-khong-gian-cung-manh-truc-trang-tri/63.webp",
-    "order": 44,
-    "created_at": "2025-07-31T07:53:40+00:00",
-    "updated_at": "2026-03-14T02:19:11+00:00"
   },
   {
     "id": "legacy-tim-hieu-ve-manh-tre-va-cach-lua-chon-de-trang-tri-trong-nha",
@@ -462,28 +385,6 @@
     "updated_at": "2026-03-14T01:58:00+00:00"
   },
   {
-    "id": "legacy-thi-cong-manh-tre-ngoai-troi",
-    "slug": "thi-cong-manh-tre-ngoai-troi",
-    "title": "Thi công mành tre ngoài trời rẻ đẹp",
-    "description": "tre việt building là đơn vị cung cấp và lắp đặt thi công mành tre ngoài trời , với 15 kinh nghiệm và hàng ngàn dự án lớn nhỏ.",
-    "author": "",
-    "cover": "images/tin-tuc/thi-cong-manh-tre-ngoai-troi/manh-tre-ngoai-troi.webp",
-    "order": 51,
-    "created_at": "2025-07-31T07:55:51+00:00",
-    "updated_at": "2026-03-14T02:09:24+00:00"
-  },
-  {
-    "id": "legacy-thi-cong-lap-dat-manh-truc-che-nang-gia-tot",
-    "slug": "thi-cong-lap-dat-manh-truc-che-nang-gia-tot",
-    "title": "Thi công lắp đặt mành trúc che nắng giá tốt",
-    "description": "Nắng mùa hè thường làm cho không gian sống trở nên ẩm ướt và nóng bức, vì vậy mành trúc che nắng là loại nội thất được nhiều người lựa chọn nhằm giảm nhiệt độ",
-    "author": "",
-    "cover": "images/tin-tuc/thi-cong-lap-dat-manh-truc-che-nang-gia-tot/24-1.webp",
-    "order": 52,
-    "created_at": "2025-07-31T07:57:26+00:00",
-    "updated_at": "2026-03-14T02:03:24+00:00"
-  },
-  {
     "id": "legacy-tat-tan-tat-ve-op-tre-truc-trang-tri-trong-nha",
     "slug": "tat-tan-tat-ve-op-tre-truc-trang-tri-trong-nha",
     "title": "Tất tần tật về ốp tre trúc trang trí trong nhà",
@@ -528,94 +429,6 @@
     "updated_at": "2026-03-14T02:24:36+00:00"
   },
   {
-    "id": "legacy-su-hai-hoa-giua-manh-tre-va-khong-gian",
-    "slug": "su-hai-hoa-giua-manh-tre-va-khong-gian",
-    "title": "SỰ HÀI HÒA GIỮA MÀNH TRE VÀ KHÔNG GIAN SỐNG",
-    "description": "Tre - một biểu tượng văn hóa độc đáo của người Việt, đã trải qua hàng ngàn năm lịch sử. Và các sản phẩm được làm từ tre chính là đỉnh cao của sự kết hợp giữa",
-    "author": "",
-    "cover": "images/tin-tuc/su-hai-hoa-giua-manh-tre-va-khong-gian/181-1.webp",
-    "order": 57,
-    "created_at": "2025-07-31T07:54:28+00:00",
-    "updated_at": "2026-03-14T02:16:24+00:00"
-  },
-  {
-    "id": "legacy-su-dung-manh-tre-trang-tri-dung-cach-hop-thoi",
-    "slug": "su-dung-manh-tre-trang-tri-dung-cach-hop-thoi",
-    "title": "SỬ DỤNG MÀNH TRE TRANG TRÍ ĐÚNG CÁCH, HỢP THỜI",
-    "description": "Mành tre trang trí là sản phẩm được làm thủ công từ tre, có thể được làm thành các mẫu hoa văn, hình học trừu tượng hoặc những hình ảnh tự nhiên như cây cỏ,",
-    "author": "",
-    "cover": "images/tin-tuc/su-dung-manh-tre-trang-tri-dung-cach-hop-thoi/84.webp",
-    "order": 58,
-    "created_at": "2025-07-31T07:56:25+00:00",
-    "updated_at": "2026-03-14T02:08:05+00:00"
-  },
-  {
-    "id": "legacy-sang-tao-khong-gian-voi-manh-truc-trang-tri",
-    "slug": "sang-tao-khong-gian-voi-manh-truc-trang-tri",
-    "title": "SÁNG TẠO KHÔNG GIAN VỚI MÀNH TRÚC TRANG TRÍ",
-    "description": "Mành trúc trang trí đã trở thành một sự lựa chọn phổ biến để tạo ra không gian sống và làm việc thêm phần thoáng đãng và gần gũi với thiên nhiên. Với đặc tính",
-    "author": "",
-    "cover": "images/tin-tuc/sang-tao-khong-gian-voi-manh-truc-trang-tri/25.webp",
-    "order": 59,
-    "created_at": "2025-07-31T07:54:48+00:00",
-    "updated_at": "2026-03-14T02:15:04+00:00"
-  },
-  {
-    "id": "legacy-rem-truc-che-nang",
-    "slug": "rem-truc-che-nang",
-    "title": "RÈM TRÚC CHE NẮNG",
-    "description": "Cái nắng gay gắt của ngày hè không chỉ khiến ta khó chịu mà còn tác động tiêu cực đến không gian sống của chúng ta. Để tận hưởng một không gian trong lành và",
-    "author": "",
-    "cover": "images/tin-tuc/rem-truc-che-nang/19.webp",
-    "order": 60,
-    "created_at": "2025-07-31T07:53:31+00:00",
-    "updated_at": "2025-08-26T06:47:12+00:00"
-  },
-  {
-    "id": "legacy-rem-truc-che-nang-chong-choi-thoi-tiet-hieu-qua",
-    "slug": "rem-truc-che-nang-chong-choi-thoi-tiet-hieu-qua",
-    "title": "RÈM TRÚC CHE NẮNG: CHỐNG CHỌI THỜI TIẾT HIỆU QUẢ",
-    "description": "Nếu hỏi rằng, ở thời điểm hiện tại, điều gì thất thường nhất, thì câu trả lời đó chính là: thời tiết. Để khắc phục bất lợi ấy, công ty TNHH Tre Việt Building",
-    "author": "",
-    "cover": "images/tin-tuc/rem-truc-che-nang-chong-choi-thoi-tiet-hieu-qua/55.webp",
-    "order": 61,
-    "created_at": "2025-07-31T07:56:31+00:00",
-    "updated_at": "2026-03-14T02:07:48+00:00"
-  },
-  {
-    "id": "legacy-rem-truc-che-nang-ban-cong-gia-re-chat-luong",
-    "slug": "rem-truc-che-nang-ban-cong-gia-re-chat-luong",
-    "title": "Rèm trúc che nắng ban công giá rẻ, chất lượng",
-    "description": "Trong những ngày hè nắng nóng, nếu bạn muốn xua đi cái oi bức của thời tiết thì một tấm rèm trúc chính là lựa chọn hoàn hảo với không gian sống của bạn đấy.",
-    "author": "",
-    "cover": "images/tin-tuc/rem-truc-che-nang-ban-cong-gia-re-chat-luong/13-1.webp",
-    "order": 62,
-    "created_at": "2025-07-31T07:57:53+00:00",
-    "updated_at": "2026-03-14T02:02:17+00:00"
-  },
-  {
-    "id": "legacy-rem-tre-truc-trang-tri-trong-nha-hang-can-chu-y-dieu-gi",
-    "slug": "rem-tre-truc-trang-tri-trong-nha-hang-can-chu-y-dieu-gi",
-    "title": "Rèm tre trúc trang trí trong nhà hàng cần chú ý điều gì? - Tre Việt\n      Building",
-    "description": "Việc trang trí các không gian trong nhà hàng là một điều quan trọng trong việc thu hút và tạo ấn tượng với khách hàng. Do đó, bạn nên lựa chọn những vật dụng",
-    "author": "",
-    "cover": "images/tin-tuc/rem-tre-truc-trang-tri-trong-nha-hang-can-chu-y-dieu-gi/91.webp",
-    "order": 63,
-    "created_at": "2025-07-31T07:57:44+00:00",
-    "updated_at": "2026-03-14T02:02:41+00:00"
-  },
-  {
-    "id": "legacy-rem-tre-truc-thiet-ke-tu-nhien-doc-dao",
-    "slug": "rem-tre-truc-thiet-ke-tu-nhien-doc-dao",
-    "title": "RÈM TRE TRÚC THIẾT KẾ TỰ NHIÊN, ĐỘC ĐÁO",
-    "description": "Rèm tre trúc có nhiều ưu điểm về cả mặt thẩm mỹ lẫn tính năng sử dụng. Và trở thành một sự lựa chọn phổ biến trong trang trí nội thất hiện đại, mang đến vẻ",
-    "author": "",
-    "cover": "images/tin-tuc/rem-tre-truc-thiet-ke-tu-nhien-doc-dao/33.webp",
-    "order": 64,
-    "created_at": "2025-07-31T07:56:42+00:00",
-    "updated_at": "2026-03-14T02:07:19+00:00"
-  },
-  {
     "id": "legacy-rem-tre-trang-tri-nha-cua-ben-dep",
     "slug": "rem-tre-trang-tri-nha-cua-ben-dep",
     "title": "Rèm tre trang trí nhà cửa bền đẹp",
@@ -625,17 +438,6 @@
     "order": 65,
     "created_at": "2025-07-31T07:57:39+00:00",
     "updated_at": "2026-03-14T02:02:58+00:00"
-  },
-  {
-    "id": "legacy-rem-tre-thu-cong-khong-lo-hu-hong",
-    "slug": "rem-tre-thu-cong-khong-lo-hu-hong",
-    "title": "RÈM TRE THỦ CÔNG, KHÔNG LO HƯ HỎNG",
-    "description": "Rèm tre trở thành một lựa chọn phổ biến cho việc trang trí nội thất. Đây cũng là một giải pháp hoàn hảo cho những người yêu thích phong cách trang trí độc",
-    "author": "",
-    "cover": "images/tin-tuc/rem-tre-thu-cong-khong-lo-hu-hong/29.webp",
-    "order": 66,
-    "created_at": "2025-07-31T07:56:52+00:00",
-    "updated_at": "2026-03-14T02:04:47+00:00"
   },
   {
     "id": "legacy-op-tuong-tre-truc-xu-huong-trang-tri-noi-that-hien-dai-va-ben-vung",
@@ -693,105 +495,6 @@
     "updated_at": "2026-03-14T02:25:46+00:00"
   },
   {
-    "id": "legacy-manh-truc-treo-cua-so-can-thiet-hay-khong",
-    "slug": "manh-truc-treo-cua-so-can-thiet-hay-khong",
-    "title": "MÀNH TRÚC TREO CỬA SỔ, CẦN THIẾT HAY KHÔNG",
-    "description": "Cửa sổ là nơi đón ánh sáng và gió vào trong phòng, tuy nhiên khi tiết trời vào mùa hè sẽ dễ khiến cho chủ nhân căn phòng cảm thấy khó chịu bởi nhiệt độ nóng",
-    "author": "",
-    "cover": "images/tin-tuc/manh-truc-treo-cua-so-can-thiet-hay-khong/download205.webp",
-    "order": 74,
-    "created_at": "2025-07-31T07:54:18+00:00",
-    "updated_at": "2026-03-14T02:17:51+00:00"
-  },
-  {
-    "id": "legacy-manh-truc-trang-tri-nghe-thuat-mua-o-dau",
-    "slug": "manh-truc-trang-tri-nghe-thuat-mua-o-dau",
-    "title": "Mành trúc trang trí nghệ thuật mua ở đâu?",
-    "description": "Mành trúc trang trí là sản phẩm được làm từ cây trúc - một loại cây được trồng phổ biến tại Việt Nam. Và không chỉ có chức năng che mưa che nắng, mành trúc",
-    "author": "",
-    "cover": "images/tin-tuc/manh-truc-trang-tri-nghe-thuat-mua-o-dau/63-1.webp",
-    "order": 75,
-    "created_at": "2025-07-31T07:57:30+00:00",
-    "updated_at": "2026-03-14T02:03:15+00:00"
-  },
-  {
-    "id": "legacy-manh-truc-che-nang-tk-toi-gian-hien-dai",
-    "slug": "manh-truc-che-nang-tk-toi-gian-hien-dai",
-    "title": "MÀNH TRÚC CHE NẮNG: THIẾT KẾ TỐI GIẢN, HIỆN ĐẠI",
-    "description": "Mành trúc che nắng là một loại mành được làm từ sợi trúc hoặc tre. Thường được sử dụng để tạo ra bóng mát và giảm nhiệt độ trong không gian mở.",
-    "author": "",
-    "cover": "images/tin-tuc/manh-truc-che-nang-tk-toi-gian-hien-dai/21-1.webp",
-    "order": 76,
-    "created_at": "2025-07-31T07:54:53+00:00",
-    "updated_at": "2026-03-14T02:15:06+00:00"
-  },
-  {
-    "id": "legacy-manh-tre-truc-ve-dep-truyen-thong-trong-khong-gian-hien-dai",
-    "slug": "manh-tre-truc-ve-dep-truyen-thong-trong-khong-gian-hien-dai",
-    "title": "Mành tre trúc – Vẻ đẹp truyền thống trong không gian hiện đại! - Tre Việt\n      Building",
-    "description": "Mành tre trúc là vật liệu tự nhiên không chỉ giúp che mưa, chắn nắng mà còn có tính thẩm mỹ cao trong không gian sống hiện đại. Vật liệu vừa đáp ứng nhu cầu",
-    "author": "",
-    "cover": "images/tin-tuc/manh-tre-truc-ve-dep-truyen-thong-trong-khong-gian-hien-dai/mc3a0nh-tre-trc3bac-3_optimized.webp",
-    "order": 77,
-    "created_at": "2025-07-31T07:52:55+00:00",
-    "updated_at": "2026-03-14T02:23:34+00:00"
-  },
-  {
-    "id": "legacy-manh-tre-che-nang-va-nhung-dieu-can-biet",
-    "slug": "manh-tre-che-nang-va-nhung-dieu-can-biet",
-    "title": "MÀNH TRE CHE NẮNG VÀ NHỮNG ĐIỀU CẦN BIẾT",
-    "description": "Mành tre che nắng là một sản phẩm thủ công được làm từ cây tre - người bạn thân của nông dân Việt Nam, bạn thân của nhân dân Việt Nam. Vào đâu tre cũng sống,",
-    "author": "",
-    "cover": "images/tin-tuc/manh-tre-che-nang-va-nhung-dieu-can-biet/161.webp",
-    "order": 78,
-    "created_at": "2025-07-31T07:54:23+00:00",
-    "updated_at": "2026-03-14T02:16:54+00:00"
-  },
-  {
-    "id": "legacy-manh-sao-truc-tinh-hoa-truyen-thong-viet",
-    "slug": "manh-sao-truc-tinh-hoa-truyen-thong-viet",
-    "title": "MÀNH SÁO TRÚC – TINH HOA TRUYỀN THỐNG VIỆT",
-    "description": "Mành sáo trúc thường được tạo ra bằng cách tẩm sợi tre vào nước để làm mềm. Sau đó, dùng để tạo thành các sợi mành. Các sợi tre sau đó được dệt hoặc dệt tay",
-    "author": "",
-    "cover": "images/tin-tuc/manh-sao-truc-tinh-hoa-truyen-thong-viet/12-1.webp",
-    "order": 79,
-    "created_at": "2025-07-31T07:55:08+00:00",
-    "updated_at": "2026-03-14T02:10:59+00:00"
-  },
-  {
-    "id": "legacy-manh-sao-truc-nghe-thuat-trang-tri-cho-nha-cua-sang-trong",
-    "slug": "manh-sao-truc-nghe-thuat-trang-tri-cho-nha-cua-sang-trong",
-    "title": "Mành sáo trúc: Nghệ thuật trang trí cho nhà cửa sang trọng - Tre Việt\n      Building",
-    "description": "Mành sáo trúc là một loại vật liệu trang trí tự nhiên được sử dụng phổ biến trong hoạt động trang trí nhà cửa. Nó mang đến cho không gian sống của bạn một cảm",
-    "author": "",
-    "cover": "images/tin-tuc/manh-sao-truc-nghe-thuat-trang-tri-cho-nha-cua-sang-trong/11-2.webp",
-    "order": 80,
-    "created_at": "2025-07-31T07:57:16+00:00",
-    "updated_at": "2026-03-14T02:03:49+00:00"
-  },
-  {
-    "id": "legacy-man-sao-truc-trang-tri-sang-trong-trong-nha",
-    "slug": "man-sao-truc-trang-tri-sang-trong-trong-nha",
-    "title": "Màn sáo trúc trang trí sang trọng trong nhà",
-    "description": "Màn sáo trúc là một trong những sản phẩm nổi bật được rất nhiều người ưa chuộng và sử dụng. Cùng Tre Việt Building tìm hiểu về màn sáo trúc và xu hướng dùng",
-    "author": "",
-    "cover": "images/tin-tuc/man-sao-truc-trang-tri-sang-trong-trong-nha/z.webp",
-    "order": 81,
-    "created_at": "2025-07-31T07:57:11+00:00",
-    "updated_at": "2026-03-14T02:04:00+00:00"
-  },
-  {
-    "id": "legacy-man-sao-truc-nang-tam-khong-gian-song-cho-gia-dinh",
-    "slug": "man-sao-truc-nang-tam-khong-gian-song-cho-gia-dinh",
-    "title": "MÀN SÁO TRÚC NÂNG TẦM KHÔNG GIAN SỐNG CHO GIA ĐÌNH",
-    "description": "Màn sáo trúc là sản phẩm trang trí nội thất đậm nét văn hóa và thiên nhiên, mang lại sự thoáng mát và tạo điểm nhấn cho không gian. Mỗi sản phẩm đều có sự tự",
-    "author": "",
-    "cover": "images/tin-tuc/man-sao-truc-nang-tam-khong-gian-song-cho-gia-dinh/261.webp",
-    "order": 82,
-    "created_at": "2025-07-31T07:56:05+00:00",
-    "updated_at": "2026-03-14T02:08:46+00:00"
-  },
-  {
     "id": "legacy-mai-la-guot-giai-phap-cho-khong-gian-song-xanh-va-hien-dai",
     "slug": "mai-la-guot-giai-phap-cho-khong-gian-song-xanh-va-hien-dai",
     "title": "Mái lá guột – Giải pháp cho không gian sống xanh và hiện đại - Tre Việt\n      Building",
@@ -803,28 +506,6 @@
     "updated_at": "2026-03-14T02:25:55+00:00"
   },
   {
-    "id": "legacy-loi-ich-khi-su-dung-man-sao-tre-trong-nha",
-    "slug": "loi-ich-khi-su-dung-man-sao-tre-trong-nha",
-    "title": "Lợi ích khi sử dụng màn sáo tre trong nhà",
-    "description": "Màn sáo tre trúc - sản phẩm không quá xa lạ với người dân Việt Nam. Bạn có thể bắt gặp chúng ở bất cứ nơi đâu, có thể là quán bar, nhà hàng hay trong chính",
-    "author": "",
-    "cover": "images/tin-tuc/loi-ich-khi-su-dung-man-sao-tre-trong-nha/a.webp",
-    "order": 84,
-    "created_at": "2025-07-31T07:57:06+00:00",
-    "updated_at": "2026-04-18T12:03:33+00:00"
-  },
-  {
-    "id": "legacy-loi-ich-khi-lua-chon-rem-truc-ngoai-troi-cho-khong-gian-song",
-    "slug": "loi-ich-khi-lua-chon-rem-truc-ngoai-troi-cho-khong-gian-song",
-    "title": "Lợi ích khi lựa chọn rèm trúc ngoài trời cho không gian sống - Tre Việt\n      Building",
-    "description": "Rèm trúc là một sản phẩm có nguyên liệu từ thiên nhiên, ngoài việc tăng tính thẩm mỹ trong không gian sống còn mang lại nhiều lợi ích khác nhau. Để được hiểu",
-    "author": "",
-    "cover": "images/tin-tuc/loi-ich-khi-lua-chon-rem-truc-ngoai-troi-cho-khong-gian-song/141-1.webp",
-    "order": 85,
-    "created_at": "2025-07-31T07:57:49+00:00",
-    "updated_at": "2026-03-14T02:02:30+00:00"
-  },
-  {
     "id": "legacy-lap-dat-manh-tre-che-nang-ban-cong-the-nao-cho-dung",
     "slug": "lap-dat-manh-tre-che-nang-ban-cong-the-nao-cho-dung",
     "title": "Lắp đặt mành tre che nắng ban công thế nào cho đúng?",
@@ -834,17 +515,6 @@
     "order": 86,
     "created_at": "2025-07-31T07:55:42+00:00",
     "updated_at": "2026-03-14T02:09:42+00:00"
-  },
-  {
-    "id": "legacy-lam-moi-khong-gian-voi-rem-tre-truc",
-    "slug": "lam-moi-khong-gian-voi-rem-tre-truc",
-    "title": "LÀM MỚI KHÔNG GIAN VỚI RÈM TRE TRÚC",
-    "description": "Rèm tre trúc có thiết kế đơn giản và tinh tế, thường được cắt và làm thành các sợi tre mảnh. Sau đó được dệt lại để tạo thành một mảng rèm. Sợi tre trúc có",
-    "author": "",
-    "cover": "images/tin-tuc/lam-moi-khong-gian-voi-rem-tre-truc/ad9ab08d-9982-4f71-a7c0-d2c1f3d12470.webp",
-    "order": 87,
-    "created_at": "2025-07-31T07:53:18+00:00",
-    "updated_at": "2026-03-14T02:22:11+00:00"
   },
   {
     "id": "legacy-la-mat-voi-op-tuong-tre-truc-doc-dao",
@@ -880,28 +550,6 @@
     "updated_at": "2026-03-14T02:00:45+00:00"
   },
   {
-    "id": "legacy-kinh-nghiem-chon-man-sao-tre-cuc-chuan",
-    "slug": "kinh-nghiem-chon-man-sao-tre-cuc-chuan",
-    "title": "KINH NGHIỆM CHỌN MÀN SÁO TRE CỰC CHUẨN",
-    "description": "Màn sáo tre được tạo ra bằng cách tương đối đơn giản. Các cành tre được tán thành các sợi nhỏ và kết thành tấm lưới. Sau đó được gắn vào một khung gỗ hoặc kim",
-    "author": "",
-    "cover": "images/tin-tuc/kinh-nghiem-chon-man-sao-tre-cuc-chuan/241.webp",
-    "order": 91,
-    "created_at": "2025-07-31T07:56:10+00:00",
-    "updated_at": "2026-03-14T02:08:40+00:00"
-  },
-  {
-    "id": "legacy-khong-gian-dep-mat-tinh-te-voi-manh-tre-truc",
-    "slug": "khong-gian-dep-mat-tinh-te-voi-manh-tre-truc",
-    "title": "KHÔNG GIAN ĐẸP MẮT, TINH TẾ VỚI MÀNH TRE TRÚC",
-    "description": "Mành tre trúc có nguồn gốc từ các vùng nhiệt đới và cận nhiệt đới, nơi tre trúc mọc mạnh mẽ. Quá trình sản xuất mành yêu cầu kỹ thuật cao và sự khéo léo của",
-    "author": "",
-    "cover": "images/tin-tuc/khong-gian-dep-mat-tinh-te-voi-manh-tre-truc/20.webp",
-    "order": 92,
-    "created_at": "2025-07-31T07:54:59+00:00",
-    "updated_at": "2026-03-14T02:14:35+00:00"
-  },
-  {
     "id": "legacy-kham-pha-ve-dep-tu-nhien-cua-man-sao-truc",
     "slug": "kham-pha-ve-dep-tu-nhien-cua-man-sao-truc",
     "title": "KHÁM PHÁ VẺ ĐẸP TỰ NHIÊN CỦA MÀN SÁO TRÚC",
@@ -911,39 +559,6 @@
     "order": 93,
     "created_at": "2025-07-31T07:54:04+00:00",
     "updated_at": "2026-03-14T02:18:19+00:00"
-  },
-  {
-    "id": "legacy-huong-dan-cach-chon-lua-manh-truc-chat-luong",
-    "slug": "huong-dan-cach-chon-lua-manh-truc-chat-luong",
-    "title": "Hướng dẫn cách chọn lựa mành trúc chất lượng",
-    "description": "Mành trúc được ưa chuộng trong đời sống hằng ngày của người Việt Nam qua suốt chiều dài thế kỷ với đa ứng dụng khi có thể che nắng, mưa và dùng để trang trí",
-    "author": "",
-    "cover": "images/tin-tuc/huong-dan-cach-chon-lua-manh-truc-chat-luong/1.webp",
-    "order": 94,
-    "created_at": "2025-07-31T07:56:00+00:00",
-    "updated_at": "2026-03-14T02:09:00+00:00"
-  },
-  {
-    "id": "legacy-hoa-minh-vao-thien-nhien-voi-manh-sao-truc",
-    "slug": "hoa-minh-vao-thien-nhien-voi-manh-sao-truc",
-    "title": "HÒA MÌNH VÀO THIÊN NHIÊN VỚI MÀNH SÁO TRÚC",
-    "description": "Mành sáo trúc thường được làm từ những cây sáo trúc tươi mới, chất liệu tự nhiên và dễ dàng chế tác. Các nghệ nhân sẽ chọn cây sáo trúc có đường kính và chiều",
-    "author": "",
-    "cover": "images/tin-tuc/hoa-minh-vao-thien-nhien-voi-manh-sao-truc/download206.webp",
-    "order": 95,
-    "created_at": "2025-07-31T07:54:00+00:00",
-    "updated_at": "2026-03-14T02:18:35+00:00"
-  },
-  {
-    "id": "legacy-gia-manh-tre-hien-nay-co-dat-khong",
-    "slug": "gia-manh-tre-hien-nay-co-dat-khong",
-    "title": "GIÁ MÀNH TRE HIỆN NAY CÓ ĐẮT KHÔNG?",
-    "description": "Do chịu ảnh hưởng bởi một số yếu tố, giá mành tre có thể dao động và rơi vào nhiều mức giá khác nhau. Từ vài trăm nghìn đồng đến hàng triệu đồng cho một chiếc",
-    "author": "",
-    "cover": "images/tin-tuc/gia-manh-tre-hien-nay-co-dat-khong/11-1.jpg",
-    "order": 96,
-    "created_at": "2025-07-31T07:54:13+00:00",
-    "updated_at": "2026-03-14T02:17:53+00:00"
   },
   {
     "id": "legacy-don-vi-thi-cong-op-tuong-tre-truc",
@@ -968,17 +583,6 @@
     "updated_at": "2026-03-14T02:25:23+00:00"
   },
   {
-    "id": "legacy-dia-chi-cung-cap-man-sao-tre-gia-re",
-    "slug": "dia-chi-cung-cap-man-sao-tre-gia-re",
-    "title": "ĐỊA CHỈ CUNG CẤP MÀN SÁO TRE GIÁ RẺ",
-    "description": "Màn sáo tre là một sản phẩm nội thất độc đáo và đẹp mắt, kết hợp giữa vẻ tự nhiên của tre và sự tinh tế về mặt thẩm mỹ. Với sự phát triển của xu hướng bền",
-    "author": "",
-    "cover": "images/tin-tuc/dia-chi-cung-cap-man-sao-tre-gia-re/11.jpg",
-    "order": 99,
-    "created_at": "2025-07-31T07:54:09+00:00",
-    "updated_at": "2026-03-14T02:18:08+00:00"
-  },
-  {
     "id": "legacy-cong-trinh-thi-cong-nha-tre-truc-noi-tieng",
     "slug": "cong-trinh-thi-cong-nha-tre-truc-noi-tieng",
     "title": "CÔNG TRÌNH THI CÔNG NHÀ TRE TRÚC NỔI TIẾNG",
@@ -988,39 +592,6 @@
     "order": 100,
     "created_at": "2025-07-31T07:54:32+00:00",
     "updated_at": "2026-03-14T02:16:06+00:00"
-  },
-  {
-    "id": "legacy-co-so-thi-cong-trang-tri-manh-tre-uy-tin-tai-tp-ho-chi-minh",
-    "slug": "co-so-thi-cong-trang-tri-manh-tre-uy-tin-tai-tp-ho-chi-minh",
-    "title": "Cơ sở thi công trang trí mành tre uy tín tại TP. Hồ Chí Minh - Tre Việt\n      Building",
-    "description": "Việc trang hoàng nhà cửa hay hàng quán của các chủ cơ sở kinh doanh, luôn là nhu cầu thiết yếu trong quá trình hoàn thiện kiến trúc. Và trang trí mành tre là",
-    "author": "",
-    "cover": "images/tin-tuc/co-so-thi-cong-trang-tri-manh-tre-uy-tin-tai-tp-ho-chi-minh/manh20tre202.webp",
-    "order": 101,
-    "created_at": "2025-07-31T07:55:56+00:00",
-    "updated_at": "2026-03-14T02:09:09+00:00"
-  },
-  {
-    "id": "legacy-co-nen-su-dung-manh-tre-ngoai-troi-cho-ho-gia-dinh",
-    "slug": "co-nen-su-dung-manh-tre-ngoai-troi-cho-ho-gia-dinh",
-    "title": "CÓ NÊN SỬ DỤNG MÀNH TRE NGOÀI TRỜI CHO HỘ GIA ĐÌNH?",
-    "description": "Mành tre ngoài trời là xu hướng thiết kế đem lại nhiều công năng bên cạnh việc tạo nét đẹp cho nội thất. Đặc biệt, đối với các hộ gia đình muốn theo phong",
-    "author": "",
-    "cover": "images/tin-tuc/co-nen-su-dung-manh-tre-ngoai-troi-cho-ho-gia-dinh/151.webp",
-    "order": 102,
-    "created_at": "2025-07-31T07:55:04+00:00",
-    "updated_at": "2026-03-14T02:14:19+00:00"
-  },
-  {
-    "id": "legacy-co-manh-truc-che-nang-khong-gian-them-mat-me",
-    "slug": "co-manh-truc-che-nang-khong-gian-them-mat-me",
-    "title": "CÓ MÀNH TRÚC CHE NẮNG, KHÔNG GIAN THÊM MÁT MẺ",
-    "description": "Mành trúc che nắng được làm từ các sợi trúc mềm và linh hoạt. Khi được treo lên và sắp xếp thành các lớp hoặc vòm, chúng tạo ra một bề mặt che chắn, giúp hạn",
-    "author": "",
-    "cover": "images/tin-tuc/co-manh-truc-che-nang-khong-gian-them-mat-me/141.webp",
-    "order": 103,
-    "created_at": "2025-07-31T07:53:45+00:00",
-    "updated_at": "2026-03-14T02:19:02+00:00"
   },
   {
     "id": "legacy-cay-tre-lo-o",
@@ -1056,17 +627,6 @@
     "updated_at": "2025-08-20T04:59:48+00:00"
   },
   {
-    "id": "legacy-bao-quan-manh-tre-trang-tri-sao-cho-dung",
-    "slug": "bao-quan-manh-tre-trang-tri-sao-cho-dung",
-    "title": "Bảo quản mành tre trang trí sao cho đúng?",
-    "description": "Được sản xuất từ tre với đa dạng mẫu mã và kiểu dáng, mành tre trang trí được sử dụng để che nắng, che mưa và là một vật dụng trang trí dung dị phù hợp với",
-    "author": "",
-    "cover": "images/tin-tuc/bao-quan-manh-tre-trang-tri-sao-cho-dung/manh-tre-truc-trang-tri206-2.webp",
-    "order": 107,
-    "created_at": "2025-07-31T07:55:47+00:00",
-    "updated_at": "2026-03-14T02:09:32+00:00"
-  },
-  {
     "id": "legacy-bao-gia-thi-cong-nha-tre-truc",
     "slug": "bao-gia-thi-cong-nha-tre-truc",
     "title": "Báo giá thi công nhà tre trúc",
@@ -1087,17 +647,6 @@
     "order": 109,
     "created_at": "2025-07-31T07:55:28+00:00",
     "updated_at": "2026-03-14T02:10:13+00:00"
-  },
-  {
-    "id": "legacy-bao-gia-manh-tre-thi-truong-hien-nay",
-    "slug": "bao-gia-manh-tre-thi-truong-hien-nay",
-    "title": "BÁO GIÁ MÀNH TRE THỊ TRƯỜNG HIỆN NAY",
-    "description": "Giá mành tre là yếu tố ảnh hưởng trực tiếp đến quyết định mua sắm của khách hàng. Do đó, bạn nên lựa chọn địa điểm cung cấp chất lượng, giá cả phải chăng. Bài",
-    "author": "",
-    "cover": "images/tin-tuc/bao-gia-manh-tre-thi-truong-hien-nay/221.webp",
-    "order": 110,
-    "created_at": "2025-07-31T07:56:16+00:00",
-    "updated_at": "2026-03-14T02:08:20+00:00"
   },
   {
     "id": "legacy-bao-gia-manh-tre-tai-khu-vuc-tp-hcm",

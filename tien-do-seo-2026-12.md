@@ -67,6 +67,12 @@ Tháng 2–3:
    - Ảnh của các bài bị gộp giữ nguyên trong `html/images/` (có trang khác đang dùng ảnh trong thư mục bài mái lá guột)
    - Danh sách: tin tức 107 → 103 bài, dự án 26 → 25. Kiểm tra `_redirects`: mọi đích đều tồn tại, không có chuỗi chuyển hướng. Đã thử `wrangler dev`: 6 URL trả 301 đúng
 
+3. **Ngày 1, đợt 3 (01/12/2026): Nhóm B, gộp 41 bài mành tre, rèm trúc, mành sáo về 7 trang trụ** (Đại ca duyệt bảng ánh xạ)
+   - Trụ được bổ sung các mục hay nhất, không trùng ý, lấy nguyên chữ từ bài gộp (chi tiết từng mục ở sổ đợt 3); thêm đoạn "Xem thêm" link chéo giữa 6 trụ + trang sản phẩm
+   - 41 bài xoá khỏi `data/`, 82 dòng 301 (2 dạng URL); danh sách tin tức còn 62 bài, 7 trang → 301 `/tin-tuc/page/8..12` về `/tin-tuc/` (thay rule cũ page/12 → page/11)
+   - Sửa 42 link đi qua chuyển hướng: 40 khung "Bài viết mới" cố định trong bài cũ trỏ tới bài mái lá guột đã gộp ở nhóm A + 2 link nội dung → trỏ thẳng trang đích (chỉ đổi đường link)
+   - Kiểm tra: 0 link hỏng, 0 link qua chuyển hướng (audit_links), `_redirects` 142 rule không đích hỏng/chuỗi; `wrangler dev`: 82/82 URL 301 đúng đích
+
 ## Sổ theo dõi Ngày 1 (đọc mục này khi Đại ca bảo "check tiến độ")
 
 ### Vì sao làm
@@ -157,7 +163,7 @@ Bài chép gần y nguyên (giống 79–98%, phần lớn trùng cả tiêu đ�
 - [ ] +1 tuần (08/12): so 01–07/12 với 24–30/11 cho 4 trang đích; trang Lập chỉ mục: 5 URL sang "Page with redirect"
 - [ ] +1 tháng (01/01/2027): so 31 ngày; quyết định đảo chiều cặp nhà tre mái lá nếu cần
 
-## Nhóm B: cụm mành tre, rèm trúc (CHỜ ĐẠI CA DUYỆT, chưa làm)
+## Nhóm B: cụm mành tre, rèm trúc (Đại ca duyệt 01/12/2026, ĐÃ LÀM, xem "Sổ theo dõi Ngày 1, đợt 3")
 
 47 bài cùng đăng 31/07/2025 (khoảng 46% số bài tin tức). 68 ngày GSC: 8 bài có nhấp (tổng 10 nhấp), 39 bài 0 nhấp, khoảng 28 bài chưa từng hiển thị; phần lớn "Discovered – currently not indexed". Đề xuất giữ 6 bài trụ + trang sản phẩm, mỗi trang 1 ý định tìm kiếm; bài trụ được viết lại/bổ sung các ý hay nhất của các bài gộp vào (bài trụ hiện yếu, không phải trang top nên được sửa chữ); 41 bài còn lại 301 về trụ.
 
@@ -173,3 +179,35 @@ Bài chép gần y nguyên (giống 79–98%, phần lớn trùng cả tiêu đ�
 
 (Tất cả slug bài gộp nằm trong /tin-tuc/. Số trong ngoặc: nhấp / hiển thị 68 ngày; không ghi = 0 / 0.)
 Cách làm khi được duyệt: mỗi trụ gom các mục hay nhất (không trùng) của bài gộp vào, thêm link qua lại giữa các trụ và về trang sản phẩm; 301 bài gộp; ghi mốc đo + checklist như các đợt trước. "rèm tre" đang tăng (15 → 171 hiển thị) nên ưu tiên T2, T4.
+
+## Sổ theo dõi Ngày 1, đợt 3 (nhóm B: mành tre, rèm trúc)
+
+### Vì sao làm
+47 bài cùng đăng 31/07/2025 (46% số tin tức) viết đi viết lại cùng vài chủ đề; 68 ngày GSC chỉ 10 nhấp, phần lớn "Discovered – currently not indexed" → Google coi là trang mỏng/trùng, làm loãng tín hiệu và tốn lượt thu thập (báo cáo mục 6, 7.1). Gom thành 6 bài trụ dày + trang sản phẩm để mỗi ý định tìm kiếm có 1 trang mạnh.
+
+### Đã làm
+| Trụ | Đổi tiêu đề / mô tả | Mục chèn thêm (nguồn) |
+|---|---|---|
+| T0 /san-pham/manh-tre-truc-trang-tri/ | Không | "Cách lắp đặt mành tre chuẩn" (co-so-thi-cong-…) |
+| T1 /tin-tuc/thiet-ke-tu-nhien-dep-mat-voi-manh-tre-truc/ | Có. Cũ: "THIẾT KẾ TỰ NHIÊN, ĐẸP MẮT VỚI MÀNH TRE TRÚC" → "Mành tre trúc là gì? Phân loại, cách trang trí đẹp và lưu ý khi sử dụng" | Là gì/phân loại, Nguồn gốc, Các kiểu được chọn nhiều, Lợi ích, Cách trang trí đẹp, Sử dụng đúng cách, Mành trúc trong khu nghỉ dưỡng (3.551 chữ) |
+| T2 /tin-tuc/rem-tre-trang-tri-nha-cua-ben-dep/ | Không (đang lên với "rèm tre", giữ nguyên) | Nguồn gốc, Xu hướng, Thiết kế độc đáo, Lưu ý khi dùng, Lưu ý trong nhà hàng, Cách vệ sinh (2.159 chữ) |
+| T3 /tin-tuc/tim-hieu-ve-manh-tre-va-cach-lua-chon-de-trang-tri-trong-nha/ | Có. Cũ: "Tìm hiểu về mành tre và cách lựa chọn để trang trí trong nhà" → "Tìm hiểu về mành tre: cách lựa chọn, quy trình sản xuất và cách bảo quản" | Quy trình sản xuất, Cách chọn mua, Kinh nghiệm chọn màn sáo, Vệ sinh/bảo quản (2.008 chữ) |
+| T4 /tin-tuc/lap-dat-manh-tre-che-nang-ban-cong-the-nao-cho-dung/ | Có. Cũ: "Lắp đặt mành tre che nắng ban công thế nào cho đúng?" → "Mành tre, rèm trúc che nắng ban công, ngoài trời: ưu điểm, mẫu đẹp và cách lắp đặt" | Ưu điểm, Có nên dùng, Dùng bao lâu, Mẫu phổ biến, Ban công, Cửa sổ, Cách chọn, Lưu ý lắp ngoài trời, Giá (3.534 chữ) |
+| T5 /tin-tuc/kham-pha-ve-dep-tu-nhien-cua-man-sao-truc/ | Có. Cũ: "KHÁM PHÁ VẺ ĐẸP TỰ NHIÊN CỦA MÀN SÁO TRÚC" → "Mành sáo trúc là gì? Lợi ích, cách dùng trong nhà, quán cà phê và báo giá" | Là gì, Sản xuất, Lợi ích, Dùng ở đâu, Quán cà phê, Nhà hàng, Bảo quản, Báo giá màn sáo (2.921 chữ) |
+| T6 /tin-tuc/bao-gia-manh-tre-tai-khu-vuc-tp-hcm/ | Không (sửa lỗi chữ "ở cửa bạn" → "của bạn") | Cách chọn mành phù hợp nhà ở |
+Mô tả (meta description) viết lại cho T1, T3, T4, T5 theo nội dung mới. KHÔNG đổi `updated_at` (để 6 bài cũ không nhảy lên đầu "tin mới" trang chủ). Ảnh bài gộp giữ nguyên chỗ cũ trong `html/images/tin-tuc/<slug>/`.
+
+### Mốc đo TRƯỚC khi sửa
+Xem bảng ánh xạ nhóm B ở trên (68 ngày 23/09–29/11: nhấp / hiển thị từng bài). Tổng cụm 47 bài: 10 nhấp, khoảng 2.300 hiển thị. Truy vấn theo dõi (A 23/09–26/10 → B 27/10–29/11, hiển thị / vị trí): "rèm tre" 15 → 171 / 9,1 → 7,2; "mành tre" 20 → 22 / 34,6 → 29,4; "mành tre trang trí" 3 → 10 / 36 → 23,1; "rem tre" 0 → 33 / 6,5; "sáo tre" 6 → 8 / 10,7 → 10. Sitemap: 153 → 107 URL sau nhóm A + B.
+
+### Kỳ vọng và rủi ro
+- Kỳ vọng (ước tính): sau 4–8 tuần, 6 trụ được lập chỉ mục hết; cụm mành/rèm từ ~2.300 lên ≥ 3.000 hiển thị/68 ngày và có ≥ 20 nhấp; "rèm tre" giữ ≤ 7, "mành tre" lên < 20. Tỷ lệ lập chỉ mục sitemap tăng mạnh (bớt khoảng 25 URL "Discovered – not indexed")
+- Rủi ro: 1–3 tuần đầu hiển thị cụm có thể giảm khi Google xử lý 82 chuyển hướng; 4 trụ đổi tiêu đề có thể dao động truy vấn cũ; trang danh sách tin tức còn 7 trang (trang chủ vẫn hiện 12 tin mới nhất)
+- Lưu ý chưa xử lý: (1) giá mành tre 2 phiên bản: bảng hiện dùng 210.000–230.000 đ/m² (trang sản phẩm + T6), 2 bài đã gộp ghi 230.000–250.000 đ/m² cho "nan nhỏ 2 mặt cạo vỏ", em KHÔNG chép giá này, chờ Đại ca xác nhận giá đúng; (2) một số ảnh có tên file cho thấy lấy từ website khác (vd `page20not20found20_20hunter20douglas.webp`, `bambutae28099s20mak…`) nên thay bằng ảnh công trình thật
+- Hoàn tác: `git revert` commit nhóm B (khôi phục 41 bài + bỏ 82 rule + trả nội dung trụ) rồi build + push
+
+### Kiểm tra theo mốc (chung lịch với Ngày 1)
+- [ ] +1 ngày (02/12): mẫu 10 URL gộp trả 301 trên site thật (purge cache nếu còn 200); sitemap 107 URL
+- [ ] +3 ngày (04/12): URL Inspection 6 trụ: "Last crawl" ≥ 01/12; yêu cầu lập chỉ mục trụ nào chưa được đọc
+- [ ] +1 tuần (08/12): GSC hiển thị/vị trí 6 trụ + các truy vấn ở trên; trang Lập chỉ mục: số "Discovered – not indexed" (trước: 45)
+- [ ] +1 tháng (01/01/2027): so 31 ngày cụm mành/rèm; quyết định viết thêm nội dung cho trụ nào còn yếu, thay ảnh lấy từ web khác
