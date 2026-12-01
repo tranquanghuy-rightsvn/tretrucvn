@@ -12,7 +12,7 @@ Tuần 1–2:
   - [x] "Thi công nhà chòi tre trọn gói, giá rẻ" → bài Smart content "Thi công nhà tre, chòi tre trọn gói" (Ngày 1)
   - [ ] "Cách xử lý chống mối mọt cho tre từ A đến Z" → /tin-tuc/xu-ly-tre-chong-moi-mot/
   - [ ] "Tre Việt Building đơn vị thi công nhà tre trúc… 2026" + "Nhà tre là gì? Đơn vị thi công nhà tre…" → 1 trang dịch vụ nhà tre
-- [ ] Khôi phục trang cây tre luồng (/san-pham/cay-tre-luong-xu-ly-chat-luong-so-1/)
+- [x] Khôi phục trang cây tre luồng (/san-pham/cay-tre-luong-xu-ly-chat-luong-so-1/) (Ngày 1)
 - [x] 4 chuyển hướng 301 cho URL cũ đang 404, sitemap ghi đúng ngày sửa, sửa 2 sản phẩm lỗi dữ liệu cấu trúc (Ngày 1)
 
 Tuần 2–6:
@@ -40,3 +40,10 @@ Tháng 2–3:
      - Dữ liệu cấu trúc sản phẩm chưa có giá ("Giá bán: Liên hệ"): Chòi Tre, Nhà Bungalow Tre (danh mục thi công) đổi `Product` → `Service` (Search Console báo lỗi thiếu "offers"); Cây tre luồng (/san-pham/cay-tre-luong/), Mái lá guộc bỏ khối `Product` (không đủ điều kiện khi thiếu giá). 7 sản phẩm có giá giữ nguyên từng byte
      - Sitemap `lastmod` lấy ngày commit git cuối cùng của file nguồn (data/…/detail.json, content/…html, html/<trang tĩnh>/index.html), bỏ qua commit chuyển trang cũ 30/09. Trước đây trang chủ và danh mục kẹt 06/09, bài sửa bằng script (19/10, 25/10) không đổi ngày. 128/157 URL đổi ngày, không URL nào lùi ngày
      - Đã thử bằng `wrangler dev`: 4 URL cũ trả 301 đúng đích
+   - Khôi phục trang cây tre luồng (báo cáo mục 6.3), Đại ca duyệt: gộp 2 trang sản phẩm trùng chủ đề, lấy trang cũ làm đích
+     - `/san-pham/cay-tre-luong-xu-ly-chat-luong-so-1/` (đích): trước 28/10 có 22 lượt nhấp, vị trí 7,5, có giá 28.500 ₫; sau 28/10 tụt vị trí 18,4
+     - `/san-pham/cay-tre-luong/` (tạo qua CMS 20/09, cùng chủ đề, tiêu đề gần như trùng): xoá khỏi `data/`, 301 cả 2 dạng URL về trang đích
+     - Chép 3 phần trang đích chưa có: "Đặc điểm nhận biết cây tre luồng", "Đặc tính sinh học và sinh thái học", "Kỹ thuật trồng, khai thác và xử lý tre luồng" (3 ảnh chuyển sang WebP, khoảng 1 MB → 64 đến 97 KB, có width/height), thêm link sang bài quy trình xử lý tre luồng. Bảng giá 2 trang giống nhau nên giữ bảng cũ
+     - Sửa chữ trên trang đích: tiêu đề mục đang là cả đoạn văn ("còn gọi là cây luồng…") → đoạn văn thường; "tai" → "tại"; đoạn mở đầu "là nguyên liệu…" → "Cây tre luồng là nguyên liệu…". KHÔNG đổi title, mô tả, H1, URL
+     - Link trong 2 bài Smart content (quy trình xử lý tre luồng, cây le rừng) đổi từ `/san-pham/cay-tre-luong/` sang trang đích. Danh sách sản phẩm còn 10 (sidebar, /cua-hang/, /nguyen-lieu-tre-truc/ hiện trang đích thay cho trang bị gộp)
+     - Đã thử bằng `wrangler dev`: 301 đúng
