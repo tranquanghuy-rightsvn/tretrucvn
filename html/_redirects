@@ -46,3 +46,6 @@
 # 01/12/2026: gộp 2 trang cây tre luồng trùng chủ đề (báo cáo SEO 12/2026 mục 6.3) -> trang cũ có lịch sử top
 /san-pham/cay-tre-luong /san-pham/cay-tre-luong-xu-ly-chat-luong-so-1/ 301
 /san-pham/cay-tre-luong/ /san-pham/cay-tre-luong-xu-ly-chat-luong-so-1/ 301
+# 01/12/2026: gộp bài chống mối mọt trùng chủ đề (báo cáo SEO 12/2026 mục 6.1) -> bài đang top
+/tin-tuc/cach-xu-ly-chong-moi-mot-cho-tre-tu-a-z-chuan-ky-thuat /tin-tuc/xu-ly-tre-chong-moi-mot/ 301
+/tin-tuc/cach-xu-ly-chong-moi-mot-cho-tre-tu-a-z-chuan-ky-thuat/ /tin-tuc/xu-ly-tre-chong-moi-mot/ 301

@@ -10,7 +10,7 @@ Tuần 1–2:
 - [ ] Tạm dừng đăng bài mới trùng chủ đề với bài đang top
 - [ ] Gộp các bài tranh nhau (301), duyệt từng cặp
   - [x] "Thi công nhà chòi tre trọn gói, giá rẻ" → bài Smart content "Thi công nhà tre, chòi tre trọn gói" (Ngày 1)
-  - [ ] "Cách xử lý chống mối mọt cho tre từ A đến Z" → /tin-tuc/xu-ly-tre-chong-moi-mot/
+  - [x] "Cách xử lý chống mối mọt cho tre từ A đến Z" → /tin-tuc/xu-ly-tre-chong-moi-mot/ (Ngày 1)
   - [ ] "Tre Việt Building đơn vị thi công nhà tre trúc… 2026" + "Nhà tre là gì? Đơn vị thi công nhà tre…" → 1 trang dịch vụ nhà tre
 - [x] Khôi phục trang cây tre luồng (/san-pham/cay-tre-luong-xu-ly-chat-luong-so-1/) (Ngày 1)
 - [x] 4 chuyển hướng 301 cho URL cũ đang 404, sitemap ghi đúng ngày sửa, sửa 2 sản phẩm lỗi dữ liệu cấu trúc (Ngày 1)
@@ -47,3 +47,10 @@ Tháng 2–3:
      - Sửa chữ trên trang đích: tiêu đề mục đang là cả đoạn văn ("còn gọi là cây luồng…") → đoạn văn thường; "tai" → "tại"; đoạn mở đầu "là nguyên liệu…" → "Cây tre luồng là nguyên liệu…". KHÔNG đổi title, mô tả, H1, URL
      - Link trong 2 bài Smart content (quy trình xử lý tre luồng, cây le rừng) đổi từ `/san-pham/cay-tre-luong/` sang trang đích. Danh sách sản phẩm còn 10 (sidebar, /cua-hang/, /nguyen-lieu-tre-truc/ hiện trang đích thay cho trang bị gộp)
      - Đã thử bằng `wrangler dev`: 301 đúng
+   - Gộp bài chống mối mọt (báo cáo mục 6.1), Đại ca duyệt: đích là bài đang top `/tin-tuc/xu-ly-tre-chong-moi-mot/` (75 → 45 lượt nhấp, vị trí 4,4)
+     - Bài `/tin-tuc/cach-xu-ly-chong-moi-mot-cho-tre-tu-a-z-chuan-ky-thuat/` (đăng qua CMS 24/10, 2 lượt nhấp): xoá khỏi `data/`, 301 cả 2 dạng URL về bài đích
+     - Chèn vào bài đích (sau đoạn mở đầu) 2 phần bài đích chưa có: "Cây tre có bị mối mọt không?" và "Lợi ích của việc xử lý chống mối mọt cho tre" (5 mục nhỏ), 2 ảnh WebP có width/height, sửa lỗi chữ "tránh khói" → "tránh khỏi". Bài đích CHỈ thêm dòng, không dòng nào bị sửa/xoá: title, mô tả, H1, URL, ngày giữ nguyên (không đổi `updated_at` để bài không nhảy lên đầu danh sách)
+     - Link trong bài Smart content "Quy trình xử lý tre luồng" đổi sang bài đích
+     - Đã thử bằng `wrangler dev`: 301 đúng
+   - Search Console: yêu cầu lập chỉ mục `/san-pham/cay-tre-luong-xu-ly-chat-luong-so-1/`; bấm "Validate fix" lỗi Product snippets (Chòi Tre, Nhà Bungalow Tre), Google bắt đầu kiểm tra 01/12/2026
+   - Lưu ý: trang cây tre luồng có `updated_at` mới nên đứng đầu danh sách "sản phẩm mới" ở sidebar
