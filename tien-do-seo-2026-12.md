@@ -78,6 +78,7 @@ Tháng 2–3:
    - Thẻ sản phẩm viết cố định ghi 170.000 ₫ → 210.000 ₫: 66 khung sidebar trong bài cũ (`legacy_sidebar_html`), khối sản phẩm nổi bật trang chủ (`html/index.html`), "sản phẩm liên quan" của /san-pham/thi-cong-lop-mai-la-lop-guoc/ và /san-pham/thi-cong-op-tre-truc-trang-tri/ (`legacy_related_html`)
    - Bảng giá màn sáo (trụ T5): dòng "Mành tre cao cấp" 175.000–190.000 → 210.000–230.000/m². Giữ nguyên: mành tăm tre 170–180k, mành sáo trúc 100–120k, mành sáo nứa 170–190k (sản phẩm khác); "170.000 VNĐ/m²" ở /san-pham/nha-tre/ là giá ốp tre theo đường kính, không liên quan
    - Trang chủ chỉ đổi đúng 1 dòng giá
+   - Search Console 01/12: yêu cầu lập chỉ mục 6 trụ nhóm B + /san-pham/manh-tre-truc-trang-tri/ (sau khi Đại ca Purge Everything)
 
 ## Sổ theo dõi Ngày 1 (đọc mục này khi Đại ca bảo "check tiến độ")
 
