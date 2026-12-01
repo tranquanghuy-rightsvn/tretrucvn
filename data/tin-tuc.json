@@ -462,28 +462,6 @@
     "updated_at": "2026-03-14T01:58:00+00:00"
   },
   {
-    "id": "legacy-thi-cong-nha-tre-mai-la-giai-phap-kien-truc-xanh-tiet-kiem-va-ben-vung",
-    "slug": "thi-cong-nha-tre-mai-la-giai-phap-kien-truc-xanh-tiet-kiem-va-ben-vung",
-    "title": "Thi công nhà tre mái lá: Giải pháp kiến trúc xanh, tiết kiệm và bền vững",
-    "description": "Khi thế giới đang phải đối mặt với vấn đề biến đổi khí hậu, đô thị hóa tăng nhanh và các giá trị truyền thống đang dần bị mai một thì có một xu hướng kiến",
-    "author": "",
-    "cover": "images/tin-tuc/thi-cong-nha-tre-mai-la-giai-phap-kien-truc-xanh-tiet-kiem-va-ben-vung/z6844637053345_1711bcddca86579384bf576a209dbb10.webp",
-    "order": 49,
-    "created_at": "2025-07-31T07:51:28+00:00",
-    "updated_at": "2026-03-14T02:26:26+00:00"
-  },
-  {
-    "id": "legacy-thi-cong-nha-tre-co-uu-diem-gi-luu-y-de-xay-dung-nha-tre-mai-la-dep-ma-ban-can-biet",
-    "slug": "thi-cong-nha-tre-co-uu-diem-gi-luu-y-de-xay-dung-nha-tre-mai-la-dep-ma-ban-can-biet",
-    "title": "Thi công nhà tre có ưu điểm gì? Lưu ý để xây dựng nhà tre mái lá đẹp mà\n      bạn cần biết",
-    "description": "Nhà tre mái lá đã và đang trở thành xu hướng thiết kế được ưa chuộng trong các công trình homestay, quán cà phê, nhà hàng, spa, resort nhờ vẻ đẹp mộc mạc,",
-    "author": "",
-    "cover": "images/tin-tuc/thi-cong-nha-tre-co-uu-diem-gi-luu-y-de-xay-dung-nha-tre-mai-la-dep-ma-ban-can-biet/z6844633356406_d809c6d164abe9e81e0f1c6d163b0e17.webp",
-    "order": 50,
-    "created_at": "2025-07-31T07:51:21+00:00",
-    "updated_at": "2026-03-14T02:28:05+00:00"
-  },
-  {
     "id": "legacy-thi-cong-manh-tre-ngoai-troi",
     "slug": "thi-cong-manh-tre-ngoai-troi",
     "title": "Thi công mành tre ngoài trời rẻ đẹp",
@@ -658,28 +636,6 @@
     "order": 66,
     "created_at": "2025-07-31T07:56:52+00:00",
     "updated_at": "2026-03-14T02:04:47+00:00"
-  },
-  {
-    "id": "legacy-quy-trinh-thi-cong-mai-la-guot",
-    "slug": "quy-trinh-thi-cong-mai-la-guot",
-    "title": "Quy trình thi công mái lá guột đúng kỹ thuật, chuẩn từng chi tiết tại Tre\n      Việt Building",
-    "description": "Tre Việt Building tự hào mang đến cho quý khách hàng quy trình thi công mái lá guột bài bản, chuyên nghiệp, giàu giá trị thẩm mỹ",
-    "author": "",
-    "cover": "images/tin-tuc/quy-trinh-thi-cong-mai-la-guot/quy-trinh-thi-cong-mai-la-guot-3.webp",
-    "order": 67,
-    "created_at": "2025-08-06T14:17:03+00:00",
-    "updated_at": "2026-03-14T01:56:50+00:00"
-  },
-  {
-    "id": "legacy-quy-trinh-thi-cong-mai-la-guot-dung-ky-thuat-chuan-tung-chi-tiet-tai-tre-viet-building",
-    "slug": "quy-trinh-thi-cong-mai-la-guot-dung-ky-thuat-chuan-tung-chi-tiet-tai-tre-viet-building",
-    "title": "Quy trình thi công mái lá guột đúng kỹ thuật, chuẩn từng chi tiết tại Tre\n      Việt Building",
-    "description": "Giữa nhịp sống đô thị hiện đại, mái lá guột như một nét chấm phá độc đáo, đưa con người ta trở về với cảm giác mộc mạc, yên bình của làng quê xưa. Không chỉ",
-    "author": "",
-    "cover": "images/tin-tuc/quy-trinh-thi-cong-mai-la-guot-dung-ky-thuat-chuan-tung-chi-tiet-tai-tre-viet-building/thi-cc3b4ng-mc3a1i-lc3a1-gue1bb99t-6_optimized.webp",
-    "order": 68,
-    "created_at": "2025-07-31T07:51:34+00:00",
-    "updated_at": "2026-03-14T02:26:13+00:00"
   },
   {
     "id": "legacy-op-tuong-tre-truc-xu-huong-trang-tri-noi-that-hien-dai-va-ben-vung",

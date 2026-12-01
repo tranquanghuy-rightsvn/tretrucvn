@@ -198,17 +198,6 @@
     "updated_at": "2026-03-14T02:31:14+00:00"
   },
   {
-    "id": "legacy-cay-tre-tam-vong",
-    "slug": "cay-tre-tam-vong",
-    "title": "Cây Tre Tầm Vông",
-    "description": "-     Dùng cây tre tầm vông để thi công nhà tre, vách ốp, trần nhà bằng măng tre.",
-    "author": "",
-    "cover": "images/du-an/cay-tre-tam-vong/z3826522121953_a05a21d4534f119599f50ca4ddef0f12.jpg",
-    "order": 20,
-    "created_at": "2025-07-31T04:48:15+00:00",
-    "updated_at": "2026-03-14T02:31:00+00:00"
-  },
-  {
     "id": "legacy-bao-gia-thi-cong-op-tran-tre-truc-tron-goi-tai-tphcm",
     "slug": "bao-gia-thi-cong-op-tran-tre-truc-tron-goi-tai-tphcm",
     "title": "Báo giá thi công ốp trần tre trúc trọn gói tại TPHCM",

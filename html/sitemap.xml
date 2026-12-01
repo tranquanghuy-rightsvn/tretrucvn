@@ -261,16 +261,6 @@
         <priority>0.6</priority>
     </url>
     <url>
-        <loc>https://tretruc.com.vn/tin-tuc/thi-cong-nha-tre-mai-la-giai-phap-kien-truc-xanh-tiet-kiem-va-ben-vung/</loc>
-        <lastmod>2026-10-19</lastmod>
-        <priority>0.6</priority>
-    </url>
-    <url>
-        <loc>https://tretruc.com.vn/tin-tuc/thi-cong-nha-tre-co-uu-diem-gi-luu-y-de-xay-dung-nha-tre-mai-la-dep-ma-ban-can-biet/</loc>
-        <lastmod>2026-10-19</lastmod>
-        <priority>0.6</priority>
-    </url>
-    <url>
         <loc>https://tretruc.com.vn/tin-tuc/thi-cong-manh-tre-ngoai-troi/</loc>
         <lastmod>2026-10-19</lastmod>
         <priority>0.6</priority>
@@ -347,16 +337,6 @@
     </url>
     <url>
         <loc>https://tretruc.com.vn/tin-tuc/rem-tre-thu-cong-khong-lo-hu-hong/</loc>
-        <lastmod>2026-10-19</lastmod>
-        <priority>0.6</priority>
-    </url>
-    <url>
-        <loc>https://tretruc.com.vn/tin-tuc/quy-trinh-thi-cong-mai-la-guot/</loc>
-        <lastmod>2026-10-19</lastmod>
-        <priority>0.6</priority>
-    </url>
-    <url>
-        <loc>https://tretruc.com.vn/tin-tuc/quy-trinh-thi-cong-mai-la-guot-dung-ky-thuat-chuan-tung-chi-tiet-tai-tre-viet-building/</loc>
         <lastmod>2026-10-19</lastmod>
         <priority>0.6</priority>
     </url>
@@ -602,7 +582,7 @@
     </url>
     <url>
         <loc>https://tretruc.com.vn/du-an/thi-cong-nha-tre-mai-la/</loc>
-        <lastmod>2026-10-19</lastmod>
+        <lastmod>2026-12-01</lastmod>
         <priority>0.6</priority>
     </url>
     <url>
@@ -672,11 +652,6 @@
     </url>
     <url>
         <loc>https://tretruc.com.vn/du-an/cay-tre-trang-tri-tai-tp-hcm/</loc>
-        <lastmod>2026-10-19</lastmod>
-        <priority>0.6</priority>
-    </url>
-    <url>
-        <loc>https://tretruc.com.vn/du-an/cay-tre-tam-vong/</loc>
         <lastmod>2026-10-19</lastmod>
         <priority>0.6</priority>
     </url>

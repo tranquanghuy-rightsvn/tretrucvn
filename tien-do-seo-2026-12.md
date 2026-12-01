@@ -60,6 +60,13 @@ Tháng 2–3:
      - CSS `blocks.css`: thêm khoảng cách cho đoạn sau danh sách trong FAQ (`.tv-faq-a ul+p`)
      - Đã thử bằng `wrangler dev`: 301 đúng
 
+2. **Ngày 1, đợt 2 (01/12/2026): Nhóm A, gộp 5 bài chép gần y nguyên** (rà toàn site bằng so nội dung + số liệu GSC; Đại ca duyệt)
+   - Cách tìm: so thân bài 143 bài/dự án/sản phẩm (TF-IDF cụm 2 chữ, bỏ khối liên hệ chung), nhóm A = giống ≥ 79% và trùng tiêu đề
+   - Kiểm tra phần riêng: trang đích ĐÃ có đủ các mục của bài bị gộp (cùng nguồn, chỉ khác câu chữ) → KHÔNG sửa chữ trang đích nào; chỉ xoá bài trùng khỏi `data/` + 301 (cả 2 dạng có/không "/")
+   - Đổi đường link (chữ giữ nguyên) ở 2 chỗ trỏ tới bài mái lá guột bị gộp: dự án `/du-an/thi-cong-nha-tre-mai-la/` và bài Smart content cây le rừng → trỏ thẳng `/san-pham/thi-cong-lop-mai-la-lop-guoc/`
+   - Ảnh của các bài bị gộp giữ nguyên trong `html/images/` (có trang khác đang dùng ảnh trong thư mục bài mái lá guột)
+   - Danh sách: tin tức 107 → 103 bài, dự án 26 → 25. Kiểm tra `_redirects`: mọi đích đều tồn tại, không có chuỗi chuyển hướng. Đã thử `wrangler dev`: 6 URL trả 301 đúng
+
 ## Sổ theo dõi Ngày 1 (đọc mục này khi Đại ca bảo "check tiến độ")
 
 ### Vì sao làm
@@ -111,3 +118,58 @@ GSC so sánh 1 trang theo ngày: `https://search.google.com/search-console/perfo
 
 ### Kết quả theo dõi (ghi vào đây mỗi lần check)
 _(chưa có)_
+
+## Sổ theo dõi Ngày 1, đợt 2 (nhóm A)
+
+### Vì sao làm
+Bài chép gần y nguyên (giống 79–98%, phần lớn trùng cả tiêu đề) khiến Google phải chọn 1 trong 2 bản, thường bỏ cả hai (nhiều bài "Discovered/Crawled – currently not indexed"). Gộp về 1 bản giúp Google dồn tín hiệu và bớt trang mỏng trong sitemap (báo cáo mục 6.2, 7.1).
+
+### Đã làm (commit: xem `git log` dòng "nhóm A")
+| Bài gộp đi (301) | Giống | Trang đích |
+|---|---|---|
+| /tin-tuc/quy-trinh-thi-cong-mai-la-guot/ | 98% với bài dưới, 73% với đích | /san-pham/thi-cong-lop-mai-la-lop-guoc/ |
+| /tin-tuc/quy-trinh-thi-cong-mai-la-guot-dung-ky-thuat-chuan-tung-chi-tiet-tai-tre-viet-building/ | 74% với đích | /san-pham/thi-cong-lop-mai-la-lop-guoc/ |
+| /tin-tuc/thi-cong-nha-tre-co-uu-diem-gi-luu-y-de-xay-dung-nha-tre-mai-la-dep-ma-ban-can-biet/ | 97% | /du-an/thi-cong-nha-tre/ |
+| /tin-tuc/thi-cong-nha-tre-mai-la-giai-phap-kien-truc-xanh-tiet-kiem-va-ben-vung/ | 86% | /du-an/thi-cong-nha-tre-mai-la/ |
+| /du-an/cay-tre-tam-vong/ | 79% | /san-pham/cay-tre-tam-vong-da-qua-xu-ly-so-1/ |
+
+### Mốc đo TRƯỚC khi sửa (GSC; A = 23/09–26/10, B = 27/10–29/11; "68 ngày" = 23/09–29/11)
+| Trang | 68 ngày: nhấp / hiển thị / vị trí | A → B nhấp, hiển thị | Lập chỉ mục |
+|---|---|---|---|
+| ĐÍCH /san-pham/thi-cong-lop-mai-la-lop-guoc/ | 23 / 1.069 / 5,0 | 16 → 7; 617 → 452 | Có |
+| gộp /tin-tuc/quy-trinh-thi-cong-mai-la-guot/ | 0 / 0 | | Không có trong GSC |
+| gộp /tin-tuc/quy-trinh-thi-cong-mai-la-guot-dung-ky-thuat-…/ | 0 / 0 | | Discovered – not indexed |
+| ĐÍCH /du-an/thi-cong-nha-tre/ | 0 / 25 / 16,4 | 0 → 0; 0 → 25 | Có |
+| gộp /tin-tuc/thi-cong-nha-tre-co-uu-diem-gi-…/ | 0 / 0 | | Discovered – not indexed |
+| ĐÍCH /du-an/thi-cong-nha-tre-mai-la/ | 1 / 144 / 21,2 | 1 → 0; 108 → 36 (vị trí 15,5 → 38,4) | Có |
+| gộp /tin-tuc/thi-cong-nha-tre-mai-la-giai-phap-…/ | 2 / 33 / 10,1 | 0 → 2; 0 → 33 | Có |
+| ĐÍCH /san-pham/cay-tre-tam-vong-da-qua-xu-ly-so-1/ | 22 / 1.266 / 11,7 | 13 → 9; 943 → 323 | Có |
+| gộp /du-an/cay-tre-tam-vong/ | 3 / 194 / 12,9 | 3 → 0; 138 → 56 | Có |
+
+### Kỳ vọng và rủi ro
+- Kỳ vọng (ước tính): sau 2–4 tuần, trang đích mái lá guộc giữ vị trí ≤ 5 và hiển thị ≥ mức A (617/34 ngày); trang tầm vông về ≥ 900 hiển thị/34 ngày; /du-an/thi-cong-nha-tre-mai-la/ lấy lại vị trí < 20. Sitemap giảm 5 URL mỏng, tỷ lệ lập chỉ mục tăng
+- Rủi ro: /tin-tuc/thi-cong-nha-tre-mai-la-giai-phap-…/ đang có 2 nhấp, vị trí 10 (tốt hơn đích vị trí 21): nếu sau 2 tuần đích không lấy lại được truy vấn của bài này thì cân nhắc đảo chiều (đưa nội dung về URL tin-tuc). 1–3 tuần đầu có thể dao động
+- Hoàn tác: `git revert` commit nhóm A (khôi phục data 5 bài + bỏ 10 dòng 301) rồi build + push
+
+### Kiểm tra theo mốc (chung lịch với Ngày 1)
+- [ ] +1 ngày (02/12): 10 URL (5 bài × 2 dạng) trả 301 trên site thật; sitemap không còn 5 URL
+- [ ] +3 ngày (04/12): URL Inspection 4 trang đích có "Last crawl" ≥ 01/12
+- [ ] +1 tuần (08/12): so 01–07/12 với 24–30/11 cho 4 trang đích; trang Lập chỉ mục: 5 URL sang "Page with redirect"
+- [ ] +1 tháng (01/01/2027): so 31 ngày; quyết định đảo chiều cặp nhà tre mái lá nếu cần
+
+## Nhóm B: cụm mành tre, rèm trúc (CHỜ ĐẠI CA DUYỆT, chưa làm)
+
+47 bài cùng đăng 31/07/2025 (khoảng 46% số bài tin tức). 68 ngày GSC: 8 bài có nhấp (tổng 10 nhấp), 39 bài 0 nhấp, khoảng 28 bài chưa từng hiển thị; phần lớn "Discovered – currently not indexed". Đề xuất giữ 6 bài trụ + trang sản phẩm, mỗi trang 1 ý định tìm kiếm; bài trụ được viết lại/bổ sung các ý hay nhất của các bài gộp vào (bài trụ hiện yếu, không phải trang top nên được sửa chữ); 41 bài còn lại 301 về trụ.
+
+| Trụ (giữ) | GSC 68 ngày nhấp / hiển thị | Bài gộp vào (301) |
+|---|---|---|
+| T0 Sản phẩm: /san-pham/manh-tre-truc-trang-tri/ (mua, đơn vị thi công) | 1 / 345 | co-so-thi-cong-trang-tri-manh-tre-uy-tin-tai-tp-ho-chi-minh · manh-truc-trang-tri-nghe-thuat-mua-o-dau (0/33) |
+| T1 Mành tre trúc là gì, ứng dụng, trang trí: /tin-tuc/thiet-ke-tu-nhien-dep-mat-voi-manh-tre-truc/ | 1 / 159 | ung-dung-manh-tre-truc-trong-cuoc-song · khong-gian-dep-mat-tinh-te-voi-manh-tre-truc · manh-tre-truc-ve-dep-truyen-thong-trong-khong-gian-hien-dai · su-hai-hoa-giua-manh-tre-va-khong-gian (0/6) · trang-tri-manh-tre-cho-khong-gian (2/42) · su-dung-manh-tre-trang-tri-dung-cach-hop-thoi · sang-tao-khong-gian-voi-manh-truc-trang-tri · to-diem-khong-gian-cung-manh-truc-trang-tri · ung-dung-cua-manh-truc-trong-khu-nghi-duong (1/3) |
+| T2 Rèm tre, rèm trúc trang trí trong nhà: /tin-tuc/rem-tre-trang-tri-nha-cua-ben-dep/ | 2 / 353 | top-nhung-mau-rem-truc-doc-dao · ton-vinh-ve-dep-thuan-viet-voi-rem-truc-trang-tri (0/4) · rem-tre-truc-thiet-ke-tu-nhien-doc-dao (1/59) · lam-moi-khong-gian-voi-rem-tre-truc · rem-tre-thu-cong-khong-lo-hu-hong (0/24) · rem-tre-truc-trang-tri-trong-nha-hang-can-chu-y-dieu-gi |
+| T3 Cách chọn, bảo quản mành: /tin-tuc/tim-hieu-ve-manh-tre-va-cach-lua-chon-de-trang-tri-trong-nha/ | 1 / 238 | huong-dan-cach-chon-lua-manh-truc-chat-luong (1/64) · kinh-nghiem-chon-man-sao-tre-cuc-chuan · bao-quan-manh-tre-trang-tri-sao-cho-dung |
+| T4 Mành/rèm che nắng ngoài trời, ban công, cửa sổ: /tin-tuc/lap-dat-manh-tre-che-nang-ban-cong-the-nao-cho-dung/ | 1 / 76 | tua-nang-che-mua-da-co-manh-tre-ngoai-troi · thi-cong-manh-tre-ngoai-troi · thi-cong-lap-dat-manh-truc-che-nang-gia-tot · rem-truc-che-nang · rem-truc-che-nang-chong-choi-thoi-tiet-hieu-qua · rem-truc-che-nang-ban-cong-gia-re-chat-luong · manh-truc-treo-cua-so-can-thiet-hay-khong · manh-truc-che-nang-tk-toi-gian-hien-dai · manh-tre-che-nang-va-nhung-dieu-can-biet (0/26) · loi-ich-khi-lua-chon-rem-truc-ngoai-troi-cho-khong-gian-song (0/9) · co-nen-su-dung-manh-tre-ngoai-troi-cho-ho-gia-dinh · co-manh-truc-che-nang-khong-gian-them-mat-me |
+| T5 Mành sáo, màn sáo trúc: /tin-tuc/kham-pha-ve-dep-tu-nhien-cua-man-sao-truc/ | 0 / 36 | manh-sao-truc-tinh-hoa-truyen-thong-viet · manh-sao-truc-nghe-thuat-trang-tri-cho-nha-cua-sang-trong · man-sao-truc-trang-tri-sang-trong-trong-nha · man-sao-truc-nang-tam-khong-gian-song-cho-gia-dinh · loi-ich-khi-su-dung-man-sao-tre-trong-nha (0/7) · hoa-minh-vao-thien-nhien-voi-manh-sao-truc · dia-chi-cung-cap-man-sao-tre-gia-re (0/30) |
+| T6 Báo giá mành tre: /tin-tuc/bao-gia-manh-tre-tai-khu-vuc-tp-hcm/ | 0 / 13 | bao-gia-manh-tre-thi-truong-hien-nay · gia-manh-tre-hien-nay-co-dat-khong (0/1) |
+
+(Tất cả slug bài gộp nằm trong /tin-tuc/. Số trong ngoặc: nhấp / hiển thị 68 ngày; không ghi = 0 / 0.)
+Cách làm khi được duyệt: mỗi trụ gom các mục hay nhất (không trùng) của bài gộp vào, thêm link qua lại giữa các trụ và về trang sản phẩm; 301 bài gộp; ghi mốc đo + checklist như các đợt trước. "rèm tre" đang tăng (15 → 171 hiển thị) nên ưu tiên T2, T4.
