@@ -59,3 +59,55 @@ Tháng 2–3:
      - FAQ bài đích thêm "Nhà tre là gì?" (câu 1) và "Nhà tre có ưu và nhược điểm gì?" (câu 3), lấy chữ từ bài cũ rút gọn; FAQ còn lại đánh số lại 1–10. Các phần quy trình, lý do chọn, ưu điểm của bài "…2026" bài đích đã có nên không chép
      - CSS `blocks.css`: thêm khoảng cách cho đoạn sau danh sách trong FAQ (`.tv-faq-a ul+p`)
      - Đã thử bằng `wrangler dev`: 301 đúng
+
+## Sổ theo dõi Ngày 1 (đọc mục này khi Đại ca bảo "check tiến độ")
+
+### Vì sao làm
+Báo cáo 12/2026: lượt nhấp từ Google giảm 33% (323 → 216, so 23/09–26/10 với 27/10–29/11), 84% phần giảm nằm ở 4 trang. Nguyên nhân khả năng cao: 19 bài mới đăng 04/10–17/11 (phần lớn qua CMS) trùng chủ đề với bài đang top → Google "đổi qua đổi lại" giữa nhiều trang (vd "thi công nhà tre": 9 trang). Cách sửa: mỗi chủ đề chỉ giữ 1 trang chính, bài trùng chép phần riêng sang rồi 301 về trang chính, để Google dồn tín hiệu (link, lịch sử, lượt nhấp) về 1 trang.
+
+### Đã làm ngày 01/12/2026 (commit, để hoàn tác: `git revert <commit>` rồi build + push)
+| # | Việc | Commit | Trang đích |
+|---|---|---|---|
+| 1 | Gộp "Thi công nhà chòi tre trọn gói, giá rẻ" (CMS 24/10) | 057c914 + a6f6b35 | /tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/ |
+| 2 | 301 cho 4 URL cũ 404; Product → Service (Chòi Tre, Nhà Bungalow Tre); bỏ Product khi chưa có giá; sitemap lastmod theo git | b28f5c2 | |
+| 3 | Gộp /san-pham/cay-tre-luong/ (CMS 20/09) + chép 3 mục nội dung, sửa 3 lỗi chữ | b0ca153 | /san-pham/cay-tre-luong-xu-ly-chat-luong-so-1/ |
+| 4 | Gộp "Cách xử lý chống mối mọt cho tre từ A–Z" (CMS 24/10), bài đích CHỈ thêm 2 mục | dea29f3 | /tin-tuc/xu-ly-tre-chong-moi-mot/ |
+| 5 | Gộp "Nhà tre là gì? Đơn vị thi công nhà tre…" (CMS 07/10) + "…nhà tre trúc chuyên nghiệp, trọn gói 2026" (CMS 24/10) | 6a31bcc | /tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/ |
+
+Search Console 01/12: yêu cầu lập chỉ mục 3 trang đích; "Validate fix" lỗi Product snippets (Started 12/1/26). Đại ca đã purge cache Cloudflare 1 lần (sau việc 1–3). Còn chờ purge: `https://tretruc.com.vn/tin-tuc/don-vi-thi-cong-nha-tre-tron-goi-uy-tin-chuyen-nghiep` (bản không "/" còn trả 307 cũ).
+Sitemap sau Ngày 1: 153 URL (trước 158: bớt 5 URL đã gộp).
+
+### Mốc đo TRƯỚC khi sửa (Search Console, property https://tretruc.com.vn/)
+Giai đoạn A = 23/09–26/10, B = 27/10–29/11 (34 ngày mỗi bên). Dữ liệu GSC bắt đầu 23/09/2026.
+
+Toàn site: A 323 nhấp / 13.327 hiển thị / vị trí 7,1 → B 216 / 9.377 / 7,6. Trung bình B: 6,4 nhấp/ngày, 276 hiển thị/ngày.
+Theo tuần (nhấp / hiển thị): 02/11: 55 / 2.656 · 09/11: 41 / 1.593 · 16/11: 37 / 1.432 · 23/11: 33 / 1.570.
+GA4 Organic Search: A 390 phiên → B 288. Sitemap được lập chỉ mục: 106/158 (cập nhật GSC 27/11).
+
+| Trang đích | A: nhấp / hiển thị / vị trí | B: nhấp / hiển thị / vị trí | Ghi chú mốc |
+|---|---|---|---|
+| /tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/ | 19 / 189 / 8,8 | 0 / 20 / 37,7 | Đăng 04/10, lên nhanh 2 tuần (tuần 05/10: 16 nhấp / 105 hiển thị) rồi tụt từ tuần 19/10. "thi công nhà tre" (3 tháng): 4 nhấp / 19 / vị trí 5,9; "nhà tre": 1 / 32 / 12,3 |
+| /san-pham/cay-tre-luong-xu-ly-chat-luong-so-1/ | 22 / 1.326 / 7,5 | 0 / 84 / 18,4 | Tụt đột ngột 28/10 (trước đó 30–60 hiển thị/ngày, vị trí 6–9). Truy vấn chứa "luồng": 493 → 28 hiển thị. Vẫn được lập chỉ mục (URL Inspection 01/12) |
+| /tin-tuc/xu-ly-tre-chong-moi-mot/ | 75 / 2.740 / 4,4 | 45 / 1.773 / 4,4 | Trang nhiều khách nhất. Theo tuần hiển thị: 400 (09/11), 308 (16/11), 286 (23/11). "cách xử lý tre không bị mối mọt": 4 → 0 nhấp, vị trí 1,8 → 1,6 |
+
+Bài đã gộp (B: nhấp / hiển thị / vị trí): chòi tre giá rẻ 4 / 55 / 7 (chỉ có hiển thị từ 14/11; truy vấn "chòi tre", "tròi tre"); /san-pham/cay-tre-luong/ 0 / 95 / 7,6; chống mối mọt A–Z 2 / 80 / 10; "Nhà tre là gì? Đơn vị…" 1 / 43 (3 tháng) / 8,0; "…trọn gói 2026" 0 / 13 / 6,9.
+
+### Kỳ vọng và rủi ro
+- Lợi ích kỳ vọng (ước tính): sau 2–4 tuần, 3 trang đích lấy lại lượt hiển thị: chống mối mọt về mức ≥ 500 hiển thị/tuần như tháng 10; cây tre luồng về vị trí < 10 cho "cây luồng", "tre luồng"; bài nhà tre, chòi tre giữ vị trí ≤ 6 cho "thi công nhà tre" và có thêm "chòi tre", "nhà tre là gì". Toàn site: về ~9 nhấp/ngày sau 6 tuần (báo cáo mục 9.4)
+- Rủi ro: 1–3 tuần đầu thứ hạng có thể dao động khi Google xử lý 301; truy vấn riêng của bài bị gộp (vd "chòi tre giá rẻ") có thể chưa chuyển sang trang đích ngay; danh sách /tin-tuc/ còn 11 trang (page/12 → 301 page/11); trang cây tre luồng đứng đầu "sản phẩm mới" ở sidebar do `updated_at` mới; nếu ai đó đăng lại bài trùng slug qua CMS thì đè lên chuyển hướng
+- Không liên quan tới thay đổi (đừng nhầm): "nứa", "tre nứa", "tre mạnh tông" giảm lượt tìm từ tháng 11 nhưng vị trí giữ nguyên (mùa vụ)
+
+### Kiểm tra theo mốc
+Lệnh nhanh (site thật):
+```
+for p in /tin-tuc/thi-cong-nha-choi-tre-tron-goi-gia-re-tai-tre-viet-building/ /san-pham/cay-tre-luong/ /tin-tuc/cach-xu-ly-chong-moi-mot-cho-tre-tu-a-z-chuan-ky-thuat/ /tin-tuc/don-vi-thi-cong-nha-tre-tron-goi-uy-tin-chuyen-nghiep/ /tin-tuc/tre-viet-building-don-vi-thi-cong-nha-tre-truc-chuyen-nghiep-tron-goi-2026/ /tin-tuc/page/12/ /san-pham/cay-luong /tin-tuc/manh-tre-truc /tu-khoa/tre-tam-vong/ /du-an/op-tre-truc-trang-tri-nha-hang-heo-met-tan-binh/; do curl -s -o /dev/null -w "%{http_code} $p\n" "https://tretruc.com.vn$p"; done   # mong đợi: toàn 301
+```
+GSC so sánh 1 trang theo ngày: `https://search.google.com/search-console/performance/search-analytics?resource_id=https%3A%2F%2Ftretruc.com.vn%2F&num_of_months=3&breakdown=date&page=!https%3A%2F%2Ftretruc.com.vn%2F<đường dẫn mã hoá>` (cách đọc bảng: skill check-seo, references/chrome-gsc-ga4.md).
+
+- [ ] **+1 ngày (02/12)**: lệnh nhanh ở trên toàn 301; 3 trang đích 200 và có nội dung mới; sitemap 153 URL, không còn 5 URL đã gộp; GSC Sitemaps: ngày đọc mới. Chưa xem số liệu hiệu suất (GSC trễ 1–2 ngày, quá sớm để kết luận)
+- [ ] **+3 ngày (04/12)**: URL Inspection 3 trang đích: "Last crawl" ≥ 01/12 (Google đã đọc bản mới). URL Inspection 1–2 URL đã gộp: Google thấy chuyển hướng. GSC theo ngày 3 trang đích (dữ liệu tới ~02/12): ghi lại, chưa kết luận. Lỗi Product snippets: tiến độ validate
+- [ ] **+1 tuần (08/12)**: so 7 ngày 01–07/12 với 24–30/11 (toàn site + 3 trang đích + truy vấn "thi công nhà tre", "nhà tre", "chòi tre", "cây luồng", "tre luồng", "cách xử lý tre không bị mối mọt"). Đếm lại số trang Google thử cho "thi công nhà tre" (trước: 9). Trang Lập chỉ mục: 5 URL đã gộp chuyển sang "Page with redirect". Nếu trang đích giảm thêm > 30% so với mốc B và từ khoá chính tụt khỏi top 10 → xem URL Inspection + truy vấn của trang, cân nhắc hoàn tác đúng commit đó
+- [ ] **+1 tháng (01/01/2027)**: so 31 ngày 01–31/12 với 31 ngày 31/10–30/11; đối chiếu bảng mục tiêu báo cáo mục 9.4 (6,4 → 9 nhấp/ngày; sitemap 67% → 80%); GA4 Organic Search; quyết định bước tiếp (gom cụm mành tre/rèm trúc, liên kết nội bộ, viết lại title/description trang CTR thấp)
+
+### Kết quả theo dõi (ghi vào đây mỗi lần check)
+_(chưa có)_
