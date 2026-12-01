@@ -2,7 +2,7 @@
 
 Báo cáo: `/Users/nals_macbook_116/Desktop/smart_report/bao-cao-seo-tretruc-2026-12/` (khám ngày 01/12/2026, số liệu Search Console 23/09–29/11/2026).
 Vấn đề chính của báo cáo: lượt nhấp từ Google giảm 33% (323 → 216), 84% phần giảm từ 4 trang, nguyên nhân khả năng cao là nhiều bài cùng chủ đề tranh nhau.
-Tiến độ đợt trước (theo báo cáo 23/09/2026): `tien-do-seo.md`.
+Đợt trước (báo cáo 23/09/2026) đã lưu trữ, HẾT HIỆU LỰC: `_luu-tru/dot-seo-09-2026/` (chỉ để tra lịch sử).
 
 ## Tiếp tục ở phiên mới (đọc trước tiên)
 - Trạng thái đến hết 01/12/2026: xong Ngày 1 (4 đợt: gộp bài trùng nhà tre/chòi tre, cây tre luồng, chống mối mọt; nhóm A 5 bài chép; nhóm B 41 bài mành/rèm → 7 trụ; đồng bộ giá mành 210–230k). Sitemap 107 URL, tin tức 62 bài. Commit cuối: xem `git log` (các commit "SEO 12/2026 ngày 1…")
@@ -139,7 +139,7 @@ for p in /tin-tuc/thi-cong-nha-choi-tre-tron-goi-gia-re-tai-tre-viet-building/ /
 ```
 GSC so sánh 1 trang theo ngày: `https://search.google.com/search-console/performance/search-analytics?resource_id=https%3A%2F%2Ftretruc.com.vn%2F&num_of_months=3&breakdown=date&page=!https%3A%2F%2Ftretruc.com.vn%2F<đường dẫn mã hoá>` (cách đọc bảng: skill check-seo, references/chrome-gsc-ga4.md).
 
-- [ ] **+1 ngày (02/12)**: lệnh nhanh ở trên toàn 301; 3 trang đích 200 và có nội dung mới; sitemap 153 URL, không còn 5 URL đã gộp; GSC Sitemaps: ngày đọc mới. Chưa xem số liệu hiệu suất (GSC trễ 1–2 ngày, quá sớm để kết luận)
+- [ ] **+1 ngày (02/12)**: lệnh nhanh ở trên toàn 301; 3 trang đích 200 và có nội dung mới; sitemap 107 URL (sau cả nhóm A, B), không còn 5 URL đã gộp; GSC Sitemaps: ngày đọc mới. Chưa xem số liệu hiệu suất (GSC trễ 1–2 ngày, quá sớm để kết luận)
 - [ ] **+3 ngày (04/12)**: URL Inspection 3 trang đích: "Last crawl" ≥ 01/12 (Google đã đọc bản mới). URL Inspection 1–2 URL đã gộp: Google thấy chuyển hướng. GSC theo ngày 3 trang đích (dữ liệu tới ~02/12): ghi lại, chưa kết luận. Lỗi Product snippets: tiến độ validate
 - [ ] **+1 tuần (08/12)**: so 7 ngày 01–07/12 với 24–30/11 (toàn site + 3 trang đích + truy vấn "thi công nhà tre", "nhà tre", "chòi tre", "cây luồng", "tre luồng", "cách xử lý tre không bị mối mọt"). Đếm lại số trang Google thử cho "thi công nhà tre" (trước: 9). Trang Lập chỉ mục: 5 URL đã gộp chuyển sang "Page with redirect". Nếu trang đích giảm thêm > 30% so với mốc B và từ khoá chính tụt khỏi top 10 → xem URL Inspection + truy vấn của trang, cân nhắc hoàn tác đúng commit đó
 - [ ] **+1 tháng (01/01/2027)**: so 31 ngày 01–31/12 với 31 ngày 31/10–30/11; đối chiếu bảng mục tiêu báo cáo mục 9.4 (6,4 → 9 nhấp/ngày; sitemap 67% → 80%); GA4 Organic Search; quyết định bước tiếp (gom cụm mành tre/rèm trúc, liên kết nội bộ, viết lại title/description trang CTR thấp)
