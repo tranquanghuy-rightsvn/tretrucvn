@@ -11,7 +11,7 @@ Tuần 1–2:
 - [ ] Gộp các bài tranh nhau (301), duyệt từng cặp
   - [x] "Thi công nhà chòi tre trọn gói, giá rẻ" → bài Smart content "Thi công nhà tre, chòi tre trọn gói" (Ngày 1)
   - [x] "Cách xử lý chống mối mọt cho tre từ A đến Z" → /tin-tuc/xu-ly-tre-chong-moi-mot/ (Ngày 1)
-  - [ ] "Tre Việt Building đơn vị thi công nhà tre trúc… 2026" + "Nhà tre là gì? Đơn vị thi công nhà tre…" → 1 trang dịch vụ nhà tre
+  - [x] "Tre Việt Building đơn vị thi công nhà tre trúc… 2026" + "Nhà tre là gì? Đơn vị thi công nhà tre…" → bài Smart content nhà tre, chòi tre (Ngày 1)
 - [x] Khôi phục trang cây tre luồng (/san-pham/cay-tre-luong-xu-ly-chat-luong-so-1/) (Ngày 1)
 - [x] 4 chuyển hướng 301 cho URL cũ đang 404, sitemap ghi đúng ngày sửa, sửa 2 sản phẩm lỗi dữ liệu cấu trúc (Ngày 1)
 
@@ -54,3 +54,8 @@ Tháng 2–3:
      - Đã thử bằng `wrangler dev`: 301 đúng
    - Search Console: yêu cầu lập chỉ mục `/san-pham/cay-tre-luong-xu-ly-chat-luong-so-1/` và `/tin-tuc/xu-ly-tre-chong-moi-mot/`; bấm "Validate fix" lỗi Product snippets (Chòi Tre, Nhà Bungalow Tre), Google bắt đầu kiểm tra 01/12/2026
    - Lưu ý: trang cây tre luồng có `updated_at` mới nên đứng đầu danh sách "sản phẩm mới" ở sidebar
+   - Gộp 2 bài "đơn vị thi công nhà tre" (báo cáo mục 6.1), Đại ca duyệt: đích là bài Smart content `/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/` (19 lượt nhấp 23/09–29/11, mạnh nhất cho "thi công nhà tre"), cùng ý định tìm kiếm "đơn vị thi công nhà tre trọn gói"
+     - `/tin-tuc/don-vi-thi-cong-nha-tre-tron-goi-uy-tin-chuyen-nghiep/` (CMS 07/10, 1 lượt nhấp / 43 hiển thị) và `/tin-tuc/tre-viet-building-don-vi-thi-cong-nha-tre-truc-chuyen-nghiep-tron-goi-2026/` (CMS 24/10, 0 / 13): xoá khỏi `data/`, 301 cả 4 dạng URL về bài đích
+     - FAQ bài đích thêm "Nhà tre là gì?" (câu 1) và "Nhà tre có ưu và nhược điểm gì?" (câu 3), lấy chữ từ bài cũ rút gọn; FAQ còn lại đánh số lại 1–10. Các phần quy trình, lý do chọn, ưu điểm của bài "…2026" bài đích đã có nên không chép
+     - CSS `blocks.css`: thêm khoảng cách cho đoạn sau danh sách trong FAQ (`.tv-faq-a ul+p`)
+     - Đã thử bằng `wrangler dev`: 301 đúng

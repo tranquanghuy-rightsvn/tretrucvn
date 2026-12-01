@@ -59,6 +59,7 @@
 .tv-faq-a{padding:0 18px 18px 66px}
 .post-detail-body .tv-faq-a p{margin:0;font-size:15.5px;line-height:1.75;color:var(--color-text-muted)}
 .post-detail-body .tv-faq-a ul{margin:10px 0 0;font-size:15.5px;line-height:1.75;color:var(--color-text-muted)}
+.post-detail-body .tv-faq-a ul+p{margin-top:10px}
 .tv-faq-item::details-content{block-size:0;overflow:hidden;transition:block-size .3s ease,content-visibility .3s allow-discrete}
 .tv-faq-item[open]::details-content{block-size:auto}
 
