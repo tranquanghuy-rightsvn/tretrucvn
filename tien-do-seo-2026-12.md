@@ -5,6 +5,7 @@ Vấn đề chính của báo cáo: lượt nhấp từ Google giảm 33% (323 �
 Đợt trước (báo cáo 23/09/2026) đã lưu trữ, HẾT HIỆU LỰC: `_luu-tru/dot-seo-09-2026/` (chỉ để tra lịch sử).
 
 ## Tiếp tục ở phiên mới (đọc trước tiên)
+- Ngày 2 (02/12/2026): tiêu đề trang cây nứa + sửa kỹ thuật (kích thước ảnh, NO_LCP trang chủ, 2 H1, cache CSS); xem "Sổ theo dõi Ngày 2".
 - Trạng thái đến hết 01/12/2026: xong Ngày 1 (4 đợt: gộp bài trùng nhà tre/chòi tre, cây tre luồng, chống mối mọt; nhóm A 5 bài chép; nhóm B 41 bài mành/rèm → 7 trụ; đồng bộ giá mành 210–230k). Sitemap 107 URL, tin tức 62 bài. Commit cuối: xem `git log` (các commit "SEO 12/2026 ngày 1…")
 - Việc tiếp theo theo lịch: kiểm tra mốc **+1 ngày 02/12, +3 ngày 04/12, +1 tuần 08/12, +1 tháng 01/01/2027** cho từng đợt (checklist ở các mục "Sổ theo dõi…" bên dưới). Mỗi lần check: đo lại → ghi vào "Kết quả theo dõi" → rồi mới sửa tiếp
 - Nhóm C (để sau mốc 15/12, khi có số liệu Ngày 1; mỗi cặp cần Đại ca duyệt):
@@ -94,6 +95,14 @@ Tháng 2–3:
    - Bảng giá màn sáo (trụ T5): dòng "Mành tre cao cấp" 175.000–190.000 → 210.000–230.000/m². Giữ nguyên: mành tăm tre 170–180k, mành sáo trúc 100–120k, mành sáo nứa 170–190k (sản phẩm khác); "170.000 VNĐ/m²" ở /san-pham/nha-tre/ là giá ốp tre theo đường kính, không liên quan
    - Trang chủ chỉ đổi đúng 1 dòng giá
    - Search Console 01/12: yêu cầu lập chỉ mục 6 trụ nhóm B + /san-pham/manh-tre-truc-trang-tri/ (sau khi Đại ca Purge Everything)
+
+5. **Ngày 2 (02/12/2026): Tiêu đề trang cây nứa + sửa kỹ thuật** (Đại ca duyệt "làm luôn"; không đụng chữ/giao diện các trang đang chờ đo)
+   - /tin-tuc/cay-nua/ (trang hiển thị nhiều thứ 2 site, CTR 0,5%): thêm `seo_title` "Cây nứa là cây gì? Đặc điểm, ứng dụng, cách trồng tre nứa" (cũ: "Cây Nứa - Tre Việt Building") và `seo_description` "Cây nứa là cây gì? Đặc điểm thân, lá, mo của cây tre nứa, nơi phân bố, ứng dụng trong đời sống và kỹ thuật trồng, chăm sóc, khai thác nứa rừng." (cũ: mô tả bị cắt "…lợi ích thiết thực cho con"). H1, nội dung, URL giữ nguyên. Không hứa "phân biệt nứa với tre" vì bài không có phần đó
+   - /san-pham/mai-la-guoc/: H1 thứ 2 trong nội dung ("Tất tần tật về mái lá guộc…") → H2. Toàn site không còn trang nào 2 H1
+   - Ảnh: build tự ghi `width`/`height` thật cho mọi `<img>` thiếu (đọc header file bằng Python thuần, CI không cần Pillow), lần đầu ghi 1.915 ảnh / 118 trang; đối chiếu 312 ảnh mẫu với PIL: đúng 100%. CSS gốc thêm `img{height:auto}` để ảnh hiển thị y như cũ. Đã kiểm trang chủ, bài thường, bài Smart content, sản phẩm, cửa hàng: không ảnh nào méo
+   - Trang chủ NO_LCP: tìm ra nguyên nhân bằng cách chia nhỏ trang: slider "Tin tức" (`.news-track`) có `scroll-snap-type: x mandatory` + padding 4px → trình duyệt tự cuộn 4px lúc tải → Chrome coi là tương tác, dừng đo LCP. Sửa: `scroll-padding-inline: 4px` (vị trí snap = vị trí ban đầu, không còn cú cuộn; slider vẫn trượt như cũ). Cùng lỗi ở `.tv-gallery-track` (Smart content) → `scroll-padding-inline: 2px`. Thử ở máy: trang chủ đo được LCP (tiêu đề hero)
+   - Cache CSS: `style.css` và `blocks.css` gắn `?v=20261202a` ở mọi trang (template, build.py, 13 trang tĩnh) để trình duyệt tải CSS mới ngay (CSS cache 1 ngày; nếu dùng CSS cũ thiếu `height:auto` thì ảnh có width/height sẽ méo)
+   - Bài viết chậm trên di động (LCP 4,5 s): phần tử lớn nhất là ảnh đầu bài 110 KB; nén lại chỉ giảm 18% nên KHÔNG nén. HTML ~11 KB, CSS ~17 KB (gzip), font `swap`. Chờ đo PageSpeed trên site thật rồi quyết định bước tiếp
 
 ## Sổ theo dõi Ngày 1 (đọc mục này khi Đại ca bảo "check tiến độ")
 
@@ -233,3 +242,23 @@ Xem bảng ánh xạ nhóm B ở trên (68 ngày 23/09–29/11: nhấp / hiển 
 - [ ] +3 ngày (04/12): URL Inspection 6 trụ: "Last crawl" ≥ 01/12; yêu cầu lập chỉ mục trụ nào chưa được đọc
 - [ ] +1 tuần (08/12): GSC hiển thị/vị trí 6 trụ + các truy vấn ở trên; trang Lập chỉ mục: số "Discovered – not indexed" (trước: 45)
 - [ ] +1 tháng (01/01/2027): so 31 ngày cụm mành/rèm; quyết định viết thêm nội dung cho trụ nào còn yếu, thay ảnh lấy từ web khác
+
+## Sổ theo dõi Ngày 2 (cây nứa + kỹ thuật)
+
+### Vì sao làm
+- Cây nứa: trang đứng vị trí ~5 nhưng ít người bấm do tiêu đề chung chung, mô tả bị cắt; người tìm hỏi "nứa là cây gì", "cây nứa là cây gì", "tre nứa"… (báo cáo mục 5.3)
+- Kỹ thuật (báo cáo mục 8.2, 8.3): ảnh thiếu kích thước gây giật trang (CLS); trang chủ PageSpeed báo NO_LCP (không chấm được điểm tốc độ); 2 thẻ H1
+
+### Mốc đo TRƯỚC khi sửa
+- /tin-tuc/cay-nua/ 68 ngày (23/09–29/11): 13 nhấp / 2.556 hiển thị / vị trí 5,2 / CTR 0,5%. A → B: nhấp 6 → 7, hiển thị 1.655 → 901, vị trí 5,1 → 5,3. Truy vấn (B, hiển thị / vị trí): "cây nứa" 136 / 10,6; "tre nứa" 104 / 4,4; "nứa" 82 / 2,9; "cây nứa là cây gì" 35 / 2,1; "nứa là gì" 35 / 6,7; hầu hết 0 nhấp. Hiển thị theo tuần dao động mạnh (10 → 930) nên so theo CTR là chính
+- PageSpeed 01/12/2026: trang chủ NO_LCP (mobile + desktop, FCP mobile 2,8 s); /tin-tuc/xu-ly-tre-chong-moi-mot/ mobile 81 điểm, LCP 4,5 s, CLS 0,017; /nguyen-lieu-tre-truc/ mobile 100
+
+### Kỳ vọng và rủi ro
+- Kỳ vọng (ước tính): CTR cây nứa từ 0,5% lên ≥ 2% sau 2–4 tuần (cùng mức hiển thị ≈ +30–40 nhấp/tháng); trang chủ có điểm PageSpeed; CLS các trang giảm
+- Rủi ro: đổi tiêu đề có thể làm vị trí dao động vài ngày; nếu sau 4 tuần CTR không tăng hoặc vị trí giảm > 2 bậc thì thử tiêu đề khác hoặc trả về cũ (xoá `seo_title`/`seo_description` trong data/tin-tuc/cay-nua/detail.json)
+- Hoàn tác: `git revert` commit Ngày 2
+
+### Kiểm tra theo mốc
+- [ ] +1 ngày (03/12): site thật: <title> cây nứa mới; CSS `?v=20261202a`; xem vài trang không ảnh méo; PageSpeed trang chủ hết NO_LCP (mobile + desktop), bài chống mối mọt mobile: ghi LCP, CLS
+- [ ] +1 tuần (09/12): GSC trang cây nứa 7 ngày so 7 ngày trước: CTR, vị trí, truy vấn
+- [ ] +1 tháng (02/01/2027): CTR cây nứa 4 tuần; quyết định giữ / thử tiêu đề khác; PageSpeed lại 3 mẫu trang

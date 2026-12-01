@@ -354,10 +354,10 @@ def load_smart(section):
 BLOCK_ASSETS = [
     ("tv-slider", ["css/slider.css"], ["js/slider.js"]),
     ("tv-process", ["css/process.css"], ["js/blocks.js"]),
-    ("tv-models|tv-faq|tv-contact|tv-h2-ico", ["css/blocks.css"], []),
-    ("tv-gallery|tv-video|tv-proof", ["css/blocks.css"], ["js/media.js"]),
-    ("tv-harms|tv-callout|tv-reasons|tv-facts|tv-panel|tv-materials|tv-wm", ["css/blocks.css"], []),
-    ("tv-plan", ["css/blocks.css"], ["js/media.js"]),
+    ("tv-models|tv-faq|tv-contact|tv-h2-ico", ["css/blocks.css?v=20261202a"], []),
+    ("tv-gallery|tv-video|tv-proof", ["css/blocks.css?v=20261202a"], ["js/media.js"]),
+    ("tv-harms|tv-callout|tv-reasons|tv-facts|tv-panel|tv-materials|tv-wm", ["css/blocks.css?v=20261202a"], []),
+    ("tv-plan", ["css/blocks.css?v=20261202a"], ["js/media.js"]),
 ]
 
 
@@ -1047,7 +1047,7 @@ LISTING_PAGE_TPL = """<!doctype html>
     <meta name="twitter:description" content="{description}" />
     <meta name="twitter:image" content="{cover_url}" />
     <link rel="icon" href="{r}images/logo.webp" type="image/webp" />
-    <link rel="stylesheet" href="{r}css/style.css" />
+    <link rel="stylesheet" href="{r}css/style.css?v=20261202a" />
     <link rel="stylesheet" href="{r}css/category.css" />
     <script type="application/ld+json">
       {{
@@ -1607,6 +1607,105 @@ def build_cart_data_js(products):
 
 # ---------- main ----------
 
+# ---------- kích thước ảnh (width/height) ----------
+# 01/12/2026 (báo cáo SEO 12/2026 mục 8.2): 2.744/2.878 ảnh thiếu width/height -> trang "giật" khi
+# tải (CLS). Cuối mỗi lần build, ghi kích thước THẬT của file ảnh vào <img> nào chưa có cả width lẫn
+# height. CSS gốc có `img{height:auto}` nên ảnh hiển thị y như cũ, chỉ giữ chỗ đúng tỉ lệ khi tải.
+# Đọc header file bằng Python thuần (CI không có Pillow). Ảnh ngoài site / không đọc được: bỏ qua.
+import struct
+_IMG_DIM_CACHE = {}
+
+
+def image_size(path):
+    if path in _IMG_DIM_CACHE:
+        return _IMG_DIM_CACHE[path]
+    dim = None
+    try:
+        with open(path, "rb") as f:
+            head = f.read(64)
+            if head[:8] == b"\x89PNG\r\n\x1a\n":
+                dim = struct.unpack(">II", head[16:24])
+            elif head[:6] in (b"GIF87a", b"GIF89a"):
+                dim = struct.unpack("<HH", head[6:10])
+            elif head[:4] == b"RIFF" and head[8:12] == b"WEBP":
+                kind = head[12:16]
+                if kind == b"VP8 ":
+                    w, h = struct.unpack("<HH", head[26:30]); dim = (w & 0x3FFF, h & 0x3FFF)
+                elif kind == b"VP8L":
+                    b0, b1, b2, b3 = head[21:25]
+                    dim = (1 + (((b1 & 0x3F) << 8) | b0), 1 + (((b3 & 0xF) << 10) | (b2 << 2) | ((b1 & 0xC0) >> 6)))
+                elif kind == b"VP8X":
+                    dim = (1 + int.from_bytes(head[24:27], "little"), 1 + int.from_bytes(head[27:30], "little"))
+            elif head[:2] == b"\xff\xd8":
+                f.seek(2)
+                while True:
+                    marker = f.read(2)
+                    if len(marker) < 2 or marker[0] != 0xFF:
+                        break
+                    while marker[1] == 0xFF:
+                        marker = marker[:1] + f.read(1)
+                    m = marker[1]
+                    if m in (0xD8, 0x01) or 0xD0 <= m <= 0xD7:
+                        continue
+                    seg = f.read(2)
+                    if len(seg) < 2:
+                        break
+                    ln = struct.unpack(">H", seg)[0]
+                    if m in (0xC0, 0xC1, 0xC2, 0xC3, 0xC5, 0xC6, 0xC7, 0xC9, 0xCA, 0xCB, 0xCD, 0xCE, 0xCF):
+                        data = f.read(5)
+                        h, w = struct.unpack(">HH", data[1:5]); dim = (w, h)
+                        break
+                    f.seek(ln - 2, 1)
+    except OSError:
+        dim = None
+    if dim and (dim[0] <= 0 or dim[1] <= 0):
+        dim = None
+    _IMG_DIM_CACHE[path] = dim
+    return dim
+
+
+_IMG_TAG_RE = re.compile(r"<img\b[^>]*>", re.S)
+
+
+def add_missing_img_dims():
+    """Ghi width/height cho <img> thiếu cả hai, trên mọi html/**/index.html (idempotent)."""
+    changed_files = added = 0
+    for page in HTML.rglob("index.html"):
+        if "/admin/" in str(page).replace("\\", "/"):
+            continue
+        text = page.read_text(encoding="utf-8")
+
+        def fix(m):
+            nonlocal added
+            tag = m.group(0)
+            if re.search(r"\swidth\s*=", tag) or re.search(r"\sheight\s*=", tag):
+                return tag
+            sm = re.search(r'\ssrc\s*=\s*"([^"]+)"', tag)
+            if not sm:
+                return tag
+            src = htmllib.unescape(sm.group(1)).split("?")[0].split("#")[0]
+            if src.startswith(("http:", "https:", "data:", "//")) or not src.strip():
+                return tag
+            from urllib.parse import unquote
+            src = unquote(src)
+            path = (HTML / src.lstrip("/")) if src.startswith("/") else (page.parent / src)
+            try:
+                path = path.resolve()
+            except OSError:
+                return tag
+            dim = image_size(path) if path.is_file() else None
+            if not dim:
+                return tag
+            added += 1
+            return re.sub(r"\s*/?>$", lambda e: ' width="%d" height="%d"%s' % (dim[0], dim[1], e.group(0)), tag, count=1)
+
+        new = _IMG_TAG_RE.sub(fix, text)
+        if new != text:
+            page.write_text(new, encoding="utf-8")
+            changed_files += 1
+    print("ảnh: ghi width/height cho %d ảnh trong %d trang" % (added, changed_files))
+
+
 def main():
     cms_posts = load_json(DATA / "tin-tuc.json", [])
     legacy_posts = load_json(DATA / "legacy-tin-tuc.json", [])
@@ -1695,6 +1794,7 @@ def main():
     build_cart_data_js(products_latest)
     build_search_index(posts_latest, projects_latest, products)
     build_llms_txt(posts_latest, projects_latest, sorted(products, key=order_sort_key))
+    add_missing_img_dims()
 
     print(
         "Done: %d bai (%d trang) + %d du an (%d trang) + %d san pham | tong %d bai, %d du an, %d san pham | smart content: %d bai, %d du an"

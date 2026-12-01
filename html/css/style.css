@@ -133,6 +133,7 @@ body {
 
 img {
   max-width: 100%;
+  height: auto;
   display: block;
 }
 
@@ -1554,6 +1555,9 @@ ul {
   gap: 24px;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
+  /* scroll-padding = padding trái: vị trí snap trùng vị trí ban đầu, trình duyệt không tự cuộn 4px
+     lúc tải trang (cú cuộn đó làm Chrome dừng đo LCP -> PageSpeed báo NO_LCP cho trang chủ) */
+  scroll-padding-inline: 4px;
   scroll-behavior: smooth;
   padding: 4px 4px 12px;
   text-align: left;
