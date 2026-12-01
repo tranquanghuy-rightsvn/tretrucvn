@@ -52,5 +52,5 @@ Tháng 2–3:
      - Chèn vào bài đích (sau đoạn mở đầu) 2 phần bài đích chưa có: "Cây tre có bị mối mọt không?" và "Lợi ích của việc xử lý chống mối mọt cho tre" (5 mục nhỏ), 2 ảnh WebP có width/height, sửa lỗi chữ "tránh khói" → "tránh khỏi". Bài đích CHỈ thêm dòng, không dòng nào bị sửa/xoá: title, mô tả, H1, URL, ngày giữ nguyên (không đổi `updated_at` để bài không nhảy lên đầu danh sách)
      - Link trong bài Smart content "Quy trình xử lý tre luồng" đổi sang bài đích
      - Đã thử bằng `wrangler dev`: 301 đúng
-   - Search Console: yêu cầu lập chỉ mục `/san-pham/cay-tre-luong-xu-ly-chat-luong-so-1/`; bấm "Validate fix" lỗi Product snippets (Chòi Tre, Nhà Bungalow Tre), Google bắt đầu kiểm tra 01/12/2026
+   - Search Console: yêu cầu lập chỉ mục `/san-pham/cay-tre-luong-xu-ly-chat-luong-so-1/` và `/tin-tuc/xu-ly-tre-chong-moi-mot/`; bấm "Validate fix" lỗi Product snippets (Chòi Tre, Nhà Bungalow Tre), Google bắt đầu kiểm tra 01/12/2026
    - Lưu ý: trang cây tre luồng có `updated_at` mới nên đứng đầu danh sách "sản phẩm mới" ở sidebar
