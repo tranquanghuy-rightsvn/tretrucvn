@@ -4,10 +4,25 @@ Báo cáo: `/Users/nals_macbook_116/Desktop/smart_report/bao-cao-seo-tretruc-202
 Vấn đề chính của báo cáo: lượt nhấp từ Google giảm 33% (323 → 216), 84% phần giảm từ 4 trang, nguyên nhân khả năng cao là nhiều bài cùng chủ đề tranh nhau.
 Tiến độ đợt trước (theo báo cáo 23/09/2026): `tien-do-seo.md`.
 
+## Tiếp tục ở phiên mới (đọc trước tiên)
+- Trạng thái đến hết 01/12/2026: xong Ngày 1 (4 đợt: gộp bài trùng nhà tre/chòi tre, cây tre luồng, chống mối mọt; nhóm A 5 bài chép; nhóm B 41 bài mành/rèm → 7 trụ; đồng bộ giá mành 210–230k). Sitemap 107 URL, tin tức 62 bài. Commit cuối: xem `git log` (các commit "SEO 12/2026 ngày 1…")
+- Việc tiếp theo theo lịch: kiểm tra mốc **+1 ngày 02/12, +3 ngày 04/12, +1 tuần 08/12, +1 tháng 01/01/2027** cho từng đợt (checklist ở các mục "Sổ theo dõi…" bên dưới). Mỗi lần check: đo lại → ghi vào "Kết quả theo dõi" → rồi mới sửa tiếp
+- Nhóm C (để sau mốc 15/12, khi có số liệu Ngày 1; mỗi cặp cần Đại ca duyệt):
+  - Báo giá nhà tre trúc: /tin-tuc/bao-gia-thi-cong-nha-tre-truc/ (33 nhấp/68 ngày), /tin-tuc/bao-gia-thi-cong-nha-tre-truc-chuyen-nghiep/ (31 nhấp), /tin-tuc/bao-gia-thi-cong-nha-tre-truc-tai-lam-dong/ (chưa index), /du-an/bao-gia-dich-vu-thi-cong-nha-tre/ (6 nhấp, từng top). 2 bài đầu đang mang khách, là trang chuyển đổi → làm cẩn thận nhất
+  - Mái lá guột dự án: /du-an/quy-trinh-thi-cong-lop-mai-la-guot/, /du-an/thi-cong-lop-mai-la-guot/, /tin-tuc/mai-la-guot-giai-phap-cho-khong-gian-song-xanh-va-hien-dai/ (3 nhấp) so với đích /san-pham/thi-cong-lop-mai-la-lop-guoc/
+  - Kỹ thuật trồng tầm vông: /tin-tuc/ky-thuat-trong-cay-tam-vong/ (168 hiển thị, vị trí 25,8) + /tin-tuc/ky-thuat-trong-va-cham-soc-cay-tam-vong-tot-nhat/ (85, vị trí 19,6)
+  - "Đơn vị thi công … tại tỉnh" (5 bài, phần lớn chưa index): khanh-hoa mái lá guộc, dong-nai nhà tre mái lá, op-truc Việt Nam, tre trúc TP.HCM, don-vi-thi-cong-op-tuong-tre-truc
+  - "Ốp tre trúc trang trí" (16 trang Google từng thử); /du-an/op-tre-truc-trang-tri/ trùng tiêu đề với /san-pham/thi-cong-op-tre-truc-trang-tri/
+  - /san-pham/mai-la-guoc/ (vật liệu) trùng tiêu đề "Mái lá guộc" với trang thi công; có 2 thẻ H1 → chỉ đổi tiêu đề trang vật liệu
+- Việc treo khác: Đại ca nhắc người viết bài không đăng bài mới trùng chủ đề bài đang top; thay ảnh lấy từ web khác (vd `page20not20found20_20hunter20douglas.webp`) bằng ảnh công trình thật
+- Định hướng (Đại ca chốt 01/12): không bán lẻ, chuyển đổi = thi công nhà tre, chòi tre; NHƯNG vẫn SEO mạnh bài vật liệu/kiến thức (tre luồng, cây le rừng, chống mối mọt, nứa, tầm vông) vì đây là nguồn traffic lớn nhất, rồi dẫn link nội bộ sang trang dịch vụ
+- Lấy số liệu: Search Console qua Chrome của Đại ca, property **URL-prefix https://tretruc.com.vn/** (không có quyền sc-domain; dữ liệu bắt đầu 23/09/2026); GA4 property "Tretruc VN" (id 555732085, account Web100). Cách đọc bảng GSC/GA4: skill `check-seo`, file `references/chrome-gsc-ga4.md`. Báo cáo gốc: `/Users/nals_macbook_116/Desktop/smart_report/bao-cao-seo-tretruc-2026-12/`
+- Sau mỗi lần sửa + push: kiểm tra site thật (Cloudflare hay giữ cache bản cũ; thử thêm `?v=<số ngẫu nhiên>` để biết bản mới đã lên) → nhờ Đại ca purge nếu cần → mới yêu cầu lập chỉ mục
+
 ## Lộ trình (mục 9 báo cáo)
 
 Tuần 1–2:
-- [ ] Tạm dừng đăng bài mới trùng chủ đề với bài đang top
+- [ ] Tạm dừng đăng bài mới trùng chủ đề với bài đang top (việc của Đại ca / người viết bài)
 - [ ] Gộp các bài tranh nhau (301), duyệt từng cặp
   - [x] "Thi công nhà chòi tre trọn gói, giá rẻ" → bài Smart content "Thi công nhà tre, chòi tre trọn gói" (Ngày 1)
   - [x] "Cách xử lý chống mối mọt cho tre từ A đến Z" → /tin-tuc/xu-ly-tre-chong-moi-mot/ (Ngày 1)
@@ -16,7 +31,7 @@ Tuần 1–2:
 - [x] 4 chuyển hướng 301 cho URL cũ đang 404, sitemap ghi đúng ngày sửa, sửa 2 sản phẩm lỗi dữ liệu cấu trúc (Ngày 1)
 
 Tuần 2–6:
-- [ ] Gom cụm khoảng 20 bài mành tre, rèm trúc
+- [x] Gom cụm mành tre, rèm trúc: 41 bài → 6 trụ + trang sản phẩm (Ngày 1, đợt 3)
 - [ ] Liên kết nội bộ về trang dịch vụ (15 trang chủ lực đang 0 link trong nội dung, /du-an/thi-cong-tre-truc/)
 - [ ] Viết lại tiêu đề, mô tả 6 trang CTR thấp (mục 5.3), từng trang khi Đại ca duyệt
 
@@ -73,7 +88,7 @@ Tháng 2–3:
    - Sửa 42 link đi qua chuyển hướng: 40 khung "Bài viết mới" cố định trong bài cũ trỏ tới bài mái lá guột đã gộp ở nhóm A + 2 link nội dung → trỏ thẳng trang đích (chỉ đổi đường link)
    - Kiểm tra: 0 link hỏng, 0 link qua chuyển hướng (audit_links), `_redirects` 142 rule không đích hỏng/chuỗi; `wrangler dev`: 82/82 URL 301 đúng đích
 
-4. **Ngày 1, đợt 4 (01/12/2026): Đồng bộ giá mành tre về 210.000–230.000 đ/m²** (Đại ca xác nhận giá đúng; bên Đại ca KHÔNG kinh doanh bán lẻ, chỉ thi công nhà tre, chòi tre, giỏ hàng là tính năng có sẵn nên để nguyên)
+4. **Ngày 1, đợt 4 (01/12/2026): Đồng bộ giá mành tre về 210.000–230.000 đ/m²** (Đại ca xác nhận giá đúng; bên Đại ca không kinh doanh bán lẻ, chuyển đổi là thi công nhà tre, chòi tre, giỏ hàng là tính năng có sẵn nên để nguyên. Không bán lẻ KHÔNG có nghĩa bỏ SEO bài vật liệu: tre luồng, cây le rừng… vẫn là nguồn traffic chính)
    - Sản phẩm "Mành Tre Trúc Trang Trí": giá 170.000 → 210.000 ₫ (`data/san-pham*.json`) → trang sản phẩm, /cua-hang/, danh mục, tìm kiếm, giỏ hàng, schema Offer (`"price":"210000"`) tự cập nhật khi build
    - Thẻ sản phẩm viết cố định ghi 170.000 ₫ → 210.000 ₫: 66 khung sidebar trong bài cũ (`legacy_sidebar_html`), khối sản phẩm nổi bật trang chủ (`html/index.html`), "sản phẩm liên quan" của /san-pham/thi-cong-lop-mai-la-lop-guoc/ và /san-pham/thi-cong-op-tre-truc-trang-tri/ (`legacy_related_html`)
    - Bảng giá màn sáo (trụ T5): dòng "Mành tre cao cấp" 175.000–190.000 → 210.000–230.000/m². Giữ nguyên: mành tăm tre 170–180k, mành sáo trúc 100–120k, mành sáo nứa 170–190k (sản phẩm khác); "170.000 VNĐ/m²" ở /san-pham/nha-tre/ là giá ốp tre theo đường kính, không liên quan
