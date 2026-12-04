@@ -319,7 +319,8 @@ Khám bổ sung 04/12 (báo cáo `bao-cao-seo-tretruc-2026-12-b`, mục 4 và 8)
 - Cây le rừng đang top: chỉ thêm 1 câu, nếu vị trí tụt > 1 bậc kéo dài 2 tuần thì gỡ câu này
 
 ### Kiểm tra theo mốc
-- [ ] +1 ngày (05/12): 6 URL 301 trên site thật; sitemap không còn 3 URL; yêu cầu lập chỉ mục 3 trang đích + cây le rừng
+- [x] +0 (04/12, sau push 8310f4a): site thật 301 đúng 7 URL (gồm /tin-tuc/page/7/), 3 trang đích có phần mới, cây le rừng có link mới, sitemap không còn 3 URL, ảnh mới 200. Đã yêu cầu lập chỉ mục 4 trang (sản phẩm tầm vông, 7 bước xử lý, kỹ thuật trồng tầm vông, cây le rừng): cả 4 "URL is on Google" trước khi gửi
+- [ ] +1 ngày (05/12): kiểm lại 301 (cache Cloudflare)
 - [ ] +3 ngày (07/12): URL Inspection 3 trang đích có "Last crawl" ≥ 05/12
 - [ ] +1 tuần (11/12): so 05–11/12 với 28/11–04/12 cho 3 trang đích + cây le rừng
 - [ ] +1 tháng (04/01/2027): so 28 ngày; quyết giữ hay đảo chiều theo mục rủi ro
