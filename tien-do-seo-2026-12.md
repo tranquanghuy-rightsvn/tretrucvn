@@ -5,6 +5,7 @@ Vấn đề chính của báo cáo: lượt nhấp từ Google giảm 33% (323 �
 Đợt trước (báo cáo 23/09/2026) đã lưu trữ, HẾT HIỆU LỰC: `_luu-tru/dot-seo-09-2026/` (chỉ để tra lịch sử).
 
 ## Tiếp tục ở phiên mới (đọc trước tiên)
+- Kế hoạch viết bài 08/12–02/01: `ke-hoach-noi-dung-2026-12.md` (2 lượt/tuần, T3 + T6; không đăng bài ngoài kế hoạch).
 - Ngày 3 (04/12/2026): gộp cụm tầm vông (3 bài) + 2 link từ cây le rừng sang trang thi công; xem "Sổ theo dõi Ngày 3".
 - Ngày 2 (02/12/2026): tiêu đề trang cây nứa + sửa kỹ thuật (kích thước ảnh, NO_LCP trang chủ, 2 H1, cache CSS); xem "Sổ theo dõi Ngày 2".
 - Trạng thái đến hết 01/12/2026: xong Ngày 1 (4 đợt: gộp bài trùng nhà tre/chòi tre, cây tre luồng, chống mối mọt; nhóm A 5 bài chép; nhóm B 41 bài mành/rèm → 7 trụ; đồng bộ giá mành 210–230k). Sitemap 107 URL, tin tức 62 bài. Commit cuối: xem `git log` (các commit "SEO 12/2026 ngày 1…")
