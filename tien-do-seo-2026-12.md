@@ -5,13 +5,14 @@ Vấn đề chính của báo cáo: lượt nhấp từ Google giảm 33% (323 �
 Đợt trước (báo cáo 23/09/2026) đã lưu trữ, HẾT HIỆU LỰC: `_luu-tru/dot-seo-09-2026/` (chỉ để tra lịch sử).
 
 ## Tiếp tục ở phiên mới (đọc trước tiên)
+- Ngày 3 (04/12/2026): gộp cụm tầm vông (3 bài) + 2 link từ cây le rừng sang trang thi công; xem "Sổ theo dõi Ngày 3".
 - Ngày 2 (02/12/2026): tiêu đề trang cây nứa + sửa kỹ thuật (kích thước ảnh, NO_LCP trang chủ, 2 H1, cache CSS); xem "Sổ theo dõi Ngày 2".
 - Trạng thái đến hết 01/12/2026: xong Ngày 1 (4 đợt: gộp bài trùng nhà tre/chòi tre, cây tre luồng, chống mối mọt; nhóm A 5 bài chép; nhóm B 41 bài mành/rèm → 7 trụ; đồng bộ giá mành 210–230k). Sitemap 107 URL, tin tức 62 bài. Commit cuối: xem `git log` (các commit "SEO 12/2026 ngày 1…")
 - Việc tiếp theo theo lịch: kiểm tra mốc **+1 ngày 02/12, +3 ngày 04/12, +1 tuần 08/12, +1 tháng 01/01/2027** cho từng đợt (checklist ở các mục "Sổ theo dõi…" bên dưới). Mỗi lần check: đo lại → ghi vào "Kết quả theo dõi" → rồi mới sửa tiếp
 - Nhóm C (để sau mốc 15/12, khi có số liệu Ngày 1; mỗi cặp cần Đại ca duyệt):
   - Báo giá nhà tre trúc: /tin-tuc/bao-gia-thi-cong-nha-tre-truc/ (33 nhấp/68 ngày), /tin-tuc/bao-gia-thi-cong-nha-tre-truc-chuyen-nghiep/ (31 nhấp), /tin-tuc/bao-gia-thi-cong-nha-tre-truc-tai-lam-dong/ (chưa index), /du-an/bao-gia-dich-vu-thi-cong-nha-tre/ (6 nhấp, từng top). 2 bài đầu đang mang khách, là trang chuyển đổi → làm cẩn thận nhất
   - Mái lá guột dự án: /du-an/quy-trinh-thi-cong-lop-mai-la-guot/, /du-an/thi-cong-lop-mai-la-guot/, /tin-tuc/mai-la-guot-giai-phap-cho-khong-gian-song-xanh-va-hien-dai/ (3 nhấp) so với đích /san-pham/thi-cong-lop-mai-la-lop-guoc/
-  - Kỹ thuật trồng tầm vông: /tin-tuc/ky-thuat-trong-cay-tam-vong/ (168 hiển thị, vị trí 25,8) + /tin-tuc/ky-thuat-trong-va-cham-soc-cay-tam-vong-tot-nhat/ (85, vị trí 19,6)
+  - [ĐÃ GỘP Ngày 3, 04/12] Kỹ thuật trồng tầm vông: /tin-tuc/ky-thuat-trong-cay-tam-vong/ (168 hiển thị, vị trí 25,8) + /tin-tuc/ky-thuat-trong-va-cham-soc-cay-tam-vong-tot-nhat/ (85, vị trí 19,6)
   - "Đơn vị thi công … tại tỉnh" (5 bài, phần lớn chưa index): khanh-hoa mái lá guộc, dong-nai nhà tre mái lá, op-truc Việt Nam, tre trúc TP.HCM, don-vi-thi-cong-op-tuong-tre-truc
   - "Ốp tre trúc trang trí" (16 trang Google từng thử); /du-an/op-tre-truc-trang-tri/ trùng tiêu đề với /san-pham/thi-cong-op-tre-truc-trang-tri/
   - /san-pham/mai-la-guoc/ (vật liệu) trùng tiêu đề "Mái lá guộc" với trang thi công; có 2 thẻ H1 → chỉ đổi tiêu đề trang vật liệu
@@ -149,12 +150,18 @@ for p in /tin-tuc/thi-cong-nha-choi-tre-tron-goi-gia-re-tai-tre-viet-building/ /
 GSC so sánh 1 trang theo ngày: `https://search.google.com/search-console/performance/search-analytics?resource_id=https%3A%2F%2Ftretruc.com.vn%2F&num_of_months=3&breakdown=date&page=!https%3A%2F%2Ftretruc.com.vn%2F<đường dẫn mã hoá>` (cách đọc bảng: skill check-seo, references/chrome-gsc-ga4.md).
 
 - [ ] **+1 ngày (02/12)**: lệnh nhanh ở trên toàn 301; 3 trang đích 200 và có nội dung mới; sitemap 107 URL (sau cả nhóm A, B), không còn 5 URL đã gộp; GSC Sitemaps: ngày đọc mới. Chưa xem số liệu hiệu suất (GSC trễ 1–2 ngày, quá sớm để kết luận)
-- [ ] **+3 ngày (04/12)**: URL Inspection 3 trang đích: "Last crawl" ≥ 01/12 (Google đã đọc bản mới). URL Inspection 1–2 URL đã gộp: Google thấy chuyển hướng. GSC theo ngày 3 trang đích (dữ liệu tới ~02/12): ghi lại, chưa kết luận. Lỗi Product snippets: tiến độ validate
+- [x] **+3 ngày (04/12)**: URL Inspection 3 trang đích: "Last crawl" ≥ 01/12 (Google đã đọc bản mới). URL Inspection 1–2 URL đã gộp: Google thấy chuyển hướng. GSC theo ngày 3 trang đích (dữ liệu tới ~02/12): ghi lại, chưa kết luận. Lỗi Product snippets: tiến độ validate
 - [ ] **+1 tuần (08/12)**: so 7 ngày 01–07/12 với 24–30/11 (toàn site + 3 trang đích + truy vấn "thi công nhà tre", "nhà tre", "chòi tre", "cây luồng", "tre luồng", "cách xử lý tre không bị mối mọt"). Đếm lại số trang Google thử cho "thi công nhà tre" (trước: 9). Trang Lập chỉ mục: 5 URL đã gộp chuyển sang "Page with redirect". Nếu trang đích giảm thêm > 30% so với mốc B và từ khoá chính tụt khỏi top 10 → xem URL Inspection + truy vấn của trang, cân nhắc hoàn tác đúng commit đó
 - [ ] **+1 tháng (01/01/2027)**: so 31 ngày 01–31/12 với 31 ngày 31/10–30/11; đối chiếu bảng mục tiêu báo cáo mục 9.4 (6,4 → 9 nhấp/ngày; sitemap 67% → 80%); GA4 Organic Search; quyết định bước tiếp (gom cụm mành tre/rèm trúc, liên kết nội bộ, viết lại title/description trang CTR thấp)
 
 ### Kết quả theo dõi (ghi vào đây mỗi lần check)
-_(chưa có)_
+**Mốc +3 ngày, check 04/12/2026** (GSC hiệu suất mới tới 01/12; báo cáo Lập chỉ mục cập nhật 30/11 → chưa kết luận được tăng/giảm)
+- Site thật: 142/142 rule `_redirects` trả 301 đúng đích; sitemap 107 URL đều 200; nội dung mới, tiêu đề cây nứa, CSS `?v=20261202a`, giá 210000 đều đã lên. GSC đọc sitemap 04/12: Success, 107 URL
+- Last crawl (URL Inspection), tất cả đang được lập chỉ mục, canonical Google chọn = chính URL: nhà tre chòi tre 04/12 01:56 · cây tre luồng 02/12 02:46 · chống mối mọt 01/12 22:45 (bản lưu có tên ảnh mới `cay-tre-co-bi-moi-mot-khong.webp` → đúng bản mới) · mái lá guộc 02/12 · tầm vông 02/12 · cây nứa 03/12 18:27 · T1 01/12, T2 01/12, T3 02/12, T4 02/12, T5 01/12, T6 01/12
+- CHƯA đọc lại: /du-an/thi-cong-nha-tre/ (13/11), /du-an/thi-cong-nha-tre-mai-la/ (25/11; 2 trang này không sửa chữ) → đã yêu cầu lập chỉ mục cả 2 trang 04/12. 2 URL gộp được kiểm tra vẫn ở bản cũ: /san-pham/cay-tre-luong/ (15/11), bài chòi tre giá rẻ (14/11, vẫn báo "indexed")
+- Product snippets: 0 lỗi, validate Passed, 7 mục hợp lệ
+- Hiệu suất 25/11–01/12 so 18–24/11 (hầu hết TRƯỚC khi sửa, chỉ làm nền): 34 ↔ 35 nhấp; 1,6K ↔ 1,37K hiển thị; vị trí 9,1 ↔ 8,1. Ngày 01/12: 6 / 177 / 7,6. Nhà tre chòi tre 0/9/24,3 (trước 0/2/55); cây tre luồng 0/17/21,1 (trước 0/2/84); chống mối mọt 3/309/4,7 (trước 7/293/4,8); cây nứa 2/61/14,1 (trước 0/7/32,9)
+- Lập chỉ mục (30/11, trước sửa): sitemap 106/158; Discovered – not indexed 45; Crawled – not indexed 7
 
 ## Sổ theo dõi Ngày 1, đợt 2 (nhóm A)
 
@@ -190,7 +197,7 @@ Bài chép gần y nguyên (giống 79–98%, phần lớn trùng cả tiêu đ�
 
 ### Kiểm tra theo mốc (chung lịch với Ngày 1)
 - [ ] +1 ngày (02/12): 10 URL (5 bài × 2 dạng) trả 301 trên site thật; sitemap không còn 5 URL
-- [ ] +3 ngày (04/12): URL Inspection 4 trang đích có "Last crawl" ≥ 01/12
+- [ ] +3 ngày (04/12; đạt 2/4, xem Kết quả theo dõi Ngày 1): URL Inspection 4 trang đích có "Last crawl" ≥ 01/12
 - [ ] +1 tuần (08/12): so 01–07/12 với 24–30/11 cho 4 trang đích; trang Lập chỉ mục: 5 URL sang "Page with redirect"
 - [ ] +1 tháng (01/01/2027): so 31 ngày; quyết định đảo chiều cặp nhà tre mái lá nếu cần
 
@@ -239,7 +246,7 @@ Xem bảng ánh xạ nhóm B ở trên (68 ngày 23/09–29/11: nhấp / hiển 
 
 ### Kiểm tra theo mốc (chung lịch với Ngày 1)
 - [ ] +1 ngày (02/12): mẫu 10 URL gộp trả 301 trên site thật (purge cache nếu còn 200); sitemap 107 URL
-- [ ] +3 ngày (04/12): URL Inspection 6 trụ: "Last crawl" ≥ 01/12; yêu cầu lập chỉ mục trụ nào chưa được đọc
+- [x] +3 ngày (04/12): URL Inspection 6 trụ: "Last crawl" ≥ 01/12; yêu cầu lập chỉ mục trụ nào chưa được đọc
 - [ ] +1 tuần (08/12): GSC hiển thị/vị trí 6 trụ + các truy vấn ở trên; trang Lập chỉ mục: số "Discovered – not indexed" (trước: 45)
 - [ ] +1 tháng (01/01/2027): so 31 ngày cụm mành/rèm; quyết định viết thêm nội dung cho trụ nào còn yếu, thay ảnh lấy từ web khác
 
@@ -271,3 +278,48 @@ Còn gợi ý ở bài viết: "Improve image delivery" ~225 KiB (ảnh trong b�
 - [ ] +1 ngày (03/12): mở vài trang trên điện thoại xem không ảnh méo
 - [ ] +1 tuần (09/12): GSC trang cây nứa 7 ngày so 7 ngày trước: CTR, vị trí, truy vấn
 - [ ] +1 tháng (02/01/2027): CTR cây nứa 4 tuần; quyết định giữ / thử tiêu đề khác; PageSpeed lại 3 mẫu trang
+
+## Khám bổ sung 04/12/2026 (chưa sửa gì trên site)
+- Báo cáo: /Users/nals_macbook_116/Desktop/smart_report/bao-cao-seo-tretruc-2026-12-b/ (bảng 160 quy tắc: rules-status.tsv)
+- Phát hiện: tầm vông sản phẩm sụp 04–05/11 (vt 9→46) sau 2 bài tầm vông đăng 24/10; cây nứa sụp 06–07/11 là tụt hạng (không phải CTR); core update 11/2026 chạy 10–24/11 nên không phải nguyên nhân; "thi công nhà tre" Google chọn /thi-cong-tre-truc/ (#3); GA4 0 key event; PerplexityBot bị Cloudflare chặn 403
+- Đề xuất chờ duyệt: (1) đo bấm gọi/Zalo GA4, (2) gộp cụm tầm vông, (3) link từ cây le rừng sang trang thi công, (4) cho PerplexityBot; cây nứa xem lại 09/12; trang đích nhà tre + link nội bộ + nhóm C sau 15/12
+
+## Sổ theo dõi Ngày 3 (04/12/2026): gộp cụm tầm vông + link từ cây le rừng (Đại ca duyệt 04/12)
+
+### Vì sao làm
+Khám bổ sung 04/12 (báo cáo `bao-cao-seo-tretruc-2026-12-b`, mục 4 và 8): trang sản phẩm tầm vông sụp 04–05/11 (vị trí 8,2 → 38) khoảng 10 ngày sau khi đăng 2 bài tầm vông qua CMS (24/10); 6 trang tầm vông thay nhau đứng. Cùng mẫu hình với tre luồng (đã gộp Ngày 1). Bài cây le rừng (31 nhấp/28 ngày, đứng đầu site) chưa dẫn link sang trang thi công; trang đích nhà tre chỉ có 3 link nội bộ.
+
+### Đã làm (commit: `git log` dòng "Ngày 3"; hoàn tác: `git revert <commit>` rồi build + push)
+| Bài gộp đi (301) | Trang đích | Phần chép sang đích |
+|---|---|---|
+| /tin-tuc/mua-tre-tam-vong-da-qua-xu-ly-o-dau-bang-gia-va-tu-van-chi-tiet/ (CMS 24/10) | /san-pham/cay-tre-tam-vong-da-qua-xu-ly-so-1/ | 2 mục H2: "Những yếu tố ảnh hưởng đến giá tre tầm vông đã qua xử lý", "Cách chọn quy cách tre tầm vông phù hợp với công trình" + 2 ảnh WebP (bảng giá đã có sẵn ở đích, trùng số) |
+| /tin-tuc/cach-xu-ly-tam-vong-chuan-ky-thuat/ (CMS 24/10) | /du-an/7-buoc-xu-ly-tre-tam-vong/ | 1 mục H2 "Các phương pháp xử lý tầm vông khác" (ngâm bùn, ngâm dung dịch, sấy/hun khói, phủ keo/PU) + 2 ảnh WebP |
+| /tin-tuc/ky-thuat-trong-va-cham-soc-cay-tam-vong-tot-nhat/ | /tin-tuc/ky-thuat-trong-cay-tam-vong/ | 1 đoạn "Thời điểm trồng"; sửa 2 lỗi chữ ở đích ("đào hố cho bí ngô" → "đào hố với kích thước vừa phải", "Nệm đất" → "Nén đất") |
+- Không đổi title, description, H1, URL của 3 trang đích (seo_diff: CRITICAL 0)
+- `_redirects`: 6 dòng 301 mới; 4 dòng cũ đang trỏ vào bài bị gộp đổi thẳng về /tin-tuc/ky-thuat-trong-cay-tam-vong/ (không qua 2 bước); tin tức còn 6 trang → 301 /tin-tuc/page/7/ về /tin-tuc/
+- Cây le rừng (`content/tin-tuc/cay-le-rung.html`): thêm 1 câu cuối đoạn "chòi nghỉ bằng tre" với 2 link: /tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/ ("thi công nhà tre, chòi tre trọn gói"), /tin-tuc/bao-gia-thi-cong-nha-tre-truc-chuyen-nghiep/ ("báo giá thi công nhà tre trúc"). Không đổi tiêu đề, H1, các đoạn khác
+- Đã thử bằng `wrangler dev`: 6 URL 301 đúng đích, 3 trang đích 200, ảnh mới 200; audit_links: 0 link hỏng, 0 link qua chuyển hướng
+- Sidebar "bài mới" của các bài khác đổi 1 dòng (do bớt 3 bài); sitemap còn 59 bài
+
+### Mốc đo TRƯỚC khi sửa (GSC, 08/10–04/11 → 05/11–02/12)
+| Trang | Nhấp | Hiển thị | Vị trí |
+|---|---|---|---|
+| ĐÍCH /san-pham/cay-tre-tam-vong-da-qua-xu-ly-so-1/ | 19 → 1 | 1.069 → 54 | 8,2 → 38 |
+| gộp /tin-tuc/mua-tre-tam-vong-da-qua-xu-ly-o-dau-…/ | 0 → 2 | 0 → 74 | – → 4,9 |
+| ĐÍCH /du-an/7-buoc-xu-ly-tre-tam-vong/ | 0 → 0 | 9 → 63 | 4 → 6,1 |
+| gộp /tin-tuc/cach-xu-ly-tam-vong-chuan-ky-thuat/ | 0 → 0 | 0 → 53 | – → 5,2 |
+| ĐÍCH /tin-tuc/ky-thuat-trong-cay-tam-vong/ | 0 → 0 | 39 → 105 | 23,8 → 9,2 |
+| gộp /tin-tuc/ky-thuat-trong-va-cham-soc-cay-tam-vong-tot-nhat/ | 0 → 0 | 6 → 23 | 33,8 → 42,4 |
+| /tin-tuc/cay-le-rung/ (thêm link) | 35 → 31 | 832 → 664 | 3,9 → 4,5 |
+| Không đụng: /tin-tuc/tre-viet-building-don-vi-cung-cap-si-le-tre-tam-vong-…/ | 4 → 5 | 123 → 108 | 7,8 → 10,1 |
+
+### Kỳ vọng và rủi ro
+- Kỳ vọng (ước tính): sau 2–4 tuần trang sản phẩm tầm vông về vị trí < 15 và ≥ 300 hiển thị/28 ngày (trước sụp: 1.069); 7 bước xử lý và kỹ thuật trồng giữ được hiển thị của bài gộp
+- Rủi ro: 2 bài gộp đi đang đứng TỐT HƠN trang đích (mua tre tầm vông vị trí 4,9 so với đích 38; cách xử lý 5,2 so với 6,1). 1–3 tuần đầu có thể mất số hiển thị này. Nếu đến 01/01/2027 trang sản phẩm không lấy lại được truy vấn "mua/giá tre tầm vông" thì cân nhắc đảo chiều (khôi phục bài mua tre tầm vông, bỏ 301)
+- Cây le rừng đang top: chỉ thêm 1 câu, nếu vị trí tụt > 1 bậc kéo dài 2 tuần thì gỡ câu này
+
+### Kiểm tra theo mốc
+- [ ] +1 ngày (05/12): 6 URL 301 trên site thật; sitemap không còn 3 URL; yêu cầu lập chỉ mục 3 trang đích + cây le rừng
+- [ ] +3 ngày (07/12): URL Inspection 3 trang đích có "Last crawl" ≥ 05/12
+- [ ] +1 tuần (11/12): so 05–11/12 với 28/11–04/12 cho 3 trang đích + cây le rừng
+- [ ] +1 tháng (04/01/2027): so 28 ngày; quyết giữ hay đảo chiều theo mục rủi ro

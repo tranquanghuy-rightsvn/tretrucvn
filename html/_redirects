@@ -7,8 +7,8 @@
 /tin-tuc/bao-gia-thi-cong-thiet-ke-nha-tre-truc/ /tin-tuc/bao-gia-thi-cong-nha-tre-truc/ 301
 /tin-tuc/tam-vong-lam-nha-tre /tin-tuc/tam-vong-lam-nha-tre-giai-phap-kien-truc-ben-vung-tham-my-va-tiet-kiem/ 301
 /tin-tuc/tam-vong-lam-nha-tre/ /tin-tuc/tam-vong-lam-nha-tre-giai-phap-kien-truc-ben-vung-tham-my-va-tiet-kiem/ 301
-/tin-tuc/ky-thuat-trong-va-cham-soc-cay-tam-vong /tin-tuc/ky-thuat-trong-va-cham-soc-cay-tam-vong-tot-nhat/ 301
-/tin-tuc/ky-thuat-trong-va-cham-soc-cay-tam-vong/ /tin-tuc/ky-thuat-trong-va-cham-soc-cay-tam-vong-tot-nhat/ 301
+/tin-tuc/ky-thuat-trong-va-cham-soc-cay-tam-vong /tin-tuc/ky-thuat-trong-cay-tam-vong/ 301
+/tin-tuc/ky-thuat-trong-va-cham-soc-cay-tam-vong/ /tin-tuc/ky-thuat-trong-cay-tam-vong/ 301
 /tin-tuc/1-cay-tre-gia-bao-nhieu /du-an/1-cay-tre-gia-bao-nhieu-mua-tre-o-dau/ 301
 /tin-tuc/1-cay-tre-gia-bao-nhieu/ /du-an/1-cay-tre-gia-bao-nhieu-mua-tre-o-dau/ 301
 # 19/10/2026 — thêm 3 URL cũ (live đang 404). Dòng 1: link hỏng cũ trong bài tre luồng (bao-cao-seo.md
@@ -18,8 +18,8 @@
 /tin-tuc/1-cay-tre-gia-bao-nhieu-mua-tre-o-dau-uy-tin-chat-luong/ /du-an/1-cay-tre-gia-bao-nhieu-mua-tre-o-dau/ 301
 /san-pham/cay-tam-vong /san-pham/cay-tre-tam-vong-da-qua-xu-ly-so-1/ 301
 /san-pham/cay-tam-vong/ /san-pham/cay-tre-tam-vong-da-qua-xu-ly-so-1/ 301
-/kinh-nghiem/ky-thuat-cham-soc-cay-tre-tam-vong /tin-tuc/ky-thuat-trong-va-cham-soc-cay-tam-vong-tot-nhat/ 301
-/kinh-nghiem/ky-thuat-cham-soc-cay-tre-tam-vong/ /tin-tuc/ky-thuat-trong-va-cham-soc-cay-tam-vong-tot-nhat/ 301
+/kinh-nghiem/ky-thuat-cham-soc-cay-tre-tam-vong /tin-tuc/ky-thuat-trong-cay-tam-vong/ 301
+/kinh-nghiem/ky-thuat-cham-soc-cay-tre-tam-vong/ /tin-tuc/ky-thuat-trong-cay-tam-vong/ 301
 # 19/10/2026 — URL "/Tin tức/" (có dấu cách, có dấu tiếng Việt) -> /tin-tuc/. Viết dạng mã hoá %
 # vì _redirects tách cột bằng dấu cách. Gồm bản dựng sẵn (NFC, gõ thường) và bản tách dấu (NFD,
 # hay gặp khi gõ/copy trên macOS), cùng bản chữ thường "tin tức".
@@ -157,3 +157,12 @@
 /tin-tuc/co-so-thi-cong-trang-tri-manh-tre-uy-tin-tai-tp-ho-chi-minh/ /san-pham/manh-tre-truc-trang-tri/ 301
 /tin-tuc/manh-truc-trang-tri-nghe-thuat-mua-o-dau /san-pham/manh-tre-truc-trang-tri/ 301
 /tin-tuc/manh-truc-trang-tri-nghe-thuat-mua-o-dau/ /san-pham/manh-tre-truc-trang-tri/ 301
+# 04/12/2026: gộp cụm tầm vông (khám bổ sung 04/12), Đại ca duyệt
+/tin-tuc/mua-tre-tam-vong-da-qua-xu-ly-o-dau-bang-gia-va-tu-van-chi-tiet /san-pham/cay-tre-tam-vong-da-qua-xu-ly-so-1/ 301
+/tin-tuc/mua-tre-tam-vong-da-qua-xu-ly-o-dau-bang-gia-va-tu-van-chi-tiet/ /san-pham/cay-tre-tam-vong-da-qua-xu-ly-so-1/ 301
+/tin-tuc/cach-xu-ly-tam-vong-chuan-ky-thuat /du-an/7-buoc-xu-ly-tre-tam-vong/ 301
+/tin-tuc/cach-xu-ly-tam-vong-chuan-ky-thuat/ /du-an/7-buoc-xu-ly-tre-tam-vong/ 301
+/tin-tuc/ky-thuat-trong-va-cham-soc-cay-tam-vong-tot-nhat /tin-tuc/ky-thuat-trong-cay-tam-vong/ 301
+/tin-tuc/ky-thuat-trong-va-cham-soc-cay-tam-vong-tot-nhat/ /tin-tuc/ky-thuat-trong-cay-tam-vong/ 301
+/tin-tuc/page/7 /tin-tuc/ 301
+/tin-tuc/page/7/ /tin-tuc/ 301

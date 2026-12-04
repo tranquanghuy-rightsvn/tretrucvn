@@ -33,28 +33,6 @@
     "updated_at": "2026-10-24T08:41:04.358Z"
   },
   {
-    "id": "4dac6bef-c1b1-4901-bc74-9f359c6b418b",
-    "slug": "mua-tre-tam-vong-da-qua-xu-ly-o-dau-bang-gia-va-tu-van-chi-tiet",
-    "title": "Mua tre tầm vông đã qua xử lý ở đâu? Bảng giá và tư vấn chi tiết",
-    "description": "Vậy giá tre tầm vông năm 2026 phụ thuộc vào những yếu tố nào? Làm thế nào để lựa chọn nguyên liệu phù hợp với ngân sách và yêu cầu công trình? Hãy cùng Tre Việt Building tìm hiểu chi tiết trong bài viết dưới đây.",
-    "author": "Phương Thảo",
-    "cover": "images/tin-tuc/mua-tre-tam-vong-da-qua-xu-ly-o-dau-bang-gia-va-tu-van-chi-tiet/cover-20261024153006.jpg",
-    "order": 6,
-    "created_at": "2026-10-24T08:30:11.484Z",
-    "updated_at": "2026-10-24T08:30:11.484Z"
-  },
-  {
-    "id": "85ef9d58-71d6-4244-9074-a4f48de3dc90",
-    "slug": "cach-xu-ly-tam-vong-chuan-ky-thuat",
-    "title": "Cách xử lý tầm vông chuẩn kỹ thuật và địa chỉ mua vật liệu uy tín tại Tre Việt Building",
-    "description": "Tại Tre Việt Building, việc lựa chọn nguyên liệu và áp dụng phương pháp xử lý phù hợp là những yếu tố quan trọng để nâng cao độ bền, tính thẩm mỹ cho từng hạng mục. Vậy, cách xử lý tầm vông chuẩn chỉnh như thế nào?",
-    "author": "Phương Thảo",
-    "cover": "images/tin-tuc/cach-xu-ly-tam-vong-chuan-ky-thuat/cover-20261024152703.jpg",
-    "order": 7,
-    "created_at": "2026-10-24T08:27:07.736Z",
-    "updated_at": "2026-10-24T08:27:07.736Z"
-  },
-  {
     "id": "cff55d22-afb4-4a2d-a3f2-896bbef25f43",
     "slug": "bao-gia-cay-truc-kho-chi-tiet-nhat-2026",
     "title": "Báo giá cây trúc khô chi tiết nhất 2026",
@@ -526,17 +504,6 @@
     "order": 88,
     "created_at": "2025-07-31T07:55:13+00:00",
     "updated_at": "2026-03-14T02:10:46+00:00"
-  },
-  {
-    "id": "legacy-ky-thuat-trong-va-cham-soc-cay-tam-vong-tot-nhat",
-    "slug": "ky-thuat-trong-va-cham-soc-cay-tam-vong-tot-nhat",
-    "title": "Kỹ thuật trồng và chăm sóc cây tầm vông tốt nhất",
-    "description": "Tầm vông là một trong những loài tre quý, được ưa chuộng nhờ sự bền bỉ, tính dẻo dai cùng khả năng chống chịu tốt trước thời tiết khắc nghiệt. Vì thế mà hiện",
-    "author": "",
-    "cover": "images/tin-tuc/ky-thuat-trong-va-cham-soc-cay-tam-vong-tot-nhat/ke1bbb9-thue1baadt-tre1bb93ng-vc3a0-chc483m-sc3b3c-cc3a2y-te1baa7m-vc3b4ng-te1bb91t-nhe1baa5t_optimized1.webp",
-    "order": 89,
-    "created_at": "2025-07-31T07:52:24+00:00",
-    "updated_at": "2026-03-14T02:24:39+00:00"
   },
   {
     "id": "legacy-ky-thuat-trong-cay-tam-vong",
