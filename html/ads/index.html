@@ -12,520 +12,539 @@
     </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- Trang đích quảng cáo: không cho lập chỉ mục để không tranh từ khoá với các trang SEO đang top
-         (/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/, /thi-cong-tre-truc/, báo giá nhà tre). -->
+    <!-- Trang đích quảng cáo: noindex (thêm X-Robots-Tag trong html/_headers) để không tranh từ khoá
+         với các trang SEO đang top. Cấu trúc tham khảo giaiphapsinhlynam/ads. -->
     <meta name="robots" content="noindex, follow" />
     <title>Thi công nhà tre trúc trọn gói - Tre Việt Building</title>
     <meta
       name="description"
-      content="Thi công nhà tre trúc, chòi tre, bungalow trọn gói từ thiết kế đến bàn giao. Tre luộc boron, hun khói, ngâm thuốc tại xưởng: chống mối mọt tận gốc. Khảo sát, báo giá miễn phí."
+      content="Thi công nhà tre trúc, chòi tre, bungalow trọn gói. Tre luộc boron, ngâm thuốc, hun khói tại xưởng: bền đẹp, không mối mọt. Khảo sát, báo giá miễn phí."
     />
     <link rel="canonical" href="https://tretruc.com.vn/ads/" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://tretruc.com.vn/ads/" />
     <meta property="og:title" content="Thi công nhà tre trúc trọn gói - Tre Việt Building" />
-    <meta
-      property="og:description"
-      content="Tre luộc boron, hun khói, ngâm thuốc tại xưởng: nhà tre bền đẹp, không mối mọt. 150+ công trình từ 2016. Khảo sát, báo giá miễn phí."
-    />
-    <meta property="og:image" content="https://tretruc.com.vn/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/nha-tre-san-vuon-1024.webp" />
+    <meta property="og:description" content="Nhà tre bền đẹp, không mối mọt nhờ tre xử lý tận gốc tại xưởng. 150+ công trình từ 2016. Khảo sát, báo giá miễn phí." />
+    <meta property="og:image" content="https://tretruc.com.vn/images/gallery/nha-tre-mai-la-ho-boi-hoang-hon.webp" />
     <link rel="icon" href="/images/logo.webp" />
-    <link
-      rel="preload"
-      as="image"
-      href="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/nha-tre-san-vuon-640.webp"
-      imagesrcset="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/nha-tre-san-vuon-640.webp 640w, /images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/nha-tre-san-vuon-1024.webp 1024w"
-      imagesizes="(min-width: 1024px) 720px, 100vw"
-    />
+    <link rel="preload" as="image" href="/images/gallery/nha-tre-mai-la-ho-boi-hoang-hon.webp" />
     <link rel="stylesheet" href="/css/ads.css" />
   </head>
   <body>
-    <!-- 1. Thanh tiết lộ quảng cáo -->
-    <div class="disclosure">
-      <div class="wrap disclosure__inner">
-        <span>Bài viết quảng cáo</span>
-        <button type="button" class="disclosure__btn" data-open="modal-disclosure">Tiết lộ</button>
-      </div>
-    </div>
-
-    <!-- 2. Header -->
-    <header class="topbar" id="top">
-      <div class="wrap topbar__inner">
-        <a class="brand" href="/" aria-label="Tre Việt Building - Trang chủ">
-          <img src="/images/logo.webp" alt="Tre Việt Building" width="48" height="40" />
-          <span class="brand__text">
-            <strong>Tre Việt Building</strong>
-            <small>Thi công nhà tre trúc trọn gói</small>
-          </span>
-        </a>
-        <nav class="topnav" aria-label="Mục trong trang">
-          <a href="#hang-muc">Hạng mục</a>
-          <a href="#xu-ly-tre">Xử lý tre</a>
-          <a href="#cong-trinh">Công trình</a>
-          <a href="#bao-gia">Báo giá</a>
-          <a href="#quy-trinh">Quy trình</a>
-        </nav>
-        <a class="topbar__phone" href="tel:+84876915999" data-track="call_header">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8Z"/></svg>
-          <span>0876.915.999</span>
-        </a>
-        <a class="btn btn--cta topbar__cta" href="#dang-ky" data-track="cta_header">Nhận báo giá</a>
-      </div>
+    <!-- S1. Logo + dải tiêu đề + menu -->
+    <header class="masthead" id="top">
+      <a class="masthead__logo" href="/" aria-label="Tre Việt Building - Trang chủ">
+        <img src="/images/logo.webp" width="783" height="648" alt="Tre Việt Building" />
+      </a>
+      <p class="masthead__slogan">Nhà tre bền đẹp - Không lo mối mọt</p>
+      <nav class="masthead__nav" aria-label="Menu">
+        <a href="/">Trang chủ</a>
+        <a href="#bai-viet">Thi công nhà tre</a>
+        <a href="#lien-he">Liên hệ</a>
+      </nav>
     </header>
 
-    <div class="wrap layout">
-      <main class="article">
-        <!-- 3. Đầu bài viết -->
-        <p class="kicker">Nhà tre · Chòi tre · Bungalow</p>
-        <h1 class="headline">Thi công nhà tre trúc trọn gói: đẹp khi bàn giao, vẫn vững sau nhiều mùa mưa nắng</h1>
-        <div class="byline">
-          <img src="/images/logo.webp" alt="" width="36" height="30" />
-          <div>
-            <strong>Tre Việt Building</strong>
-            <span>Đơn vị thiết kế, thi công tre trúc từ năm 2016 · Cập nhật 12/2026</span>
-          </div>
-        </div>
-
-        <figure class="hero">
+    <!-- S2. Banner ưu đãi + form -->
+    <section class="offer offer--hero" id="dang-ky">
+      <div class="offer__inner">
+        <div class="offer__visual">
           <img
-            src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/nha-tre-san-vuon-1024.webp"
-            srcset="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/nha-tre-san-vuon-640.webp 640w, /images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/nha-tre-san-vuon-1024.webp 1024w"
-            sizes="(min-width: 1024px) 720px, 100vw"
-            width="1024"
-            height="682"
-            alt="Nhà tre sân vườn do Tre Việt Building thi công trọn gói"
+            src="/images/gallery/nha-tre-mai-la-ho-boi-hoang-hon.webp"
+            width="1280"
+            height="853"
+            alt="Nhà tre mái lá bên hồ bơi do Tre Việt Building thi công"
             fetchpriority="high"
           />
-          <figcaption>Nhà tre sân vườn: khung tre đã xử lý tại xưởng, mái lá chống nóng tự nhiên.</figcaption>
+          <div class="offer__over">
+            <p class="offer__kicker">Thi công nhà tre trúc trọn gói</p>
+            <p class="offer__big">Bền chắc - Đẹp tự nhiên<br /><span>Đập tan nỗi lo mối mọt</span></p>
+            <ul class="tags">
+              <li>Mọt đục rỗng</li><li>Nứt gãy</li><li>Bột mọt rơi</li><li>Mái xệ</li>
+            </ul>
+          </div>
+        </div>
+        <div class="offer__panel">
+          <p class="offer__ribbon">1 lần làm - Bền đẹp - Dứt điểm mối mọt</p>
+          <p class="offer__note">Đơn giá thi công trọn gói chỉ từ</p>
+          <p class="offer__price">1.250.000<small>đ/m²</small></p>
+          <p class="offer__sub">Khảo sát &amp; báo giá chi tiết <strong>miễn phí</strong></p>
+          <form class="lead-form" data-lead-form="hero" novalidate>
+            <input type="text" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp" />
+            <input type="text" name="name" placeholder="Họ và Tên" autocomplete="name" aria-label="Họ và Tên" required />
+            <input type="tel" name="phone" placeholder="Số điện thoại" autocomplete="tel" inputmode="tel" aria-label="Số điện thoại" required />
+            <button type="submit" class="btn-reg">Đăng ký</button>
+            <p class="lead-form__note" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- S3. Bài viết dạng tâm sự (phần 1) -->
+    <article class="story" id="bai-viet">
+      <div class="story__inner">
+        <h1 class="story__title">Nhà tre trúc</h1>
+        <p class="story__meta">
+          <span class="story__author">Tre Việt Building</span> | Nhà đẹp | Kinh nghiệm làm nhà tre
+        </p>
+        <p class="story__date">Đăng: 12/2026 | Chuyên mục: Thi công nhà tre, chòi tre, bungalow</p>
+
+        <h2 class="story__lead">Câu chuyện chúng tôi gặp nhiều nhất từ năm 2016 đến nay</h2>
+        <p>
+          Gần mười năm làm nhà tre, câu chúng tôi nghe nhiều nhất không phải "bao nhiêu tiền một mét vuông", mà là:
+          <strong>"Làm bằng tre có bền không, vài năm có bị mối mọt ăn hết không?"</strong>
+        </p>
+
+        <figure class="ba" data-ba>
+          <div class="ba__box">
+            <img class="ba__img ba__img--before" src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/tre-bi-mot-duc-rong-ben-trong-560.webp" width="560" height="747" loading="lazy" alt="Tre không xử lý bị mọt đục rỗng bên trong" />
+            <img class="ba__img ba__img--after" src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/tre-thanh-pham-da-xu-ly-560.webp" width="560" height="700" loading="lazy" alt="Tre thành phẩm đã xử lý tại xưởng Tre Việt" />
+            <span class="ba__label ba__label--before">Trước khi xử lý</span>
+            <span class="ba__label ba__label--after">Sau khi xử lý</span>
+            <span class="ba__handle" role="slider" tabindex="0" aria-label="Kéo để so sánh trước và sau khi xử lý" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"></span>
+          </div>
+          <figcaption>Bên ngoài trông vẫn nguyên, đến khi chẻ ra mới thấy thân tre đã bị mọt đục rỗng…</figcaption>
         </figure>
 
-        <p class="lead">
-          Nhà tre, chòi tre đang được nhiều gia chủ, chủ homestay và quán cà phê lựa chọn nhờ chi phí hợp lý, thi công
-          nhanh và không gian mát mẻ, gần gũi thiên nhiên. Nhưng trước khi quyết định, hầu hết đều hỏi cùng một câu:
-          <strong>"Làm bằng tre liệu có bền không, vài năm có bị mối mọt ăn hết không?"</strong>
-        </p>
         <p>
-          Câu hỏi ấy hoàn toàn chính đáng. Tre là vật liệu đẹp, nhưng chỉ thật sự bền khi được
-          <strong>chọn đúng, xử lý đúng và dựng đúng kỹ thuật</strong>. Sai một khâu, công trình có thể xuống cấp nhanh
-          hơn bạn nghĩ.
+          Nhiều gia chủ tìm đến chúng tôi khi căn nhà tre, cái chòi tre làm chưa được bao lâu đã
+          <strong>lấm tấm lỗ mọt, bột mọt rơi đầy sàn</strong>. Có quán phải tạm ngưng kinh doanh để tháo dỡ, thay
+          từng phần. Có công trình chỉ sau vài mùa mưa đã nứt cột kèo, mái xệ hẳn xuống.
+        </p>
+        <h3 class="story__h">Rẻ lúc đầu… nhưng chỉ khoảng 2 năm là xuống cấp</h3>
+        <p>
+          Lý do gần như luôn giống nhau: <strong>tre không được xử lý, hoặc chỉ quét thuốc bên ngoài</strong>. Trong
+          thân tre tươi có tinh bột và đường, chính là "thức ăn" của mọt. Tre không xử lý đúng kỹ thuật thì độ bền
+          rất thấp, <strong>chỉ khoảng 2 năm</strong>.
         </p>
 
-        <ul class="trust-chips" aria-label="Điểm nổi bật">
-          <li>Khảo sát &amp; báo giá miễn phí</li>
-          <li>Bảo hành kết cấu 12–24 tháng</li>
-          <li>Nhận thi công toàn quốc</li>
-        </ul>
-
-        <a class="btn btn--cta btn--block" href="#dang-ky" data-track="cta_intro">Tư vấn ngay, nhận báo giá miễn phí</a>
-
-        <!-- 4. Nỗi đau -->
-        <section class="block" id="moi-mot">
-          <p class="eyebrow eyebrow--warn">Nỗi lo lớn nhất của gia chủ</p>
-          <h2>Tre không được xử lý kỹ: mối mọt phá công trình từ bên trong</h2>
-          <p>
-            Mọt tre ăn tinh bột và đường có sẵn trong thân tre. Tre không xử lý, hoặc chỉ quét thuốc bên ngoài, sớm
-            muộn cũng bị mọt đục từ bên trong. Bên ngoài trông vẫn nguyên, đến khi phát hiện thì cây tre đã rỗng.
-          </p>
-          <div class="pain-gallery">
-            <figure>
-              <img src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/tre-khong-xu-ly-bi-mot-muc-rong-560.webp" width="560" height="747" loading="lazy" alt="Tre không xử lý bị mọt ăn mục rỗng" />
-              <figcaption>Tre bị mọt ăn mục rỗng</figcaption>
-            </figure>
-            <figure>
-              <img src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/tre-bi-mot-nut-gay-560.webp" width="560" height="747" loading="lazy" alt="Tre bị mọt nứt gãy, mất khả năng chịu lực" />
-              <figcaption>Nứt gãy, mất chịu lực</figcaption>
-            </figure>
-            <figure>
-              <img src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/bot-mot-tren-be-mat-tre-560.webp" width="560" height="747" loading="lazy" alt="Bột mọt rơi ra trên bề mặt tre" />
-              <figcaption>Bột mọt rơi đầy sàn</figcaption>
-            </figure>
+        <figure class="ba" data-ba>
+          <div class="ba__box">
+            <img class="ba__img ba__img--before" src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/tre-bi-mot-nut-gay-560.webp" width="560" height="747" loading="lazy" alt="Cây tre bị mọt nứt gãy, mất khả năng chịu lực" />
+            <img class="ba__img ba__img--after" src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/nha-tre-san-vuon-1024.webp" width="1024" height="682" loading="lazy" alt="Nhà tre sân vườn kết cấu vững chắc do Tre Việt thi công" />
+            <span class="ba__label ba__label--before">Tre chưa xử lý</span>
+            <span class="ba__label ba__label--after">Tre Việt thi công</span>
+            <span class="ba__handle" role="slider" tabindex="0" aria-label="Kéo để so sánh" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"></span>
           </div>
-          <ul class="pain-list">
-            <li><strong>Đục rỗng, mất khả năng chịu lực:</strong> cột kèo dễ nứt gãy, mái xệ, xuống cấp chỉ sau vài mùa mưa.</li>
-            <li><strong>Bột mọt rơi, mất vệ sinh:</strong> rất khó chấp nhận ở quán ăn, quán cà phê hay homestay.</li>
-            <li><strong>Lây lan sang hạng mục khác:</strong> mọt từ một cây tre có thể lan sang trần, vách, nội thất xung quanh.</li>
-            <li><strong>Tốn kém sửa chữa, gián đoạn kinh doanh:</strong> phải tháo dỡ, thay từng phần, có khi làm lại cả công trình.</li>
-          </ul>
-        </section>
+          <figcaption>Mọt ăn rỗng từ bên trong, cột kèo nứt gãy, mất khả năng chịu lực chỉ sau vài mùa mưa…</figcaption>
+        </figure>
 
-        <!-- 5. Giải pháp -->
-        <section class="block block--green" id="xu-ly-tre">
-          <p class="eyebrow">Giải pháp của Tre Việt Building</p>
-          <h2>Xử lý tre tận gốc tại xưởng, trước khi tre đến công trình</h2>
-          <p>
-            Vấn đề hiếm khi nằm ở cây tre, mà ở cách tre được xử lý và lắp dựng. Tại xưởng của chúng tôi, tre được xử lý
-            kết hợp phương pháp truyền thống và hiện đại:
-          </p>
-          <ol class="method-grid">
-            <li>
-              <span class="method-grid__no">01</span>
-              <h3>Luộc trong dung dịch boron</h3>
-              <p>Thủy phân tinh bột trong thân tre, nhiệt độ cao làm chín trứng mọt còn ẩn bên trong.</p>
-            </li>
-            <li>
-              <span class="method-grid__no">02</span>
-              <h3>Ngâm thuốc sinh học</h3>
-              <p>Muối borax thấm sâu vào thớ tre, ngăn mối mọt xâm nhập về sau.</p>
-            </li>
-            <li>
-              <span class="method-grid__no">03</span>
-              <h3>Hun khói</h3>
-              <p>Lên màu đẹp tự nhiên và tăng khả năng kháng côn trùng.</p>
-            </li>
-            <li>
-              <span class="method-grid__no">04</span>
-              <h3>Phơi khô dưới 15% độ ẩm</h3>
-              <p>Xoay cây định kỳ đến khi đạt chuẩn mới xuất xưởng, tránh co ngót, nứt dọc thân.</p>
-            </li>
-          </ol>
-
-          <div class="video-card">
-            <video
-              controls
-              preload="none"
-              playsinline
-              poster="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/video-luoc-tre-poster-1280.webp"
-              width="1280"
-              height="597"
-            >
-              <source src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/luoc-tre-chong-moi-mot.mp4" type="video/mp4" />
-            </video>
-            <p>Luộc tre trong dung dịch boron tại xưởng Tre Việt Building (1:02).</p>
-          </div>
-
-          <div class="strip" aria-label="Các bước xử lý tre tại xưởng">
-            <figure><img src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/khai-thac-tre-vung-nguyen-lieu-560.webp" width="560" height="747" loading="lazy" alt="Khai thác, phân loại tre tại vùng nguyên liệu" /><figcaption>Khai thác tại vùng nguyên liệu</figcaption></figure>
-            <figure><img src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/ngam-tre-trong-be-thuoc-560.webp" width="560" height="420" loading="lazy" alt="Ngâm tre trong bể thuốc chống mối mọt" /><figcaption>Ngâm bể thuốc chống mối mọt</figcaption></figure>
-            <figure><img src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/be-xu-ly-tre-quy-mo-lon-560.webp" width="560" height="262" loading="lazy" alt="Bể xử lý tre quy mô lớn tại xưởng" /><figcaption>Bể xử lý quy mô lớn</figcaption></figure>
-            <figure><img src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/tre-da-xu-ly-dung-hong-kho-560.webp" width="560" height="747" loading="lazy" alt="Tre dựng hong khô sau xử lý" /><figcaption>Hong khô sau xử lý</figcaption></figure>
-            <figure><img src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/tre-thanh-pham-dong-deu-560.webp" width="560" height="1199" loading="lazy" alt="Tre thành phẩm đã xử lý thẳng, đồng đều" /><figcaption>Tre thành phẩm đồng đều</figcaption></figure>
-          </div>
-        </section>
-
-        <!-- 6. Hạng mục -->
-        <section class="block" id="hang-muc">
-          <p class="eyebrow">Chúng tôi nhận thi công</p>
-          <h2>Mỗi công trình tre được thiết kế riêng theo mặt bằng và khí hậu</h2>
-          <div class="cards">
-            <article class="card">
-              <img src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/nha-tre-san-vuon-640.webp" width="640" height="426" loading="lazy" alt="Nhà tre sân vườn, nhà tre nghỉ dưỡng" />
-              <div class="card__body">
-                <h3>Nhà tre sân vườn, nghỉ dưỡng</h3>
-                <p>Nhà nghỉ cuối tuần, phòng trà, không gian tiếp khách trong khuôn viên nhà vườn.</p>
-              </div>
-            </article>
-            <article class="card">
-              <img src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/choi-tre-gazebo-640.webp" width="640" height="500" loading="lazy" alt="Chòi tre, gazebo tre" />
-              <div class="card__body">
-                <h3>Chòi tre, gazebo tre</h3>
-                <p>Cạnh hồ bơi, bờ ao hay trên sân thượng: góc thư giãn của cả nhà.</p>
-              </div>
-            </article>
-            <article class="card">
-              <img src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/bungalow-tre-480.webp" width="480" height="852" loading="lazy" alt="Nhà bungalow tre cho homestay, resort" />
-              <div class="card__body">
-                <h3>Bungalow tre</h3>
-                <p>Cho homestay, resort, khu du lịch sinh thái.</p>
-              </div>
-            </article>
-            <article class="card">
-              <img src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/quan-ca-phe-nha-hang-tre-640.webp" width="640" height="426" loading="lazy" alt="Quán cà phê, nhà hàng tre" />
-              <div class="card__body">
-                <h3>Quán cà phê, nhà hàng tre</h3>
-                <p>Khung tre kết hợp mái lá guộc, mái tranh hoặc mái tre đập dập, mát tự nhiên.</p>
-              </div>
-            </article>
-            <article class="card">
-              <img src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/cong-tre-pergola-640.webp" width="640" height="426" loading="lazy" alt="Cổng tre, hàng rào tre, giàn pergola" />
-              <div class="card__body">
-                <h3>Cổng tre, hàng rào, pergola</h3>
-                <p>Tạo điểm nhấn từ lối vào, lối đi và sân vườn.</p>
-              </div>
-            </article>
-            <a class="card card--cta" href="#dang-ky" data-track="cta_hang_muc">
-              <strong>Công trình của bạn khác những mẫu này?</strong>
-              <span>Gửi mặt bằng, chúng tôi thiết kế riêng</span>
-              <em>Nhận tư vấn →</em>
-            </a>
-          </div>
-        </section>
-
-        <!-- 7. Con số -->
-        <section class="block block--dark">
-          <p class="eyebrow eyebrow--light">Năng lực thật, kiểm chứng được</p>
-          <h2>Tự chủ từ vùng nguyên liệu đến công trình</h2>
-          <ul class="stats">
-            <li><strong>2016</strong><span>Năm thành lập</span></li>
-            <li><strong>150+</strong><span>Dự án đã thực hiện</span></li>
-            <li><strong>40+</strong><span>Nhân sự, thợ lành nghề</span></li>
-            <li><strong>1.200m²</strong><span>Nhà xưởng xử lý tre</span></li>
-            <li><strong>200ha</strong><span>Nguyên liệu tre tại Lâm Đồng</span></li>
-          </ul>
-          <h3 class="promise-title">3 cam kết khi thi công</h3>
-          <ul class="promise">
-            <li><span>✓</span><p><strong>Thiết kế riêng,</strong> không áp bản vẽ có sẵn cho mọi công trình</p></li>
-            <li><span>✓</span><p><strong>Đúng tiến độ</strong> đã thoả thuận trong hợp đồng</p></li>
-            <li><span>✓</span><p><strong>Bảo hành kết cấu 12–24 tháng,</strong> hướng dẫn bảo dưỡng định kỳ</p></li>
-          </ul>
-        </section>
-
-        <!-- 8. Công trình thực tế -->
-        <section class="block" id="cong-trinh">
-          <p class="eyebrow">Bằng chứng tốt nhất</p>
-          <h2>Công trình thực tế: nhiều năm vẫn không mối mọt</h2>
-          <p>Từ công trình đã dùng gần 10 năm đến công trình mới nhất, cùng một quy trình xử lý tre.</p>
-          <div class="projects">
-            <article class="project">
-              <img src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/cong-trinh-alez-bamboo-480.webp" width="480" height="424" loading="lazy" alt="Công trình Alez Bamboo, 195 Phạm Ngũ Lão, Quận 1" />
-              <div>
-                <span class="project__year">2017</span>
-                <h3>Alez Bamboo</h3>
-                <p class="project__loc">195 Phạm Ngũ Lão, Quận 1, TP.HCM</p>
-                <p>Mặt tiền và mái hiên dựng hoàn toàn bằng khung tre, chịu nắng mưa trực tiếp mỗi ngày.</p>
-                <p class="project__badge">Từ 2017 đến nay không mối mọt</p>
-              </div>
-            </article>
-            <article class="project">
-              <img src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/cong-trinh-ruong-pub-480.webp" width="480" height="640" loading="lazy" alt="Công trình Ruộng Pub, 33 Nguyễn Trung Trực, Quận 1" />
-              <div>
-                <span class="project__year">2018</span>
-                <h3>Ruộng Pub</h3>
-                <p class="project__loc">33 Nguyễn Trung Trực, Quận 1, TP.HCM</p>
-                <p>Trần hiên ốp tre, cột và vách tre, đèn lồng tre treo dọc lối đi.</p>
-                <p class="project__badge">Đã sử dụng 8 năm</p>
-              </div>
-            </article>
-            <article class="project">
-              <img src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/cong-trinh-holiday-cong-hoa-480.webp" width="480" height="240" loading="lazy" alt="Công trình Holiday Cộng Hòa, Tân Bình" />
-              <div>
-                <span class="project__year">2019</span>
-                <h3>Holiday Cộng Hòa</h3>
-                <p class="project__loc">18E Cộng Hòa, Tân Bình, TP.HCM</p>
-                <p>Ốp tre trúc trong khách sạn, điểm nhấn là mảng trần tre đan phía trên sảnh.</p>
-                <p class="project__badge">Đã sử dụng 7 năm</p>
-              </div>
-            </article>
-            <article class="project">
-              <img src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/cong-trinh-amiana-nha-trang-480.webp" width="480" height="348" loading="lazy" alt="Công trình Amiana Nha Trang" />
-              <div>
-                <span class="project__year">2021</span>
-                <h3>Amiana Nha Trang</h3>
-                <p class="project__loc">Nha Trang, Khánh Hòa</p>
-                <p>Trần tre đan trong các villa ven vịnh, phòng nghỉ mát và gần gũi thiên nhiên.</p>
-                <p class="project__badge">Đã sử dụng 5 năm</p>
-              </div>
-            </article>
-            <article class="project">
-              <img src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/cong-trinh-amiana-cam-ranh-480.webp" width="480" height="480" loading="lazy" alt="Công trình Amiana Cam Ranh" />
-              <div>
-                <span class="project__year">2025</span>
-                <h3>Amiana Cam Ranh</h3>
-                <p class="project__loc">Cam Ranh, Khánh Hòa</p>
-                <p>Ốp trần tre tầm vông khu hồ bơi: vừa tạo bóng mát vừa là điểm nhấn kiến trúc.</p>
-                <p class="project__badge">Công trình mới nhất</p>
-              </div>
-            </article>
-          </div>
-        </section>
-
-        <!-- 9. Báo giá -->
-        <section class="block block--cream" id="bao-gia">
-          <p class="eyebrow">Tham khảo trước khi gọi</p>
-          <h2>Báo giá thi công nhà tre trúc 2026</h2>
-          <p>Đơn giá trọn gói theo m², tuỳ diện tích và kiểu mái. Giá chính xác sau khi khảo sát thực tế.</p>
-          <div class="table-wrap" tabindex="0" role="region" aria-label="Bảng giá thi công nhà tre trúc">
-            <table class="price">
-              <thead>
-                <tr>
-                  <th scope="col">Diện tích</th>
-                  <th scope="col">Mái tranh</th>
-                  <th scope="col">Mái tre đập dập</th>
-                  <th scope="col">Mái guộc</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr><th scope="row">Dưới 30m²</th><td>1.750.000</td><td>2.100.000</td><td>2.700.000</td></tr>
-                <tr><th scope="row">40m²</th><td>1.650.000</td><td>2.000.000</td><td>2.550.000</td></tr>
-                <tr><th scope="row">50m²</th><td>1.450.000</td><td>1.750.000</td><td>2.250.000</td></tr>
-                <tr><th scope="row">Trên 300m²</th><td>1.300.000</td><td>1.550.000</td><td>2.000.000</td></tr>
-                <tr><th scope="row">Trên 500m²</th><td>1.250.000</td><td>1.450.000</td><td>1.950.000</td></tr>
-              </tbody>
-            </table>
-          </div>
-          <p class="note">Đơn vị: đồng/m². Chi phí phụ thuộc diện tích, quy cách nguyên liệu, độ phức tạp kết cấu và hạng mục hoàn thiện (mái lá, nội thất, điện…).</p>
-          <a class="btn btn--cta btn--block" href="#dang-ky" data-track="cta_bao_gia">Nhận báo giá chi tiết cho công trình của bạn</a>
-        </section>
-
-        <!-- 10. Quy trình -->
-        <section class="block" id="quy-trinh">
-          <p class="eyebrow">Trọn gói, không qua trung gian</p>
-          <h2>Quy trình 5 bước thi công nhà tre</h2>
-          <ol class="steps">
-            <li><span>1</span><div><h3>Tư vấn &amp; khảo sát</h3><p>Nghe nhu cầu, ngân sách; khảo sát mặt bằng, hướng nắng, hướng gió, nền đất, đường vận chuyển.</p></div></li>
-            <li><span>2</span><div><h3>Thiết kế &amp; phối cảnh 3D</h3><p>Phương án kiến trúc, kiểu mái, kích thước cột kèo; gửi bản vẽ và phối cảnh để bạn duyệt.</p></div></li>
-            <li><span>3</span><div><h3>Báo giá chi tiết</h3><p>Bóc tách rõ từng hạng mục vật tư, nhân công, mái lợp và phần hoàn thiện.</p></div></li>
-            <li><span>4</span><div><h3>Xử lý nguyên liệu &amp; thi công</h3><p>Tre luộc boron, ngâm thuốc, hun khói, phơi đạt chuẩn tại xưởng rồi lắp dựng đúng bản vẽ.</p></div></li>
-            <li><span>5</span><div><h3>Nghiệm thu &amp; bàn giao</h3><p>Kiểm tra từng hạng mục, bàn giao kèm bảo hành và hướng dẫn bảo dưỡng.</p></div></li>
-          </ol>
-          <p class="note note--box">Nhà tre, bungalow thông thường thi công khoảng <strong>30–60 ngày</strong> kể từ khi chốt thiết kế và chuẩn bị xong nguyên liệu. Chòi tre nhỏ nhanh hơn.</p>
-        </section>
-
-        <!-- 11. FAQ -->
-        <section class="block" id="hoi-dap">
-          <h2>Câu hỏi thường gặp</h2>
-          <div class="faq">
-            <details>
-              <summary>Thi công một căn nhà tre trọn gói mất bao lâu?</summary>
-              <p>Tuỳ quy mô, nhà tre, bungalow thông thường mất khoảng 30–60 ngày kể từ khi hoàn tất thiết kế và chuẩn bị nguyên liệu. Công trình lớn như nhà hàng, resort có thể lâu hơn tuỳ hạng mục.</p>
-            </details>
-            <details>
-              <summary>Chi phí thi công nhà tre trúc được tính như thế nào?</summary>
-              <p>Phụ thuộc diện tích, quy cách nguyên liệu, độ phức tạp kết cấu và hạng mục hoàn thiện đi kèm (mái lá, nội thất, hệ thống điện…). Chúng tôi khảo sát thực tế và báo giá chi tiết miễn phí trước khi ký hợp đồng.</p>
-            </details>
-            <details>
-              <summary>Công trình tre trúc có được bảo hành không?</summary>
-              <p>Có. Tuỳ hạng mục, phần kết cấu được bảo hành 12–24 tháng, kèm tư vấn bảo trì để tăng tuổi thọ sử dụng.</p>
-            </details>
-            <details>
-              <summary>Có nhận thi công ngoài TP.HCM không?</summary>
-              <p>Có. Chúng tôi đã thực hiện dự án tại nhiều tỉnh thành, đặc biệt các khu du lịch, resort ở vùng ven biển và cao nguyên.</p>
-            </details>
-            <details>
-              <summary>Có xem được bản vẽ trước khi thi công không?</summary>
-              <p>Có. Bạn được xem bản vẽ và phối cảnh 3D, duyệt phương án trước khi bắt đầu thi công.</p>
-            </details>
-          </div>
-        </section>
-
-        <!-- 12. Form đăng ký (mobile + tablet: nằm trong bài; desktop: form ở cột phải, khối này thành CTA cuối bài) -->
-        <section class="block block--form" id="dang-ky">
-          <div class="form-card">
-            <p class="eyebrow eyebrow--light">Miễn phí khảo sát &amp; báo giá</p>
-            <h2>Nhận báo giá thi công nhà tre</h2>
-            <p class="form-card__sub">Để lại thông tin, kỹ sư Tre Việt Building gọi lại tư vấn trong giờ làm việc.</p>
-            <form class="lead-form" data-lead-form novalidate>
-              <input type="text" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp" />
-              <label>
-                <span>Họ và tên *</span>
-                <input type="text" name="name" autocomplete="name" required />
-              </label>
-              <label>
-                <span>Số điện thoại *</span>
-                <input type="tel" name="phone" autocomplete="tel" inputmode="tel" required />
-              </label>
-              <label>
-                <span>Email *</span>
-                <input type="email" name="email" autocomplete="email" required />
-              </label>
-              <label>
-                <span>Hạng mục</span>
-                <select name="type">
-                  <option>Nhà tre</option>
-                  <option>Chòi tre, gazebo</option>
-                  <option>Bungalow tre</option>
-                  <option>Quán cà phê, nhà hàng tre</option>
-                  <option>Cổng tre, hàng rào, pergola</option>
-                  <option>Khác</option>
-                </select>
-              </label>
-              <div class="lead-form__row">
-                <label>
-                  <span>Diện tích (m²)</span>
-                  <input type="text" name="area" inputmode="numeric" placeholder="VD: 40" />
-                </label>
-                <label>
-                  <span>Tỉnh / thành</span>
-                  <input type="text" name="place" placeholder="VD: TP.HCM" />
-                </label>
-              </div>
-              <label>
-                <span>Ghi chú</span>
-                <textarea name="note" rows="2" placeholder="Mục đích sử dụng, kiểu mái mong muốn…"></textarea>
-              </label>
-              <button type="submit" class="btn btn--cta btn--block">Gửi yêu cầu báo giá</button>
-              <p class="lead-form__note" role="status" aria-live="polite"></p>
-            </form>
-          </div>
-        </section>
-      </main>
-
-      <!-- Cột phải (chỉ desktop): form dính khi cuộn -->
-      <aside class="side" aria-label="Nhận báo giá">
-        <div class="side__sticky">
-          <div class="form-card form-card--side">
-            <p class="eyebrow eyebrow--light">Miễn phí khảo sát &amp; báo giá</p>
-            <p class="form-card__title">Nhận báo giá nhà tre</p>
-            <form class="lead-form" data-lead-form novalidate>
-              <input type="text" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp" />
-              <label><span>Họ và tên *</span><input type="text" name="name" autocomplete="name" required /></label>
-              <label><span>Số điện thoại *</span><input type="tel" name="phone" autocomplete="tel" inputmode="tel" required /></label>
-              <label><span>Email *</span><input type="email" name="email" autocomplete="email" required /></label>
-              <label>
-                <span>Hạng mục</span>
-                <select name="type">
-                  <option>Nhà tre</option>
-                  <option>Chòi tre, gazebo</option>
-                  <option>Bungalow tre</option>
-                  <option>Quán cà phê, nhà hàng tre</option>
-                  <option>Cổng tre, hàng rào, pergola</option>
-                  <option>Khác</option>
-                </select>
-              </label>
-              <button type="submit" class="btn btn--cta btn--block">Gửi yêu cầu</button>
-              <p class="lead-form__note" role="status" aria-live="polite"></p>
-            </form>
-          </div>
-          <a class="side__call" href="tel:+84876915999" data-track="call_side">
-            <small>Hoặc gọi ngay</small>
-            <strong>0876.915.999</strong>
-          </a>
-        </div>
-      </aside>
-    </div>
-
-    <!-- 13. Footer -->
-    <footer class="footer">
-      <div class="wrap footer__inner">
-        <div>
-          <p class="footer__brand">Tre Việt Building</p>
-          <p>Thiết kế, thi công trọn gói công trình tre trúc từ năm 2016.</p>
-          <p>Địa chỉ: 917 Phạm Văn Đồng, Phường Linh Xuân, TP. Hồ Chí Minh</p>
-          <p>Điện thoại: <a href="tel:+84876915999" data-track="call_footer">0876.915.999</a> · Email: <a href="mailto:treviet23@gmail.com">treviet23@gmail.com</a></p>
-        </div>
-        <nav class="footer__links" aria-label="Thông tin pháp lý">
-          <button type="button" data-open="modal-disclosure">Tuyên bố miễn trừ</button>
-          <button type="button" data-open="modal-privacy">Chính sách bảo mật</button>
-          <a href="/">Về trang chủ</a>
-        </nav>
+        <p>
+          Đau nhất là <strong>mọt không dừng ở một cây</strong>. Từ một cây tre bị mọt, chúng lan sang trần, vách và
+          cả đồ nội thất tre, gỗ xung quanh. Đến lúc phát hiện, sửa thì tốn kém, mà làm lại thì gián đoạn kinh doanh.
+        </p>
       </div>
+    </article>
+
+    <!-- S4. Banner chen giữa bài -->
+    <a class="midbanner" href="#dang-ky-2" data-track="cta_midbanner">
+      <img src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/quan-ca-phe-nha-hang-tre-1024.webp" width="1024" height="682" loading="lazy" alt="Quán cà phê, nhà hàng tre do Tre Việt Building thi công" />
+      <span class="midbanner__text">
+        <strong>Tre của Tre Việt</strong>
+        <span>Bền &amp; đẹp như ngày đầu</span>
+        <em>Xử lý tận gốc tại xưởng - Không mối mọt</em>
+        <b>Tư vấn ngay</b>
+      </span>
+    </a>
+
+    <!-- S5. Bài viết (phần 2) -->
+    <article class="story">
+      <div class="story__inner">
+        <h3 class="story__h">Quét thuốc bên ngoài… mọt vẫn đục từ bên trong</h3>
+        <p>
+          Nhiều nơi chỉ quét một lớp thuốc hoặc sơn bóng lên bề mặt. Lớp bảo vệ ấy <strong>rất dễ bị phá</strong>
+          khi tre bị cắt, khoan hay nứt lúc lắp dựng. Mọt chui vào từ chính những vết cắt đó.
+        </p>
+
+        <figure class="ba" data-ba>
+          <div class="ba__box">
+            <img class="ba__img ba__img--before" src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/tam-tre-son-bi-mot-bot-trang-560.webp" width="560" height="747" loading="lazy" alt="Tấm tre sơn bóng vẫn bị mọt, bột trắng bám đầy" />
+            <img class="ba__img ba__img--after" src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/tre-thanh-pham-dong-deu-560.webp" width="560" height="1199" loading="lazy" alt="Tre đã xử lý thẳng, đồng đều tại xưởng" />
+            <span class="ba__label ba__label--before">Chỉ sơn bên ngoài</span>
+            <span class="ba__label ba__label--after">Xử lý tận gốc</span>
+            <span class="ba__handle" role="slider" tabindex="0" aria-label="Kéo để so sánh" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"></span>
+          </div>
+          <figcaption>Tấm tre sơn bóng đẹp đẽ nhưng vẫn bị mọt, bột trắng bám đầy bề mặt…</figcaption>
+        </figure>
+
+        <h3 class="story__h">Bột mọt rơi xuống bàn khách: nỗi ám ảnh của chủ quán</h3>
+        <p>
+          Với quán ăn, quán cà phê hay homestay, chuyện <strong>bột mọt rơi liên tục xuống sàn, xuống bàn ghế</strong>
+          là điều rất khó chấp nhận. Khách chỉ cần thấy một lần là ấn tượng về cả không gian đã khác.
+        </p>
+
+        <figure class="ba" data-ba>
+          <div class="ba__box">
+            <img class="ba__img ba__img--before" src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/bot-mot-tren-be-mat-tre-560.webp" width="560" height="747" loading="lazy" alt="Bột mọt rơi ra trên bề mặt tre" />
+            <img class="ba__img ba__img--after" src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/quan-ca-phe-nha-hang-tre-1024.webp" width="1024" height="682" loading="lazy" alt="Quán cà phê tre sạch đẹp do Tre Việt thi công" />
+            <span class="ba__label ba__label--before">Bột mọt rơi</span>
+            <span class="ba__label ba__label--after">Quán sạch đẹp</span>
+            <span class="ba__handle" role="slider" tabindex="0" aria-label="Kéo để so sánh" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"></span>
+          </div>
+          <figcaption>Bột mọt rơi đầy mặt tre, rất khó chấp nhận ở quán ăn, quán cà phê…</figcaption>
+        </figure>
+
+        <h3 class="story__h">Đến lúc tìm ra giải pháp: xử lý tre tận gốc ngay tại xưởng</h3>
+        <p>
+          Vấn đề hiếm khi nằm ở cây tre, mà nằm ở <strong>cách tre được xử lý và lắp dựng</strong>. Vì vậy tại xưởng
+          Tre Việt Building, mỗi cây tre đều qua xử lý trước khi đến công trình, kết hợp truyền thống và hiện đại:
+          <strong>luộc trong dung dịch boron</strong> để thủy phân tinh bột và làm chín trứng mọt,
+          <strong>ngâm thuốc sinh học</strong> để muối borax thấm sâu vào thớ tre, và <strong>hun khói</strong> để lên
+          màu đẹp, tăng khả năng kháng côn trùng.
+        </p>
+
+        <figure class="ba" data-ba>
+          <div class="ba__box">
+            <img class="ba__img ba__img--before" src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/khai-thac-tre-vung-nguyen-lieu-560.webp" width="560" height="747" loading="lazy" alt="Tre thô khai thác tại vùng nguyên liệu" />
+            <img class="ba__img ba__img--after" src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/tre-da-xu-ly-xep-kho-560.webp" width="560" height="747" loading="lazy" alt="Tre đã xử lý xếp kho chờ thi công" />
+            <span class="ba__label ba__label--before">Tre thô</span>
+            <span class="ba__label ba__label--after">Tre thành phẩm</span>
+            <span class="ba__handle" role="slider" tabindex="0" aria-label="Kéo để so sánh" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"></span>
+          </div>
+          <figcaption>Từ vùng nguyên liệu đến tre thành phẩm: luộc boron, ngâm thuốc, hun khói, phơi khô dưới 15% độ ẩm.</figcaption>
+        </figure>
+
+        <h3 class="story__h">Làm một lần, ở bền lâu: công trình gần 10 năm vẫn không mối mọt</h3>
+        <p>
+          Quán bar <strong>Alez Bamboo</strong> (195 Phạm Ngũ Lão, Quận 1) chúng tôi dựng mặt tiền và mái hiên bằng
+          khung tre từ <strong>năm 2017</strong>, chịu nắng mưa trực tiếp mỗi ngày, đến nay
+          <strong>vẫn không bị mối mọt</strong>. Ruộng Pub đã dùng 8 năm, Holiday Cộng Hòa 7 năm, Amiana Nha Trang 5
+          năm, tất cả cùng một quy trình xử lý tre.
+        </p>
+
+        <figure class="ba" data-ba>
+          <div class="ba__box">
+            <img class="ba__img ba__img--before" src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/xep-tre-vao-be-xu-ly-560.webp" width="560" height="420" loading="lazy" alt="Bó và xếp tre vào bể xử lý tại xưởng" />
+            <img class="ba__img ba__img--after" src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/choi-tre-gazebo-1024.webp" width="1024" height="800" loading="lazy" alt="Chòi tre gazebo hoàn thiện do Tre Việt thi công" />
+            <span class="ba__label ba__label--before">Tại xưởng</span>
+            <span class="ba__label ba__label--after">Bàn giao</span>
+            <span class="ba__handle" role="slider" tabindex="0" aria-label="Kéo để so sánh" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"></span>
+          </div>
+          <figcaption>Tre được xử lý tại xưởng rồi mới lắp dựng: đẹp khi bàn giao, vẫn vững sau nhiều mùa mưa nắng.</figcaption>
+        </figure>
+
+        <p class="story__close">
+          Nếu bạn đang tính làm nhà tre, chòi tre hay quán tre, đừng chỉ nhìn tấm ảnh lúc mới hoàn thiện. Hãy hỏi
+          đơn vị thi công: <strong>tre được xử lý thế nào, phơi khô bao lâu, mối nối ra sao</strong>. Chất lượng thật
+          nằm ở những chi tiết phía sau lớp hoàn thiện.
+        </p>
+      </div>
+    </article>
+
+    <!-- S6. Nỗi lo -->
+    <section class="worry">
+      <div class="wrap-narrow">
+        <h2 class="title-red">Nhà tre xuống cấp<br />nỗi lo khó nói của gia chủ?</h2>
+        <ul class="worry__box">
+          <li>Mới làm 1–2 năm đã lấm tấm lỗ mọt, bột mọt rơi đầy sàn</li>
+          <li>Cột kèo nứt dọc, mái xệ sau vài mùa mưa</li>
+          <li>Mọt lan sang trần, vách, bàn ghế tre gỗ xung quanh</li>
+          <li>Quán phải tạm ngưng kinh doanh để tháo dỡ, thay từng phần</li>
+          <li>Có khi phải làm lại cả công trình</li>
+          <li>Không gian xuống cấp, khách không còn thích quay lại</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- S7. Banner ảnh lớn -->
+    <section class="bigbanner">
+      <img src="/images/gallery/resort-tre-mai-la-be-boi-tron-doi-nui.webp" width="1023" height="1280" loading="lazy" alt="Resort tre mái lá bể bơi trên đồi núi" />
+      <div class="bigbanner__text">
+        <p class="bigbanner__top">Không làm tạm bợ như thế</p>
+        <p class="bigbanner__big">Làm nhà tre<br />phải làm cho bền</p>
+        <p class="bigbanner__box">Đẹp khi bàn giao<br /><span>vẫn vững sau nhiều mùa mưa nắng</span></p>
+      </div>
+    </section>
+
+    <!-- S8. Giải pháp -->
+    <section class="solution">
+      <h2 class="solution__title">Giải pháp khắc chế<br /><span>"mối mọt" cho nhà tre</span></h2>
+      <p class="solution__band">Xử lý càng kỹ<br />nhà tre càng bền</p>
+    </section>
+
+    <!-- S9. Banner ưu đãi 2 + form -->
+    <section class="offer offer--second" id="dang-ky-2">
+      <div class="offer__inner">
+        <div class="offer__visual">
+          <img src="/images/gallery/nha-tre-a-frame-rung-nhiet-doi.webp" width="1023" height="1280" loading="lazy" alt="Nhà tre A-frame giữa rừng nhiệt đới" />
+          <div class="offer__over offer__over--brand">
+            <p class="brandbox"><strong>Tre Việt</strong><span>Building</span></p>
+            <p class="offer__big offer__big--gold">Nhà tre trọn gói<br /><span>"Bền bỉ" cùng năm tháng</span></p>
+          </div>
+        </div>
+        <div class="offer__panel">
+          <p class="offer__note">Đơn giá thi công trọn gói chỉ từ</p>
+          <p class="offer__price">1.250.000<small>đ/m²</small></p>
+          <ul class="slants">
+            <li>Bền bỉ, không mối mọt</li>
+            <li>Thiết kế riêng</li>
+            <li>Đúng tiến độ</li>
+            <li>Bảo hành 12–24 tháng</li>
+          </ul>
+          <form class="lead-form" data-lead-form="mid" novalidate>
+            <input type="text" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp" />
+            <input type="text" name="name" placeholder="Họ và Tên" autocomplete="name" aria-label="Họ và Tên" required />
+            <input type="tel" name="phone" placeholder="Số điện thoại" autocomplete="tel" inputmode="tel" aria-label="Số điện thoại" required />
+            <button type="submit" class="btn-reg">Đăng ký</button>
+            <p class="lead-form__note" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- S10. Cốt lõi + yếu tố bổ sung -->
+    <section class="core">
+      <div class="wrap">
+        <div class="core__frame">
+          <h2>Điều gì tạo nên độ bền<br />cho nhà tre Tre Việt?</h2>
+          <p>Quy trình xử lý tại xưởng<br />diệt mọt tận gốc trong thân tre</p>
+        </div>
+        <p class="core__title">Quy trình cốt lõi</p>
+        <div class="equation">
+          <figure>
+            <img src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/cha-rua-tre-truoc-xu-ly-560.webp" width="560" height="420" loading="lazy" alt="Tre thô chà rửa trước xử lý" />
+            <figcaption>1 cây tre thô</figcaption>
+          </figure>
+          <span class="equation__op" aria-hidden="true">+</span>
+          <figure>
+            <img src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/lo-dun-be-luoc-tre-560.webp" width="560" height="747" loading="lazy" alt="Lò đun bể luộc tre boron" />
+            <figcaption>Luộc boron</figcaption>
+          </figure>
+          <span class="equation__op" aria-hidden="true">=</span>
+          <figure>
+            <img src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/tre-thanh-pham-tai-xuong-560.webp" width="560" height="747" loading="lazy" alt="Tre thành phẩm không mối mọt tại xưởng" />
+            <figcaption>Tre không mối mọt</figcaption>
+          </figure>
+        </div>
+        <p class="core__text">
+          Cốt lõi là bước <strong>luộc tre trong dung dịch boron</strong>: nhiệt độ cao thủy phân tinh bột (thức ăn của
+          mọt) và làm chín trứng mọt còn ẩn bên trong. Nồng độ muối borax được tăng lên để thấm sâu vào thớ tre,
+          ngăn mối mọt xâm nhập về sau.
+        </p>
+      </div>
+
+      <div class="extra">
+        <p class="extra__tab">Yếu tố bổ sung</p>
+        <h2 class="extra__title">4 yếu tố vàng</h2>
+        <p class="extra__sub">Tạo nên công trình tre thượng hạng</p>
+        <div class="orbit">
+          <div class="orbit__center">
+            <img src="/images/gallery/nha-choi-tre-la-mai-vuon.webp" width="1280" height="1109" loading="lazy" alt="Nhà chòi tre lá mái vườn" />
+          </div>
+          <div class="orbit__item orbit__item--1">
+            <img src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/ngam-tre-trong-be-thuoc-560.webp" width="560" height="420" loading="lazy" alt="" />
+            <p><strong>Xử lý tận gốc</strong>Luộc boron, ngâm thuốc, hun khói</p>
+          </div>
+          <div class="orbit__item orbit__item--2">
+            <img src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/tre-da-xu-ly-dung-hong-kho-560.webp" width="560" height="747" loading="lazy" alt="" />
+            <p><strong>Phơi đủ khô</strong>Độ ẩm dưới 15% mới xuất xưởng</p>
+          </div>
+          <div class="orbit__item orbit__item--3">
+            <img src="/images/gallery/nha-tre-mai-la-ho-boi-hoang-hon.webp" width="1280" height="853" loading="lazy" alt="" />
+            <p><strong>Thiết kế che chắn</strong>Mái vươn rộng, chân cột kê cao</p>
+          </div>
+          <div class="orbit__item orbit__item--4">
+            <img src="/images/gallery/tran-vom-tre-den-long-thi-cong-thu-cong.webp" width="1280" height="1280" loading="lazy" alt="" />
+            <p><strong>Mối nối chuẩn</strong>Chịu lực tốt, không đọng nước</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- S11. Đội ngũ -->
+    <section class="team">
+      <div class="wrap">
+        <h2 class="title-gold">Được thi công bởi đội ngũ<br /><span>40+ thợ tre lành nghề</span></h2>
+        <div class="mosaic">
+          <img src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/be-xu-ly-tre-quy-mo-lon-560.webp" width="560" height="262" loading="lazy" alt="Bể xử lý tre quy mô lớn tại xưởng" />
+          <img src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/ngam-tre-trong-be-thuoc-560.webp" width="560" height="420" loading="lazy" alt="Ngâm tre trong bể thuốc chống mối mọt" />
+          <img src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/tre-thanh-pham-tai-xuong-560.webp" width="560" height="747" loading="lazy" alt="Tre thành phẩm tại xưởng" />
+        </div>
+        <p class="team__cap">Nhà xưởng xử lý tre 1.200m², hơn 15 năm kinh nghiệm thi công không gian sống bằng tre</p>
+        <div class="mosaic mosaic--b">
+          <img src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/khai-thac-tre-vung-nguyen-lieu-560.webp" width="560" height="747" loading="lazy" alt="Khai thác tre tại vùng nguyên liệu" />
+          <img src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/tre-da-xu-ly-dung-hong-kho-560.webp" width="560" height="747" loading="lazy" alt="Tre dựng hong khô sau xử lý" />
+        </div>
+        <p class="team__cap">Chủ động hơn 200ha nguyên liệu tre tại Huyện Đạ Tẻh, Tỉnh Lâm Đồng</p>
+      </div>
+    </section>
+
+    <!-- S12. Lợi ích -->
+    <section class="benefits">
+      <div class="wrap-narrow">
+        <h2 class="title-red title-red--left">Với quy trình này…<br /><span>Nhà tre "đủ bền, đủ đẹp"</span></h2>
+        <ol class="benefits__list">
+          <li><strong>Không mối mọt:</strong> tinh bột trong thân tre đã được thủy phân, trứng mọt bị làm chín ngay từ xưởng.</li>
+          <li><strong>Hạn chế nứt dọc, co ngót:</strong> tre phơi đến độ ẩm dưới 15% mới đưa vào thi công.</li>
+          <li><strong>Màu tre đẹp tự nhiên:</strong> hun khói giúp tre lên màu đẹp, tăng khả năng kháng côn trùng.</li>
+          <li><strong>Kết cấu chịu lực tốt:</strong> thợ chọn đúng cây cho đúng vị trí, mối nối gọn, tránh đọng nước.</li>
+          <li><strong>Mát, gần thiên nhiên:</strong> khung tre kết hợp mái lá guộc, mái tranh hoặc mái tre đập dập.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- S13. Kiểm chứng bằng công trình thực tế -->
+    <section class="proof">
+      <div class="wrap">
+        <h2 class="proof__ribbon">Kiểm chứng bằng công trình thực tế<br /><span>gần 10 năm vẫn không mối mọt</span></h2>
+        <p class="proof__lead">Các công trình Tre Việt Building đã thi công, cùng một quy trình xử lý tre</p>
+        <div class="proof__grid">
+          <figure><img src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/cong-trinh-alez-bamboo-480.webp" width="480" height="424" loading="lazy" alt="Alez Bamboo, 195 Phạm Ngũ Lão, Quận 1" /><figcaption><b>2017</b>Alez Bamboo, Q.1<span>Từ 2017 đến nay không mối mọt</span></figcaption></figure>
+          <figure><img src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/cong-trinh-ruong-pub-480.webp" width="480" height="640" loading="lazy" alt="Ruộng Pub, 33 Nguyễn Trung Trực, Quận 1" /><figcaption><b>2018</b>Ruộng Pub, Q.1<span>Đã sử dụng 8 năm</span></figcaption></figure>
+          <figure><img src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/cong-trinh-holiday-cong-hoa-480.webp" width="480" height="240" loading="lazy" alt="Holiday Cộng Hòa, Tân Bình" /><figcaption><b>2019</b>Holiday Cộng Hòa<span>Đã sử dụng 7 năm</span></figcaption></figure>
+          <figure><img src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/cong-trinh-amiana-nha-trang-480.webp" width="480" height="348" loading="lazy" alt="Amiana Nha Trang" /><figcaption><b>2021</b>Amiana Nha Trang<span>Đã sử dụng 5 năm</span></figcaption></figure>
+          <figure><img src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/cong-trinh-amiana-cam-ranh-480.webp" width="480" height="480" loading="lazy" alt="Amiana Cam Ranh" /><figcaption><b>2025</b>Amiana Cam Ranh<span>Công trình mới nhất</span></figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- S14. Phù hợp cho -->
+    <section class="fit">
+      <div class="wrap-narrow">
+        <h2 class="title-red">Phù hợp cho các công trình</h2>
+        <div class="fit__box">
+          <ul>
+            <li>Nhà tre sân vườn, nhà nghỉ cuối tuần</li>
+            <li>Chòi tre, gazebo cạnh hồ bơi, sân thượng</li>
+            <li>Bungalow tre cho homestay, resort</li>
+            <li>Khu du lịch sinh thái</li>
+          </ul>
+          <ul>
+            <li>Quán cà phê, nhà hàng tre</li>
+            <li>Ốp trần, vách tre khách sạn</li>
+            <li>Cổng tre, hàng rào, giàn pergola</li>
+            <li>Phòng trà, không gian tiếp khách</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- S15. Quy trình -->
+    <section class="steps">
+      <div class="wrap">
+        <h2 class="title-red">Quy trình thi công trọn gói</h2>
+        <ol class="steps__line">
+          <li><span class="steps__dot" aria-hidden="true"></span><p>Tư vấn &amp;<br />khảo sát</p></li>
+          <li><span class="steps__dot" aria-hidden="true"></span><p>Thiết kế &amp;<br />phối cảnh 3D</p></li>
+          <li><span class="steps__dot" aria-hidden="true"></span><p>Báo giá<br />chi tiết</p></li>
+          <li><span class="steps__dot" aria-hidden="true"></span><p>Xử lý tre<br />&amp; thi công</p></li>
+          <li><span class="steps__dot" aria-hidden="true"></span><p>Nghiệm thu<br />&amp; bàn giao</p></li>
+        </ol>
+        <p class="steps__note">* Nhà tre, bungalow thông thường thi công khoảng 30–60 ngày kể từ khi chốt thiết kế và chuẩn bị xong nguyên liệu. Chòi tre nhỏ nhanh hơn.</p>
+        <p class="steps__note">* Đơn giá thực tế tuỳ diện tích, quy cách nguyên liệu, độ phức tạp kết cấu và hạng mục hoàn thiện; báo giá chính thức sau khi khảo sát.</p>
+      </div>
+    </section>
+
+    <!-- S16. Con số + 3 không -->
+    <section class="numbers">
+      <div class="wrap">
+        <h2 class="title-gold">Những con số vô cùng ấn tượng</h2>
+        <div class="numbers__grid">
+          <div class="numbers__card"><strong>150+</strong><span>Dự án lớn nhỏ đã thực hiện</span></div>
+          <div class="numbers__card"><strong>40+</strong><span>Nhân sự, thợ tre lành nghề</span></div>
+          <div class="numbers__card"><strong>200ha</strong><span>Vùng nguyên liệu tre tại Lâm Đồng</span></div>
+        </div>
+        <h3 class="three__title">Với tiêu chí 3 KHÔNG</h3>
+        <ul class="three">
+          <li><b>Không</b> dùng tre chưa xử lý</li>
+          <li><b>Không</b> áp bản vẽ có sẵn</li>
+          <li><b>Không</b> qua trung gian</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- S17. Báo giá -->
+    <section class="pricing">
+      <div class="wrap-narrow">
+        <h2 class="title-red">Báo giá thi công nhà tre trúc 2026</h2>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Bảng giá thi công nhà tre trúc">
+          <table class="price">
+            <thead>
+              <tr><th scope="col">Diện tích</th><th scope="col">Mái tranh</th><th scope="col">Mái tre đập dập</th><th scope="col">Mái guộc</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Dưới 30m²</th><td>1.750.000</td><td>2.100.000</td><td>2.700.000</td></tr>
+              <tr><th scope="row">40m²</th><td>1.650.000</td><td>2.000.000</td><td>2.550.000</td></tr>
+              <tr><th scope="row">50m²</th><td>1.450.000</td><td>1.750.000</td><td>2.250.000</td></tr>
+              <tr><th scope="row">Trên 300m²</th><td>1.300.000</td><td>1.550.000</td><td>2.000.000</td></tr>
+              <tr><th scope="row">Trên 500m²</th><td>1.250.000</td><td>1.450.000</td><td>1.950.000</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="pricing__note">Đơn vị: đồng/m², giá thi công trọn gói tham khảo.</p>
+      </div>
+    </section>
+
+    <!-- S18. Thư viện công trình -->
+    <section class="gallery">
+      <div class="wrap">
+        <h2 class="title-red">Hơn 150 công trình tre<br /><span>đã bàn giao</span></h2>
+        <div class="gallery__grid">
+          <img src="/images/gallery/bungalow-tre-nha-san-hai-mai.webp" width="720" height="1280" loading="lazy" alt="Bungalow tre nhà sàn hai mái" />
+          <img src="/images/gallery/nha-hang-tre-noi-that-sang-trong.webp" width="1280" height="838" loading="lazy" alt="Nhà hàng tre nội thất sang trọng" />
+          <img src="/images/gallery/phong-ngu-resort-tre-thiet-ke.jpg" width="736" height="925" loading="lazy" alt="Phòng ngủ resort tre" />
+          <img src="/images/gallery/tran-tre-uon-cong-phong-tam.webp" width="960" height="1280" loading="lazy" alt="Trần tre uốn cong phòng tắm" />
+          <img src="/images/gallery/kien-truc-tre-hinh-elip-doc-dao.jpg" width="735" height="491" loading="lazy" alt="Kiến trúc tre hình elip độc đáo" />
+          <img src="/images/gallery/phong-massage-spa-tre-noi-that.webp" width="1276" height="956" loading="lazy" alt="Phòng massage spa nội thất tre" />
+          <img src="/images/tin-tuc/thi-cong-nha-tre-choi-tre-tron-goi/cong-tre-pergola-1024.webp" width="1024" height="682" loading="lazy" alt="Cổng tre, giàn pergola" />
+          <img src="/images/gallery/mai-tre-khu-vui-choi-tre-em.webp" width="500" height="333" loading="lazy" alt="Mái tre khu vui chơi trẻ em" />
+        </div>
+      </div>
+    </section>
+
+    <!-- S19. Đăng ký cuối trang -->
+    <section class="final" id="lien-he">
+      <div class="wrap-narrow">
+        <p class="final__hot">Khảo sát &amp; báo giá miễn phí cho mọi công trình!</p>
+        <p class="final__price">Chỉ từ <strong>1.250.000</strong> đ/m²</p>
+        <form class="lead-form lead-form--final" data-lead-form="final" novalidate>
+          <input type="text" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp" />
+          <input type="text" name="name" placeholder="Họ và Tên" autocomplete="name" aria-label="Họ và Tên" required />
+          <input type="tel" name="phone" placeholder="Số điện thoại" autocomplete="tel" inputmode="tel" aria-label="Số điện thoại" required />
+          <button type="submit" class="btn-reg">Đăng ký</button>
+          <p class="lead-form__note" role="status" aria-live="polite"></p>
+        </form>
+        <p class="final__slogan">Bền đẹp - Không mối mọt<br />Thiết kế riêng - Bảo hành rõ ràng</p>
+      </div>
+    </section>
+
+    <!-- S20. Footer -->
+    <footer class="footer">
+      <p class="footer__brand">Tre Việt Building</p>
+      <p>917 Phạm Văn Đồng, Phường Linh Xuân, TP. Hồ Chí Minh</p>
+      <p>Hotline: <a href="tel:+84876915999" data-track="call_footer">0876.915.999</a> · Email: <a href="mailto:treviet23@gmail.com">treviet23@gmail.com</a></p>
+      <nav class="footer__links" aria-label="Thông tin pháp lý">
+        <button type="button" data-open="modal-disclaimer">Tuyên bố miễn trừ</button>
+        <button type="button" data-open="modal-privacy">Chính sách bảo mật</button>
+        <button type="button" data-open="modal-terms">Điều khoản sử dụng</button>
+      </nav>
     </footer>
 
-    <!-- Thanh hành động cố định: mobile ở đáy màn hình, desktop là nút nổi góc phải -->
-    <div class="actionbar" aria-label="Liên hệ nhanh">
-      <a class="actionbar__btn actionbar__btn--call" href="tel:+84876915999" data-track="call_bar">
+    <!-- Nút nổi: hotline + tư vấn (trái), chat Zalo (phải). Mobile: thanh dưới đáy -->
+    <div class="floatbar" aria-label="Liên hệ nhanh">
+      <a class="floatbar__phone" href="tel:+84876915999" data-track="call_float">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8Z"/></svg>
-        <span>Gọi ngay</span>
+        <span>0876.915.999</span>
       </a>
-      <a class="actionbar__btn actionbar__btn--zalo" href="https://zalo.me/0876915999" target="_blank" rel="noopener" data-track="zalo_bar">
-        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M11 22.5C11 15.6 17 10 24.4 10S37.8 15.6 37.8 22.5c0 6.9-6 12.5-13.4 12.5-1.6 0-3.1-.25-4.5-.72L13.6 37a.9.9 0 0 1-1.28-1L13.9 30C12.1 27.9 11 25.3 11 22.5Z"/></svg>
-        <span>Chat Zalo</span>
-      </a>
-      <a class="actionbar__btn actionbar__btn--cta" href="#dang-ky" data-track="cta_bar">
-        <span>Nhận báo giá</span>
-      </a>
+      <a class="floatbar__cta" href="#lien-he" data-track="cta_float">Tư vấn cho tôi</a>
+      <a class="floatbar__chat" href="https://zalo.me/0876915999" target="_blank" rel="noopener" data-track="zalo_float">Chat Zalo</a>
     </div>
 
     <!-- Popup pháp lý -->
-    <dialog class="modal" id="modal-disclosure">
+    <dialog class="modal" id="modal-disclaimer">
       <h2>Tuyên bố miễn trừ</h2>
-      <p>Đây là trang giới thiệu dịch vụ thi công nhà tre trúc của Tre Việt Building, được dùng làm trang đích cho quảng cáo. Hình ảnh là công trình và xưởng xử lý tre thực tế của chúng tôi. Đơn giá trong bảng chỉ để tham khảo; giá chính thức được báo sau khi khảo sát, tuỳ diện tích, nguyên liệu và hạng mục hoàn thiện. Thời gian sử dụng của các công trình được tính đến năm 2026.</p>
-      <button type="button" class="btn btn--cta" data-close>Đã hiểu</button>
+      <p>Trang giới thiệu dịch vụ thi công nhà tre trúc của Tre Việt Building. Hình ảnh là công trình, xưởng xử lý tre và hiện trạng tre bị mọt có thật. Ảnh "trước/sau" đặt cạnh nhau để so sánh tre chưa xử lý với tre và công trình đã qua quy trình của chúng tôi, không phải cùng một vị trí được chụp hai lần. Đơn giá trong bảng chỉ để tham khảo; giá chính thức được báo sau khi khảo sát. Thời gian sử dụng của các công trình được tính đến năm 2026. Độ bền thực tế còn phụ thuộc điều kiện sử dụng và bảo dưỡng.</p>
+      <button type="button" class="btn-reg" data-close>Đã hiểu</button>
     </dialog>
     <dialog class="modal" id="modal-privacy">
       <h2>Chính sách bảo mật</h2>
-      <p>Thông tin bạn gửi qua biểu mẫu (họ tên, số điện thoại, email, nhu cầu thi công) chỉ dùng để Tre Việt Building liên hệ tư vấn và báo giá. Chúng tôi không bán hay chia sẻ thông tin này cho bên thứ ba. Muốn xoá thông tin, vui lòng gửi email tới treviet23@gmail.com.</p>
+      <p>Thông tin bạn gửi qua biểu mẫu (họ tên, số điện thoại) chỉ dùng để Tre Việt Building liên hệ tư vấn và báo giá. Chúng tôi không bán hay chia sẻ thông tin này cho bên thứ ba. Muốn xoá thông tin, vui lòng gửi email tới treviet23@gmail.com.</p>
       <p>Trang dùng Google Analytics để đo hiệu quả quảng cáo (lượt xem, lượt bấm gọi, gửi biểu mẫu).</p>
-      <button type="button" class="btn btn--cta" data-close>Đóng</button>
+      <button type="button" class="btn-reg" data-close>Đóng</button>
+    </dialog>
+    <dialog class="modal" id="modal-terms">
+      <h2>Điều khoản sử dụng</h2>
+      <p>Nội dung trang chỉ mang tính giới thiệu dịch vụ. Mọi thoả thuận về hạng mục, giá, tiến độ và bảo hành được ghi trong hợp đồng thi công ký giữa bạn và Tre Việt Building.</p>
+      <button type="button" class="btn-reg" data-close>Đóng</button>
     </dialog>
 
     <script src="/js/ads.js" defer></script>
