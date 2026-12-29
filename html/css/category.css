@@ -398,12 +398,94 @@ a.sidebar-product:hover .sidebar-product-info h4 {
   color: var(--color-primary);
 }
 
-.contact-form-layout {
+.page-header--contact {
+  padding: calc(var(--header-height) + 28px) 0 28px;
+}
+
+.page-header--contact h1 {
+  margin-bottom: 8px;
+}
+
+.contact-section {
+  padding-top: 40px;
+}
+
+/* Form đứng đầu trang, cạnh khối gọi trực tiếp */
+.contact-panel {
   display: grid;
-  grid-template-columns: 1fr 1.2fr;
-  gap: 48px;
-  align-items: start;
+  grid-template-columns: 1.9fr 1fr;
+  margin-bottom: 56px;
   text-align: left;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 48px rgba(31, 42, 31, 0.12);
+}
+
+.contact-panel .contact-form {
+  position: relative;
+  padding: 36px;
+  background: var(--color-white);
+}
+
+.contact-panel h2 {
+  font-family: var(--font-heading);
+  font-size: 22px;
+  color: var(--color-primary);
+  text-align: left;
+  margin: 0;
+}
+
+.contact-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.contact-field label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+/* 16px: tránh iOS tự phóng to trang khi chạm vào ô nhập */
+.contact-panel .contact-field input,
+.contact-panel .contact-field select,
+.contact-panel .contact-field textarea {
+  font-size: 16px;
+}
+
+.contact-panel .contact-form textarea {
+  min-height: 96px;
+}
+
+.contact-form .contact-hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.contact-direct {
+  padding: 36px;
+  background: var(--color-primary-dark);
+  color: var(--color-white);
+}
+
+.contact-panel .contact-direct h2,
+.contact-direct a {
+  color: var(--color-white);
+}
+
+.contact-direct p {
+  margin: 12px 0;
+  line-height: 1.7;
+}
+
+.contact-direct-phone {
+  display: inline-block;
+  font-size: 26px;
+  font-weight: 700;
 }
 
 .contact-form {
@@ -621,7 +703,7 @@ a.sidebar-product:hover .sidebar-product-info h4 {
 
 @media (max-width: 1024px) {
   .offices-grid,
-  .contact-form-layout {
+  .contact-panel {
     grid-template-columns: 1fr;
   }
 }
@@ -629,6 +711,19 @@ a.sidebar-product:hover .sidebar-product-info h4 {
 @media (max-width: 640px) {
   .form-row-2 {
     grid-template-columns: 1fr;
+  }
+
+  .page-header--contact {
+    padding: calc(var(--header-height) + 16px) 0 20px;
+  }
+
+  .contact-section {
+    padding-top: 20px;
+  }
+
+  .contact-panel .contact-form,
+  .contact-direct {
+    padding: 24px 20px;
   }
 }
 

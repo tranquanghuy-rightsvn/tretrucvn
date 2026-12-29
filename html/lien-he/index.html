@@ -46,7 +46,7 @@
     />
     <link rel="icon" href="../images/logo.webp" type="image/webp" />
     <link rel="stylesheet" href="../css/style.css?v=20261202a" />
-    <link rel="stylesheet" href="../css/category.css" />
+    <link rel="stylesheet" href="../css/category.css?v=20261229a" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -318,25 +318,104 @@
     </div>
 
     <main>
-      <section class="page-header">
+      <section class="page-header page-header--contact">
         <div class="container">
           <nav class="breadcrumb" aria-label="Breadcrumb">
             <a href="../">Trang chủ</a>
             <span>/</span>
             <span aria-current="page">Liên hệ</span>
           </nav>
-          <span class="tag">Liên hệ</span>
           <h1>Liên hệ với chúng tôi</h1>
           <p class="page-lead">
-            Tre Việt Building luôn sẵn sàng lắng nghe và tư vấn giải pháp tre
-            trúc phù hợp cho không gian của bạn. Gửi yêu cầu qua form hoặc liên
-            hệ trực tiếp theo thông tin bên dưới.
+            Để lại thông tin, đội ngũ Tre Việt Building sẽ gọi lại tư vấn giải
+            pháp tre trúc phù hợp cho không gian của bạn.
           </p>
         </div>
       </section>
 
-      <section class="products-section" style="padding-top: 72px">
+      <section class="products-section contact-section">
         <div class="container">
+          <div class="contact-panel">
+            <form class="contact-form" id="contactForm">
+              <h2>Gửi yêu cầu tư vấn</h2>
+              <input
+                type="text"
+                name="hp"
+                class="contact-hp"
+                tabindex="-1"
+                autocomplete="off"
+                aria-hidden="true"
+              />
+              <div class="contact-field">
+                <label for="contactTopic">Hạng mục cần tư vấn</label>
+                <select id="contactTopic" name="your-topic">
+                  <option value="">Chọn hạng mục</option>
+                  <option>Thi công nhà tre, chòi tre</option>
+                  <option>Nhà bungalow, homestay, resort tre</option>
+                  <option>Quán cafe, nhà hàng tre trúc</option>
+                  <option>Ốp trần, ốp tường tre trúc</option>
+                  <option>Lợp mái lá</option>
+                  <option>Mành tre, rèm trúc trang trí</option>
+                  <option>Nguyên liệu tre trúc</option>
+                  <option>Hạng mục khác</option>
+                </select>
+              </div>
+              <div class="form-row-2">
+                <div class="contact-field">
+                  <label for="contactName">Họ và tên <span aria-hidden="true">*</span></label>
+                  <input
+                    type="text"
+                    id="contactName"
+                    name="your-name"
+                    autocomplete="name"
+                    required
+                  />
+                </div>
+                <div class="contact-field">
+                  <label for="contactPhone">Điện thoại <span aria-hidden="true">*</span></label>
+                  <input
+                    type="tel"
+                    id="contactPhone"
+                    name="your-phone"
+                    autocomplete="tel"
+                    required
+                  />
+                </div>
+              </div>
+              <div class="contact-field">
+                <label for="contactEmail">Email <span aria-hidden="true">*</span></label>
+                <input
+                  type="email"
+                  id="contactEmail"
+                  name="your-email"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+              <div class="contact-field">
+                <label for="contactMessage">Nội dung yêu cầu</label>
+                <textarea
+                  id="contactMessage"
+                  name="your-message"
+                  maxlength="1800"
+                  placeholder="Diện tích, địa điểm, thời gian dự kiến..."
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Gửi yêu cầu</button>
+              <p class="contact-form-note" id="contactFormNote" role="status"></p>
+            </form>
+
+            <aside class="contact-direct" aria-label="Liên hệ trực tiếp">
+              <h2>Cần tư vấn ngay?</h2>
+              <p>Gọi hoặc nhắn Zalo cho chúng tôi:</p>
+              <a class="contact-direct-phone" href="tel:+84876915999">087.6915.999</a>
+              <p>
+                Email:
+                <a href="mailto:treviet23@gmail.com">treviet23@gmail.com</a>
+              </p>
+            </aside>
+          </div>
+
           <div class="offices-grid">
             <article class="office-card">
               <h3>Trụ sở chính – TP Hồ Chí Minh</h3>
@@ -366,60 +445,6 @@
                 <a href="tel:+84876915999">087.6915.999</a>
               </p>
             </article>
-          </div>
-
-          <div class="contact-form-layout">
-            <div>
-              <h2
-                style="
-                  font-family: var(--font-heading);
-                  font-size: 22px;
-                  color: var(--color-primary);
-                  margin: 0 0 16px;
-                "
-              >
-                Gửi yêu cầu tư vấn
-              </h2>
-              <p style="color: var(--color-text-muted); margin: 0 0 24px">
-                Điền thông tin bên dưới, đội ngũ Tre Việt Building sẽ liên hệ
-                lại trong thời gian sớm nhất.
-              </p>
-            </div>
-
-            <form class="contact-form" id="contactForm">
-              <input
-                type="text"
-                name="hp"
-                tabindex="-1"
-                autocomplete="off"
-                aria-hidden="true"
-                style="position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0"
-              />
-              <input
-                type="text"
-                name="your-name"
-                placeholder="Họ và tên"
-                required
-              />
-              <input
-                type="email"
-                name="your-email"
-                placeholder="Email"
-                required
-              />
-              <input
-                type="text"
-                name="your-phone"
-                placeholder="Điện thoại"
-                required
-              />
-              <textarea
-                name="your-message"
-                placeholder="Nội dung yêu cầu"
-              ></textarea>
-              <button type="submit" class="btn btn-primary">Gửi liên hệ</button>
-              <p class="contact-form-note" id="contactFormNote"></p>
-            </form>
           </div>
 
           <div class="map-embed">
@@ -549,7 +574,7 @@
 
 
     <script src="../js/cart-data.js?v=20260926"></script>
-    <script src="../js/cart.js?v=20260926"></script>
+    <script src="../js/cart.js?v=20261229a"></script>
     <script src="../js/script.js"></script>
   </body>
 </html>

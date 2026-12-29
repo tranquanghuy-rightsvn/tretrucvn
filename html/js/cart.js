@@ -463,11 +463,15 @@ if (contactForm) {
 
     const noteEl = document.getElementById("contactFormNote");
     const submitBtn = contactForm.querySelector('button[type="submit"]');
+    // Hạng mục ghép vào đầu nội dung để có mặt ở sheet Contacts, CMS và email mà không phải
+    // thêm cột / deploy lại GAS.
+    const topic = contactForm.querySelector('[name="your-topic"]').value;
+    const message = contactForm.querySelector('[name="your-message"]').value.trim();
     const payload = {
       name: contactForm.querySelector('[name="your-name"]').value.trim(),
       email: contactForm.querySelector('[name="your-email"]').value.trim(),
       phone: contactForm.querySelector('[name="your-phone"]').value.trim(),
-      message: contactForm.querySelector('[name="your-message"]').value.trim(),
+      message: (topic ? "[Hạng mục cần tư vấn: " + topic + "]\n" : "") + message,
       hp: contactForm.querySelector('[name="hp"]').value,
     };
 
