@@ -1416,6 +1416,7 @@ def patch_home_news(posts_latest):
 # html/<trang>/index.html với trang tĩnh); file đang có thay đổi chưa commit = hôm nay.
 # CI checkout với fetch-depth: 0 nên có đủ lịch sử. Không có git: giữ cách cũ.
 LASTMOD_IGNORE_COMMITS = {
+    "5c6647501b5d54c6ec81f2378a41841d0b4a0374",  # 31/12: gắn thẻ Google Ads toàn site, nội dung trang không đổi
     "5b2eb18a2694e42a92a4fb148d179fc59bf07922",  # 30/09: chuyển 120 trang cũ vào data/, nội dung trang không đổi
 }
 _GIT_DATE_CACHE = {}
