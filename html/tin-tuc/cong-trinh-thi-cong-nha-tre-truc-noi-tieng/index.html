@@ -10,6 +10,7 @@
       gtag('js', new Date());
 
       gtag('config', 'G-VMGJXQRQ33');
+      gtag('config', 'AW-16863536201');
     </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -894,5 +895,45 @@
     <script src="../../js/cart-data.js?v=20260926"></script>
     <script src="../../js/cart.js?v=20260926"></script>
     <script src="../../js/script.js"></script>
+    <!-- Google Ads: đo chuyển đổi (gửi form đăng ký, bấm gọi / Zalo) -->
+    <script>
+    (function () {
+      var AW        = 'AW-16863536201',
+          L_FORM    = 'RqcFCImfrtkdEMnsu8NF',
+          L_CONTACT = 'txeQCIyfrtkdEMnsu8NF',
+          daBan     = {};
+
+      function ban(nhan, khoa) {
+        if (typeof gtag !== 'function') return;
+        if (khoa) { if (daBan[khoa]) return; daBan[khoa] = true; }
+        gtag('event', 'conversion', { send_to: AW + '/' + nhan });
+      }
+
+      document.addEventListener('click', function (e) {
+        var a = (e.target && e.target.closest) ? e.target.closest('a') : null;
+        if (!a) return;
+        var href = (a.getAttribute('href') || '').toLowerCase();
+        if (href.indexOf('tel:') === 0 ||
+            href.indexOf('zalo.me') !== -1 ||
+            href.indexOf('zalo://') === 0) {
+          ban(L_CONTACT, 'contact');
+        }
+      }, true);
+
+      document.addEventListener('submit', function (e) {
+        var f = e.target;
+        if (!f || f.tagName !== 'FORM') return;
+        if (!f.className || f.className.indexOf('lead-form') === -1) return;
+
+        var hp = f.querySelector('[name="hp"]');
+        if (hp && hp.value) return;
+
+        var phone = f.querySelector('[name="phone"]');
+        if (!phone || phone.value.replace(/\D/g, '').length < 9) return;
+
+        ban(L_FORM, 'form');
+      }, true);
+    })();
+    </script>
   </body>
 </html>
